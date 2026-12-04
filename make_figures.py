@@ -241,7 +241,6 @@ CLASSES = [  # (label, predicate on gene symbol)
     ("respiratory chain\n(complexes I–IV)", lambda g: bool(re.match(r"^(NDUF[ABSCV]\d+|SDH[ABCD]|UQCR\w*|CYC1|COX\d+[A-C]?\d?"
         r"|nuo-\d|nduf-\d+|gas-1|mev-1|sdh[ab]-\d|isp-1|cyc-1|ucr-[\d.]+|ctc-\d)$", g))),
     ("fatty-acid synthesis,\nelongation, desaturation (worm)", lambda g: bool(re.match(r"^(elo-\d+|fat-\d|pod-2|fasn-1|mlcd-1)$", g))),
-    ("SAM and one-carbon (worm)", lambda g: bool(re.match(r"^(sams-\d|pmt-\d|ahcy-1|mthf-1|dhfr-1|metr-1)$", g))),
     ("amino-acid biosynthesis\n(yeast, Gcn4 targets)", lambda g: bool(re.match(r"^(ARG|LEU|LYS|ILV|HIS|TRP|ARO|MET|SER|THR|GCV)\d+$", g))),
     ("translation initiation (EIF2/3)", lambda g: bool(re.match(r"^EIF(3[A-M]|2S[123]|2B[1-5])$", g))),
     ("small ribosomal subunit", lambda g: bool(re.match(r"^RPS\d+[A-Z]?$|^RPSA$", g))),

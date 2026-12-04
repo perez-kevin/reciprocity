@@ -39,6 +39,7 @@ REST API) is included.
 | `leak_check.py` | neighbour-leak control | `leak_check.json` |
 | `qc_own_effect.py` | each perturbation's effect on its own target (Fig. S2) | `qc_own_effect.json` |
 | `effect_size.py` | genes changed per perturbation against control noise (Fig. S3) | `effect_size.json` |
+| `explore/q*.py` | follow-up questions (worm stage control used in the paper; others in `explore/FINDINGS.md`) | `explore_q*.json` |
 | `benchmark.py` | six prediction models by coherence tertile (Fig. 4) | `benchmark_*.json` |
 | `make_figures.py` | all figures | `figures/` |
 
