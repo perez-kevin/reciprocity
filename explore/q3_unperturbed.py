@@ -50,7 +50,7 @@ for k, g in enumerate(gw):
     keep = np.ones(len(genes), bool); keep[near(g)] = False
     s = Ztr @ Zr[row[g]]; idx = np.argsort(-s)[:150]; w = np.clip(s[idx], 0, None) + 1e-3
     p = (Rtr[:, idx] * w).sum(1) / w.sum(); pr = Rtr[:, rng.choice(len(trg), 150, replace=False)].mean(1)
-    y = G[keep, k] - gmean[keep]; o = {"g": gsym[g], "nch": int(nch[k])}
+    y = G[keep, k] - gmean[keep]; o = {"g": gsym[g], "nch": int(nch[k]), "sim": float(np.sort(s)[-150:].mean())}
     for K in (0, 10):
         Uk = U[keep, :K]; proj = (lambda v: v - Uk @ (Uk.T @ v)) if K else (lambda v: v)
         o[f"pc{K}"], o[f"rand{K}"] = cor(proj(y), proj(p[keep])), cor(proj(y), proj(pr[keep]))
@@ -74,7 +74,7 @@ for k, g in enumerate(gw):
     keep = np.ones(len(genes), bool); keep[near(g)] = False
     s = Ztr[keepc] @ Zr[row[g]]; idx = np.argsort(-s)[:150]; w = np.clip(s[idx], 0, None) + 1e-3
     p = (Rtr[:, keepc][:, idx] * w).sum(1) / w.sum(); pr = Rtr[:, keepc][:, rng.choice(keepc.sum(), 150, replace=False)].mean(1)
-    y = G[keep, k] - gmean[keep]; o = {"g": gsym[g], "nch": int(nch[k])}
+    y = G[keep, k] - gmean[keep]; o = {"g": gsym[g], "nch": int(nch[k]), "sim": float(np.sort(s)[-150:].mean())}
     for K in (0, 10):
         Uk = U[keep, :K]; proj = (lambda v: v - Uk @ (Uk.T @ v)) if K else (lambda v: v)
         o[f"pc{K}"], o[f"rand{K}"] = cor(proj(y), proj(p[keep])), cor(proj(y), proj(pr[keep]))

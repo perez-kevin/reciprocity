@@ -296,7 +296,7 @@ for k, (ds, f, title) in enumerate(CXF):
 fig.text(0.01, 0.548, "Curated complexes (independent, FDR < 5%): does the rest of the complex move when one member is perturbed?", size=8.0, weight="bold")
 save(fig, "fig3_direction")
 
-# ================================================================ Figure S1: controls
+# ================================================================ Figure S2: controls
 fig, axs = plt.subplots(1, 3, figsize=(7.2, 2.6), gridspec_kw=dict(wspace=0.6, width_ratios=[0.9, 1.1, 1.1]))
 ax = axs[0]; panel(ax, "a")
 for i, (lab, f) in enumerate((("K562", "composition_replogle_K562ess.json"), ("RPE1", "composition_replogle_RPE1.json"))):
@@ -332,7 +332,7 @@ ax.text(2.4, -0.006, "random", size=5.8, color=MUTED, ha="center")
 ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(3), ["none", "3", "10"]); ax.set_xlabel("shared axes removed")
 ax.set_ylabel("mean r"); ax.legend(loc="upper right", handlelength=1); ax.set_ylim(-0.01, 0.07); ax.set_xlim(-0.4, 2.6)
 ax.set_title("Yeast proteomes", loc="left", pad=8)
-save(fig, "figS1_controls")
+save(fig, "figS2_controls")
 
 # ================================================================ Figure 4: benchmark stratification
 from matplotlib.colors import to_rgb
@@ -378,7 +378,7 @@ yl = (min(a.get_ylim()[0] for a in axs.flat), max(a.get_ylim()[1] for a in axs.f
 for a in axs.flat: a.set_ylim(*yl)          # one y scale for all eight panels
 save(fig, "fig4_benchmark")
 
-# ================================================================ Figure S2: QC, each perturbation's effect on its own target
+# ================================================================ Figure S3: QC, each perturbation's effect on its own target
 QC = J("qc_own_effect.json")
 fig = plt.figure(figsize=(7.2, 3.2))
 gq = fig.add_gridspec(1, 2, width_ratios=[1.45, 1], wspace=0.35)
@@ -403,9 +403,9 @@ for lab in ("K562", "RPE1"):
 ax.axvline(1, color=INK, lw=0.6); ax.set_xlabel("target expression remaining\n(fraction of control)")
 ax.set_ylabel("knockdowns"); ax.legend(loc="upper right", handlelength=1.2)
 ax.set_title("CRISPRi knockdown (Replogle et al.)", loc="left", pad=8)
-save(fig, "figS2_own_target_qc")
+save(fig, "figS3_own_target_qc")
 
-# ================================================================ Figure S3: size of each perturbation's effect
+# ================================================================ Figure S4: size of each perturbation's effect
 ES = J("effect_size.json")
 fig, ax = plt.subplots(figsize=(7.2, 3.4))
 order = ["yeast", "yeast protein", "K562", "RPE1", "worm"]
@@ -429,4 +429,68 @@ ax.set_xticks(range(5), [f"{l}\n{RULE[l]}" for l in order])
 ax.grid(axis="x", visible=False); ax.set_xlim(-0.6, 4.6)
 ax.set_ylabel("genes changed per perturbation (+1)")
 ax.set_title("How much each perturbation changes (grey: control profiles scored the same way)", loc="left", pad=8)
-save(fig, "figS3_effect_size")
+save(fig, "figS4_effect_size")
+
+# ================================================================ Figure S1: limits and extensions (explore/)
+fig = plt.figure(figsize=(7.2, 6.0))
+gx = fig.add_gridspec(2, 3, hspace=0.6, wspace=0.75)
+Q1 = J("explore_q1.json")
+ax = fig.add_subplot(gx[0, 0]); panel(ax, "a")
+for lab in ("yeast", "K562", "RPE1", "worm"):
+    b = Q1[lab]["genes changed"]["bins"]; x = np.arange(1, 6)
+    ax.plot(x, [r["recip10"] for r in b], "-o", color=C[lab], ms=3.5, lw=1.6, label=lab)
+    ax.plot(x, [r["rand10"] for r in b], "--", color=C[lab], lw=0.9, alpha=0.7)
+ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(1, 6), ["1", "2", "3", "4", "5"])
+ax.set_xlabel("fifth by genes changed\n(1 = fewest)"); ax.set_ylabel("reciprocity r (10 axes)")
+ax.legend(loc="upper left", handlelength=1.2, fontsize=6); ax.set_title("Any effect size", loc="left", pad=8)
+
+Q3 = J("explore_q3.json"); ax = fig.add_subplot(gx[0, 1]); panel(ax, "b")
+edges = [0, 0.2, 0.3, 0.4, 0.5, 0.7]
+for key, lab_, col in (("unperturbed", "never perturbed", NULL), ("positive_control", "essential, held out", C["K562"])):
+    sm = np.array([o["sim"] for o in Q3[key]]); pc = np.array([o["pc10"] for o in Q3[key]])
+    xs, ys, es = [], [], []
+    for lo, hi in zip(edges[:-1], edges[1:]):
+        m = (sm >= lo) & (sm < hi)
+        if m.sum() >= 15: xs.append((lo + hi) / 2); ys.append(pc[m].mean()); es.append(pc[m].std() / np.sqrt(m.sum()))
+    ax.errorbar(xs, ys, es, fmt="-o", color=col, ms=3.5, lw=1.6, capsize=0, label=lab_)
+ax.axhline(0, color=INK, lw=0.6); ax.set_xlabel("similarity to training rows\n(mean of nearest 150)")
+ax.set_ylabel("r on genome-wide screen (10 axes)"); ax.legend(loc="upper left", fontsize=6, handlelength=1.2)
+ax.set_title("K562: unperturbed genes", loc="left", pad=8)
+
+Q4 = J("explore_q4.json"); ax = fig.add_subplot(gx[0, 2]); panel(ax, "c")
+order = ["yeast", "yeast protein", "K562", "RPE1", "worm"]
+for i, lab in enumerate(order):
+    v = np.clip(np.array([r["specific"] for r in Q4[lab] if r["identity"] >= 60]), -8, 8)
+    ax.scatter(np.random.default_rng(i).uniform(-0.25, 0.25, len(v)) + i, v, s=4, color=C[lab], alpha=0.5, lw=0)
+    ax.plot([i - 0.32, i + 0.32], [np.median(v)] * 2, color=INK, lw=1.6, solid_capstyle="butt")
+ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(5), ["yeast", "yeast\nprotein", "K562", "RPE1", "worm"], size=6)
+ax.grid(axis="x", visible=False); ax.set_ylabel("paralog shift beyond matched (SD)")
+ax.set_title("Closest paralog (≥ 60% id.)", loc="left", pad=8)
+
+Q5 = J("explore_q5.json")["pairs"]; ax = fig.add_subplot(gx[1, 0]); panel(ax, "d")
+tx = np.clip([q["transcript"] for q in Q5], -4, 6); pr_ = np.clip([q["protein"] for q in Q5], -4, 6)
+ax.scatter(tx, pr_, s=5, color=C["yeast protein"], alpha=0.55, lw=0)
+ax.plot([-4, 6], [-4, 6], ls="--", color=MUTED, lw=0.7); ax.axhline(0, color=INK, lw=0.5); ax.axvline(0, color=INK, lw=0.5)
+ax.scatter([np.mean(tx)], [np.mean(pr_)], s=40, marker="D", color=INK, zorder=3)
+ax.text(-3.8, 5.6, f"mean: transcripts {np.mean([q['transcript'] for q in Q5]):+.2f}\nproteins {np.mean([q['protein'] for q in Q5]):+.2f}", ha="left", va="top", size=6)
+ax.set_xlabel("rest of complex, transcripts (SD)"); ax.set_ylabel("rest of complex, proteins (SD)")
+ax.set_title("Yeast: transcripts vs proteins", loc="left", pad=8)
+
+Q6 = J("explore_q6_q7.json"); ax = fig.add_subplot(gx[1, 1]); panel(ax, "e")
+labs = ["K562 vs yeast", "RPE1 vs yeast", "K562 vs worm", "RPE1 vs worm", "yeast vs worm", "K562 vs RPE1 (same genes)"]
+vals = [Q6[l]["spearman"] for l in labs]; ns = [Q6[l]["n"] for l in labs]
+ax.barh(range(len(labs)), vals, color=[NULL] * 5 + [C["RPE1"]], height=0.6)
+ax.set_yticks(range(len(labs)), [f"{l.replace(' (same genes)', '').replace(' vs ', '–')}\n(n = {n})" for l, n in zip(labs, ns)], size=5.8)
+ax.axvline(0, color=INK, lw=0.6); ax.grid(axis="y", visible=False); ax.invert_yaxis()
+ax.set_xlabel("Spearman of module shifts"); ax.set_title("Direction conserved?", loc="left", pad=8)
+
+ax = fig.add_subplot(gx[1, 2]); panel(ax, "f")
+dk = {o["id"]: o["module_shift"] for o in J("direction_replogle_K562ess.json")}
+dr = {o["id"]: o["module_shift"] for o in J("direction_replogle_RPE1.json")}
+p53 = Q6["p53_RPE1"]; ks = [g for g in dk if g in dr and g in p53]
+sc = ax.scatter([dk[g] for g in ks], [dr[g] for g in ks], c=np.clip([p53[g] for g in ks], -0.5, 2), cmap="viridis", s=4, lw=0, alpha=0.8)
+ax.plot([-6, 6], [-6, 6], ls="--", color=MUTED, lw=0.7); ax.set_xlim(-6, 6); ax.set_ylim(-6, 7)
+ax.set_xlabel("module shift, K562"); ax.set_ylabel("module shift, RPE1")
+cb = fig.colorbar(sc, ax=ax, fraction=0.05, pad=0.03); cb.set_label("p53 targets, RPE1", size=6); cb.ax.tick_params(labelsize=5.5)
+ax.set_title("K562 vs RPE1", loc="left", pad=8)
+save(fig, "figS1_followups")
