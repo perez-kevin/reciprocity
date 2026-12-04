@@ -113,6 +113,16 @@ def complexes(species):
                 names |= {x.strip() for x in syn.split(",") if x.strip() and x.strip() not in official}
             if coherent([x for x in subs if x], terms):        # judged on distinct subunits, official names
                 out[f'{r["complex_name"]} [CORUM {r["complex_id"]}]'] = names
+    elif species == "worm":
+        terms, _ = go_terms("worm")
+        acc2sym = {}
+        for r in csv.DictReader(open(HERE / "data/raw/worm/uniprot_worm.tsv"), delimiter="\t"):
+            if r["Gene Names (primary)"]: acc2sym[r["Entry"]] = r["Gene Names (primary)"].split(";")[0].strip()
+        for r in csv.reader(open(CX / "complexportal_6239.tsv"), delimiter="\t"):
+            if r[0].startswith("#"): continue
+            accs = re.findall(r"([A-Z0-9]{6,10})(?:-PRO_\d+)?\(\d+\)", r[18] or r[4])
+            syms = {acc2sym[a] for a in accs if a in acc2sym}
+            if syms and coherent(sorted(syms), terms): out[f"{r[1]} [{r[0]}]"] = syms
     else:
         terms, _ = go_terms("yeast")
         acc2orf = {}
@@ -129,7 +139,7 @@ def complexes(species):
 
 def run(which):
     X, genes, perts, near = load(which)
-    species = "yeast" if which.startswith("yeast") else "human"
+    species = "yeast" if which.startswith("yeast") else "worm" if which == "worm" else "human"
     CPX = complexes(species)
     yname = {}
     if species == "yeast":

@@ -150,5 +150,21 @@
   "bytes": 761555114,
   "source": "WormBase WS283 gene and operon annotations",
   "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "complexes/complexportal_6239.tsv",
+  "url": "https://ftp.ebi.ac.uk/pub/databases/intact/complex/current/complextab/6239.tsv",
+  "sha256": "007642972eb68d0758c5ce2d8929e8c2a43a7abb5f18b34a0707d4b567a643b2",
+  "bytes": 187011,
+  "source": "EBI Complex Portal, C. elegans curated complexes",
+  "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "worm/uniprot_worm.tsv",
+  "url": "https://rest.uniprot.org/uniprotkb/stream?query=organism_id:6239%20AND%20reviewed:true&fields=accession,gene_primary,xref_wormbase&format=tsv",
+  "sha256": "803f0e4d93fb9f101a96bff74e04a458d561b7daa5068da33703f1fe2115abcf",
+  "bytes": 148745,
+  "source": "UniProt (reviewed) accession to C. elegans gene name",
+  "downloaded": "2026-12-04"
  }
 ]

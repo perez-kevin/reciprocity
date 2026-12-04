@@ -12,9 +12,13 @@ $P worm_wps.py
 $P ceiling_k562.py
 for w in yeast replogle_K562ess replogle_RPE1; do $P direction.py $w; $P enrichment.py $w; done
 $P enrichment.py worm
+$P direction.py worm
 for w in replogle_K562ess replogle_RPE1; do $P composition.py $w; done
 $P example.py
 $P complexes.py
+$P complexes.py worm
+$P qc_own_effect.py
+$P effect_size.py
 $P pairs.py
 $P shared_axes.py
 $P leak_check.py

@@ -37,6 +37,8 @@ REST API) is included.
 | `composition.py` | cell-cycle composition control (Fig. 4) | `composition_*.json` |
 | `shared_axes.py` | shared axes and their GO enrichment (Fig. 1e) | `shared_axes.json` |
 | `leak_check.py` | neighbour-leak control | `leak_check.json` |
+| `qc_own_effect.py` | each perturbation's effect on its own target (Fig. S1) | `qc_own_effect.json` |
+| `effect_size.py` | genes changed per perturbation against control noise (Fig. S2) | `effect_size.json` |
 | `benchmark.py` | six prediction models by coherence tertile (Fig. 5) | `benchmark_*.json` |
 | `make_figures.py` | all figures | `figures/` |
 

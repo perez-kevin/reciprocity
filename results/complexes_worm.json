@@ -1,0 +1,35 @@
+[
+{
+"complex": "DNA-directed RNA polymerase III complex [CPX-2812]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.059454311344570555,
+"shift_other": -0.06567074664882268,
+"specific": 0.006216435304252123,
+"p": 0.9890054972513743,
+"members_perturbed": [
+"rpb-6",
+"rpb-8",
+"rpb-5"
+],
+"q": 0.9890054972513743,
+"independent": false
+},
+{
+"complex": "DNA-directed RNA polymerase I complex [CPX-8913]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": -0.18925671449586476,
+"shift_other": -0.19975121744458355,
+"specific": 0.010494502948718787,
+"p": 0.9735132433783108,
+"members_perturbed": [
+"rpb-6",
+"rpoa-2",
+"rpb-8",
+"rpb-5"
+],
+"q": 0.9890054972513743,
+"independent": false
+}
+]

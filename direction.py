@@ -6,7 +6,7 @@ correlate most with g's row; g's own locus excluded. Score = mean of g's column 
 the mean over 50 random transcripts matched on nothing, in units of the column's SD. A module score
 near 0 means no reciprocity; the sign says which way.
 
-    python3 -I direction.py yeast | replogle_K562ess | replogle_RPE1
+    python3 -I direction.py yeast | replogle_K562ess | replogle_RPE1 | worm
 """
 import csv, json, sys
 from pathlib import Path
@@ -34,6 +34,14 @@ if which == "yeast":
             names[r[3]] = r[4] or r[3]
     WIN = 10000
     label = lambda g: names.get(g, g)
+elif which == "worm":                                         # worm_prepare.py; mask = target, operon, 1 kb
+    d = np.load(HERE / "data/processed/worm_wps.npz", allow_pickle=False)
+    X = np.nan_to_num(d["Y"].astype(float)).T
+    genes, perts = list(d["genes"]), list(d["pert_wb"])
+    NEARW = dict(zip(perts, np.split(d["near_flat"], np.cumsum(d["near_len"])[:-1])))
+    sym = dict(zip(d["pert_wb"], d["perts"])); sym.update(zip(d["genes"], d["gene_symbols"]))
+    label = lambda g: sym.get(g, g)
+    pos, WIN = {}, 0
 else:
     d = np.load(ROOT / f"data/processed/{which}.npz", allow_pickle=True)
     X = np.nan_to_num(d["Y"].astype(float)).T
@@ -53,6 +61,7 @@ for g in genes:
 
 
 def near(g):
+    if which == "worm": return np.asarray(NEARW[g], int)
     s = {row[g]} if g in row else set()
     if g in pos:
         c, a, b = pos[g]

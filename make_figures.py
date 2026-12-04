@@ -227,7 +227,8 @@ save(fig, "fig2_calibration_programmes")
 DIR = {"yeast": {o["g"]: o["module_shift"] for o in J("direction_yeast.json")},
        "K562": {o["g"]: o["module_shift"] for o in J("direction_replogle_K562ess.json")},
        "RPE1": {o["g"]: o["module_shift"] for o in J("direction_replogle_RPE1.json")},
-       "yeast protein": {name.get(o["g"], o["g"]): o["shift"] for o in J("direction_yeast_proteome.json")}}
+       "yeast protein": {name.get(o["g"], o["g"]): o["shift"] for o in J("direction_yeast_proteome.json")},
+       "worm": {o["g"]: o["module_shift"] for o in J("direction_worm.json")}}
 YAA = {"ALA1", "CDC60", "DED81", "GLN4", "GUS1", "GRS1", "HTS1", "ILS1", "KRS1", "MES1", "FRS1", "FRS2",
        "SES1", "THS1", "WRS1", "TYS1", "VAS1", "DPS1", "YHR020W"}
 YPROT = re.compile(r"^(PRE\d+|PUP[123]|PRE|SCL1|PBA1|RPN\d+|RPT\d|SEM1|POC4|IRC25|ADD66|UMP1|BLM10|ECM29)$")
@@ -236,18 +237,22 @@ CLASSES = [  # (label, predicate on gene symbol)
     ("ER translocation, glycosylation\nand chaperones (UPR)", lambda g: g in {"HSPA5", "HSP90B1", "HYOU1", "DDOST", "RPN1", "RPN2", "STT3A",
         "DAD1", "OSTC", "OST4", "SEC61A1", "SEC61B", "SEC61G", "SEC63", "SRPRA", "SRPRB", "SRP54", "SRP19", "SRP68", "SRP72",
         "SRP14", "SRP9", "SSR1", "SSR2", "SSR3", "SSR4", "SPCS2", "SPCS3", "DERL2", "SEL1L", "CALR", "SEC16A", "SLC35B1"}),
-    ("aminoacyl-tRNA synthetases", lambda g: bool(re.match(r"^[A-Z]ARS$", g) or g in {"EPRS", "QARS", "NARS"} or g in YAA)),
+    ("aminoacyl-tRNA synthetases", lambda g: bool(re.match(r"^[A-Z]ARS$|^[a-z]ars-\d$", g) or g in {"EPRS", "QARS", "NARS"} or g in YAA)),
+    ("respiratory chain\n(complexes I–IV)", lambda g: bool(re.match(r"^(NDUF[ABSCV]\d+|SDH[ABCD]|UQCR\w*|CYC1|COX\d+[A-C]?\d?"
+        r"|nuo-\d|nduf-\d+|gas-1|mev-1|sdh[ab]-\d|isp-1|cyc-1|ucr-[\d.]+|ctc-\d)$", g))),
+    ("fatty-acid synthesis,\nelongation, desaturation (worm)", lambda g: bool(re.match(r"^(elo-\d+|fat-\d|pod-2|fasn-1|mlcd-1)$", g))),
+    ("SAM and one-carbon (worm)", lambda g: bool(re.match(r"^(sams-\d|pmt-\d|ahcy-1|mthf-1|dhfr-1|metr-1)$", g))),
     ("amino-acid biosynthesis\n(yeast, Gcn4 targets)", lambda g: bool(re.match(r"^(ARG|LEU|LYS|ILV|HIS|TRP|ARO|MET|SER|THR|GCV)\d+$", g))),
     ("translation initiation (EIF2/3)", lambda g: bool(re.match(r"^EIF(3[A-M]|2S[123]|2B[1-5])$", g))),
     ("small ribosomal subunit", lambda g: bool(re.match(r"^RPS\d+[A-Z]?$|^RPSA$", g))),
     ("large ribosomal subunit", lambda g: bool(re.match(r"^RPL\d+[A-Z]?$|^RPLP\d$", g))),
     ("mitochondrial ribosome", lambda g: bool(re.match(r"^MRP[LS]\d+$", g))),
 ]
-fig = plt.figure(figsize=(7.2, 8.6))
-gs3 = fig.add_gridspec(3, 2, height_ratios=[1.45, 1, 1], hspace=0.72, wspace=0.95)
+fig = plt.figure(figsize=(7.2, 9.6))
+gs3 = fig.add_gridspec(3, 2, height_ratios=[1.9, 1, 1], hspace=0.62, wspace=0.95)
 ax = fig.add_subplot(gs3[0, :]); panel(ax, "a")
 ylab = []; rng = np.random.default_rng(1)
-ORDER = ["yeast", "yeast protein", "K562", "RPE1"]
+ORDER = ["yeast", "yeast protein", "K562", "RPE1", "worm"]
 for ci_, (lab, pred) in enumerate(CLASSES):
     y0 = len(CLASSES) - 1 - ci_; ylab.append((y0, lab))
     ns = []
@@ -255,9 +260,9 @@ for ci_, (lab, pred) in enumerate(CLASSES):
         v = np.array([s for g, s in DIR[ds].items() if pred(g)])
         ns.append(str(len(v)) if len(v) >= 3 else "–")
         if len(v) < 3: continue
-        yy = y0 - (d - 1.5) * 0.19
-        ax.scatter(v, yy + rng.uniform(-0.05, 0.05, len(v)), s=7, color=C[ds], alpha=0.55, lw=0)
-        ax.plot([np.median(v)] * 2, [yy - 0.085, yy + 0.085], color=INK, lw=1.6, solid_capstyle="butt")
+        yy = y0 - (d - 2) * 0.16
+        ax.scatter(v, yy + rng.uniform(-0.04, 0.04, len(v)), s=6, color=C[ds], alpha=0.55, lw=0)
+        ax.plot([np.median(v)] * 2, [yy - 0.07, yy + 0.07], color=INK, lw=1.6, solid_capstyle="butt")
     ax.text(7.05, y0, "n = " + " / ".join(ns), size=5.2, color=MUTED, va="center", ha="right")
 ax.axvline(0, color=INK, lw=0.7)
 ax.set_yticks([y for y, _ in ylab], [l for _, l in ylab]); ax.grid(axis="y", visible=False)
@@ -267,9 +272,9 @@ ax.text(-6.1, len(CLASSES) - 0.35, "← module goes down: co-loss", size=6.8, co
 ax.text(6.9, len(CLASSES) - 0.35, "module goes up: compensation →", size=6.8, color=MUTED, ha="right")
 hs = [plt.Line2D([], [], marker="o", ls="", ms=4, color=C[d], label=d) for d in ORDER]
 hs.append(plt.Line2D([], [], color=INK, lw=1.6, label="median"))
-ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(0, 1.0), ncol=5, handletextpad=0.3, columnspacing=1.2)
+ax.legend(handles=hs, loc="lower left", bbox_to_anchor=(0, 1.0), ncol=6, handletextpad=0.3, columnspacing=1.0)
 ax.set_ylim(-0.6, len(CLASSES) - 0.1)
-ax.set_title("Programme classes (gene-name groups)", loc="left", pad=22)
+ax.set_title("Programme classes (gene-name groups)", loc="left", pad=20)
 
 # b-e: curated complexes (CORUM, Complex Portal), shift in members' own perturbations beyond strength-matched others
 CXF = [("yeast", "complexes_yeast.json", "yeast transcripts, Complex Portal"),
@@ -289,7 +294,7 @@ for k, (ds, f, title) in enumerate(CXF):
     ax.axvline(0, color=INK, lw=0.6); ax.grid(axis="y", visible=False)
     ax.set_xlabel("shift beyond matched knockdowns (SD)", size=6.4)
     ax.set_title(f"{title}: {len(up)} up, {len(dn)} down", loc="left", pad=6, size=7.2)
-fig.text(0.01, 0.572, "Curated complexes (independent, FDR < 5%): does the rest of the complex move when one member is perturbed?", size=8.0, weight="bold")
+fig.text(0.01, 0.548, "Curated complexes (independent, FDR < 5%): does the rest of the complex move when one member is perturbed?", size=8.0, weight="bold")
 save(fig, "fig3_direction")
 
 # ================================================================ Figure 4: controls
@@ -373,3 +378,68 @@ for r_, (lab, w) in enumerate((("K562", "replogle_K562ess"), ("RPE1", "replogle_
 yl = (min(a.get_ylim()[0] for a in axs.flat), max(a.get_ylim()[1] for a in axs.flat))
 for a in axs.flat: a.set_ylim(*yl)          # one y scale for all eight panels
 save(fig, "fig5_benchmark")
+
+# ================================================================ Figure S1: QC, each perturbation's effect on its own target
+QC = J("qc_own_effect.json")
+fig = plt.figure(figsize=(7.2, 5.4))
+gq = fig.add_gridspec(2, 2, height_ratios=[1.15, 1], width_ratios=[1.2, 1], hspace=0.75, wspace=0.45)
+ax = fig.add_subplot(gq[0, :]); panel(ax, "a")
+order = ["yeast", "yeast protein", "K562", "RPE1", "worm"]
+for i, lab in enumerate(order):
+    v = np.clip(np.array(QC[lab]["z"], float), -30, 6)
+    ax.scatter(np.random.default_rng(i).uniform(-0.3, 0.3, len(v)) + i, v, s=2.5, color=C[lab], alpha=0.35, lw=0)
+    ax.plot([i - 0.34, i + 0.34], [np.median(v)] * 2, color=INK, lw=1.6, solid_capstyle="butt")
+    ax.text(i, 7.6, f"{np.mean(v < -2):.0%} below −2 SD", ha="center", size=6.2, weight="bold")
+ax.axhline(-2, color=MUTED, lw=0.7, ls="--"); ax.axhline(0, color=INK, lw=0.6)
+ax.set_xticks(range(5), [f"{l}\nn = {len(QC[l]['z'])}" for l in ["yeast", "yeast protein", "K562", "RPE1", "worm"]])
+ax.grid(axis="x", visible=False); ax.set_xlim(-0.6, 4.6)
+ax.set_ylim(-31.5, 10); ax.set_ylabel("target in its own profile\n(SD of the profile; clipped at −30)")
+ax.set_title("Each perturbation's effect on its own target (black bars: medians)", loc="left", pad=8)
+
+ax = fig.add_subplot(gq[1, 0]); panel(ax, "b")
+bins = np.linspace(0, 1.2, 49)
+for lab in ("K562", "RPE1"):
+    f = np.clip(np.array(QC[lab]["fold_expr"], float), 0, 1.2)
+    ax.hist(f, bins, histtype="step", lw=1.4, color=C[lab], label=f"{lab}: median {np.median(f):.2f}")
+ax.axvline(1, color=INK, lw=0.6); ax.set_xlabel("target expression remaining (fraction of control)")
+ax.set_ylabel("knockdowns"); ax.legend(loc="upper right", handlelength=1.2)
+ax.set_title("CRISPRi knockdown (Replogle et al. estimate)", loc="left", pad=8)
+
+ax = fig.add_subplot(gq[1, 1]); panel(ax, "c")
+zp = np.array(QC["yeast protein"]["z"]); nd = QC["yeast protein"]["not_detected"]
+parts = [("not detected", nd, NULL), ("detected, below −2 SD", int((zp < -2).sum()), C["yeast protein"]),
+         ("detected, not below −2 SD", int((zp >= -2).sum()), shade_(C["yeast protein"], 0.4))]
+left = 0
+for lab_, n_, c_ in parts:
+    ax.barh(0, n_, 0.5, left=left, color=c_, lw=0, label=f"{lab_}: {n_}"); left += n_
+ax.set_ylim(-0.6, 1.6); ax.set_yticks([]); ax.grid(axis="y", visible=False)
+ax.set_xlabel("deletions whose protein is in the panel")
+ax.legend(loc="upper left", handlelength=1.0, fontsize=6.0)
+ax.set_title("Yeast proteome: deleted protein", loc="left", pad=8)
+save(fig, "figS1_own_target_qc")
+
+# ================================================================ Figure S2: size of each perturbation's effect
+ES = J("effect_size.json")
+fig, ax = plt.subplots(figsize=(7.2, 3.4))
+order = ["yeast", "yeast protein", "K562", "RPE1", "worm"]
+for i, lab in enumerate(order):
+    o = ES[lab]; v = np.array(o["n"], float) + 1
+    x0 = i - 0.12 if "ctrl" in o else i
+    ax.scatter(np.random.default_rng(i).uniform(-0.2, 0.2, len(v)) + x0, v, s=2.5, color=C[lab], alpha=0.35, lw=0)
+    ax.plot([x0 - 0.24, x0 + 0.24], [np.median(v)] * 2, color=INK, lw=1.6, solid_capstyle="butt")
+    if "ctrl" in o:
+        c = np.array(o["ctrl"], float) + 1
+        ax.scatter(np.random.default_rng(10 + i).uniform(-0.07, 0.07, len(c)) + i + 0.3, c, s=2.5, color=NULL, alpha=0.6, lw=0)
+        ax.plot([i + 0.2, i + 0.4], [np.median(c)] * 2, color=INK, lw=1.2, solid_capstyle="butt")
+        extra = f"\n{np.mean(np.array(o['n']) > np.percentile(o['ctrl'], 95)):.0%} > control 95th pct"
+    else:
+        extra = ""
+    ax.text(i, 2.2e4, f"median {np.median(o['n']):.0f} of {o['measured']:,}{extra}", ha="center", va="top", size=6.0)
+ax.set_yscale("log"); ax.set_ylim(0.8, 3e4)
+RULE = {"yeast": "p < 0.05, FC > 1.7", "yeast protein": "|z| > 3 vs other strains", "K562": "|z| > 3 vs controls",
+        "RPE1": "|z| > 3 vs controls", "worm": "|z| > 3 vs empty vector"}
+ax.set_xticks(range(5), [f"{l}\n{RULE[l]}" for l in order])
+ax.grid(axis="x", visible=False); ax.set_xlim(-0.6, 4.6)
+ax.set_ylabel("genes changed per perturbation (+1)")
+ax.set_title("How much each perturbation changes (grey: control profiles scored the same way)", loc="left", pad=8)
+save(fig, "figS2_effect_size")
