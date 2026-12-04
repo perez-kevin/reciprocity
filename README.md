@@ -34,12 +34,12 @@ REST API) is included.
 | `example.py`, `pairs.py` | own-module share and pairwise row/column similarity | `example_*.json`, `pairs_*.json` |
 | `direction.py`, `enrichment.py` | module direction and GO coherence (Figs. 2, 3a) | `direction_*.json`, `enrichment_*.json` |
 | `complexes.py` | curated complexes against strength-matched knockdowns (Fig. 3b–e) | `complexes_*.json` |
-| `composition.py` | cell-cycle composition control (Fig. 4) | `composition_*.json` |
+| `composition.py` | cell-cycle composition control (Fig. S1) | `composition_*.json` |
 | `shared_axes.py` | shared axes and their GO enrichment (Fig. 1e) | `shared_axes.json` |
 | `leak_check.py` | neighbour-leak control | `leak_check.json` |
-| `qc_own_effect.py` | each perturbation's effect on its own target (Fig. S1) | `qc_own_effect.json` |
-| `effect_size.py` | genes changed per perturbation against control noise (Fig. S2) | `effect_size.json` |
-| `benchmark.py` | six prediction models by coherence tertile (Fig. 5) | `benchmark_*.json` |
+| `qc_own_effect.py` | each perturbation's effect on its own target (Fig. S2) | `qc_own_effect.json` |
+| `effect_size.py` | genes changed per perturbation against control noise (Fig. S3) | `effect_size.json` |
+| `benchmark.py` | six prediction models by coherence tertile (Fig. 4) | `benchmark_*.json` |
 | `make_figures.py` | all figures | `figures/` |
 
 `results/` holds the outputs used for the manuscript, with the console logs (`*_log.txt`).
