@@ -1,0 +1,17 @@
+yeast: 1464 targets; 1360 had neighbour columns dropped (median 2)
+    0 axes: all 0.1129 -> 0.1129;  affected targets 0.1144 -> 0.1143;  r>0.2: 543 -> 543
+    3 axes: all 0.0557 -> 0.0555;  affected targets 0.0552 -> 0.0550;  r>0.2: 213 -> 213
+   10 axes: all 0.0406 -> 0.0404;  affected targets 0.0382 -> 0.0380;  r>0.2: 154 -> 152
+replogle_K562ess: 1792 targets; 659 had neighbour columns dropped (median 1)
+    0 axes: all 0.1134 -> 0.1133;  affected targets 0.1160 -> 0.1157;  r>0.2: 482 -> 483
+    3 axes: all 0.0628 -> 0.0629;  affected targets 0.0635 -> 0.0637;  r>0.2: 249 -> 250
+   10 axes: all 0.0357 -> 0.0357;  affected targets 0.0361 -> 0.0359;  r>0.2: 83 -> 83
+replogle_RPE1: 2065 targets; 822 had neighbour columns dropped (median 1)
+    0 axes: all 0.0946 -> 0.0947;  affected targets 0.1073 -> 0.1074;  r>0.2: 861 -> 859
+    3 axes: all 0.0730 -> 0.0729;  affected targets 0.0737 -> 0.0736;  r>0.2: 351 -> 349
+   10 axes: all 0.0284 -> 0.0284;  affected targets 0.0244 -> 0.0243;  r>0.2: 113 -> 113
+proteome: 1850 proteins x 4550 deletions
+yeast protein: 1140 targets; 1140 had neighbour columns dropped (median 8)
+    0 axes: all 0.0409 -> 0.0410;  affected targets 0.0409 -> 0.0410;  r>0.2: 178 -> 180
+    3 axes: all 0.0349 -> 0.0350;  affected targets 0.0349 -> 0.0350;  r>0.2: 93 -> 94
+   10 axes: all 0.0160 -> 0.0160;  affected targets 0.0160 -> 0.0160;  r>0.2: 23 -> 23

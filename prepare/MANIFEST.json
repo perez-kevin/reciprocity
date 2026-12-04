@@ -1,0 +1,138 @@
+[
+ {
+  "dest": "kemmeren2014/deleteome_all_mutants_ex_wt_var_controls.txt",
+  "url": "https://deleteome.holstegelab.nl/data/downloads/deleteome_all_mutants_ex_wt_var_controls.txt",
+  "sha256": "7f93af3567f943c8e428bb18e09633cd996aafd756bfdddd24b04312fdc61580",
+  "bytes": 284250921,
+  "source": "Kemmeren et al. 2014 Cell 157:740 (M = log2 mutant/wild type; WT-variable genes excluded)",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "costanzo2016/DataFileS1_pairwise.zip",
+  "url": "https://boonelab.ccbr.utoronto.ca/supplement/costanzo2016/data_files/Data%20File%20S1_Raw%20genetic%20interaction%20datasets:%20Pair-wise%20interaction%20format.zip",
+  "sha256": "2134d990e66f754605e936d1bab70f874e264d1467c9a08534b054570fbe3775",
+  "bytes": 431580254,
+  "source": "Costanzo et al. 2016 Science 353:aaf1420, Data File S1",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "sgd/SGD_features.tab",
+  "url": "https://downloads.yeastgenome.org/curation/chromosomal_feature/SGD_features.tab",
+  "sha256": "ce3db792483d84450c999b77de14c770f4f4dd25559401f94ab37174b638341d",
+  "bytes": 3385047,
+  "source": "SGD chromosomal features (ORF names, gene symbols, aliases)",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "go/gene_association.sgd.gaf.gz",
+  "url": "https://downloads.yeastgenome.org/curation/literature/gene_association.sgd.gaf.gz",
+  "sha256": "77b8a7726aa3b1e5777b2b3afdcd06f1228a0b986038b428a4b9e1c9f19ead05",
+  "bytes": 4036559,
+  "source": "SGD Gene Ontology annotations",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "go/go-basic.obo",
+  "url": "http://purl.obolibrary.org/obo/go/go-basic.obo",
+  "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc",
+  "bytes": 32227785,
+  "source": "Gene Ontology, go-basic (is_a / part_of acyclic)",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "replogle2022/K562_essential_normalized_bulk_01.h5ad",
+  "url": "https://ndownloader.figshare.com/files/35780870",
+  "sha256": "c1ca6456c9c9f1aa2b02c496eb64d1dc3e6a852edbd744d682b8d2c95fd36829",
+  "bytes": 79766954,
+  "source": "Replogle JM et al. 2022, Cell 185:2559. doi:10.1016/j.cell.2022.05.013. Data: figshare+ doi:10.25452/figshare.plus.20029387.v1",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "replogle2022/K562_gwps_normalized_bulk_01.h5ad",
+  "url": "https://ndownloader.figshare.com/files/35773217",
+  "sha256": "37e48c474d8b5dead4151f96ea8f5fe7bbe6beb10eeea48685b740c3f74490a2",
+  "bytes": 374587922,
+  "source": "Replogle JM et al. 2022, Cell 185:2559. doi:10.1016/j.cell.2022.05.013. Data: figshare+ doi:10.25452/figshare.plus.20029387.v1",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "replogle2022/rpe1_normalized_bulk_01.h5ad",
+  "url": "https://ndownloader.figshare.com/files/35775512",
+  "sha256": "a3c5bfd0f15d63938bc80c9b8874b9cd761e3a23caf5ffe7966bae4e887ec89d",
+  "bytes": 95350546,
+  "source": "Replogle JM et al. 2022, Cell 185:2559. doi:10.1016/j.cell.2022.05.013. Data: figshare+ doi:10.25452/figshare.plus.20029387.v1",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "depmap/CRISPRGeneEffect.csv",
+  "url": "https://ndownloader.figshare.com/files/51064667",
+  "sha256": "3d8f3ec6dbf2db7ff834b79b508622ec0b226f3518003fe96ecf5a4fcf167e3b",
+  "bytes": 428678699,
+  "source": "DepMap, Broad (2024). DepMap 24Q4 Public. figshare+ doi:10.25452/figshare.plus.27993248.v1",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "depmap/CRISPRInferredCommonEssentials.csv",
+  "url": "https://ndownloader.figshare.com/files/51064916",
+  "sha256": "0352de5335ae3bf72250dd136d1b0df87a6b72f653df34c2560cce17c0e7d928",
+  "bytes": 20795,
+  "source": "DepMap, Broad (2024). DepMap 24Q4 Public. figshare+ doi:10.25452/figshare.plus.27993248.v1",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "depmap/AchillesCommonEssentialControls.csv",
+  "url": "https://ndownloader.figshare.com/files/51063560",
+  "sha256": "a1a48ad516011c521b1981769e2f78de84d1410371f8517a7428349be6e6b98a",
+  "bytes": 17015,
+  "source": "DepMap, Broad (2024). DepMap 24Q4 Public. figshare+ doi:10.25452/figshare.plus.27993248.v1",
+  "downloaded": "2026-11-06"
+ },
+ {
+  "dest": "goa_human.gaf.gz",
+  "url": "https://current.geneontology.org/annotations/goa_human.gaf.gz",
+  "sha256": "db472faff1785878521693af62646546cea6af4a386609dd01c72c0554a46a30",
+  "bytes": 15041996,
+  "source": "GO annotations for human genes (GAF 2.2), for the complex/programme enrichment test",
+  "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "messner2023/yeast5k_noimpute_wide.csv",
+  "url": "https://data.mendeley.com/public-files/datasets/w8jtmnszd9/files/1c1d147b-2ba0-4b56-95db-f03c45796ce7/file_downloaded",
+  "sha256": "69a9df05b6db011f595a4e0b3ce25c1cc247f22cbdd066c79e6da9a706aa1df9",
+  "bytes": 167754298,
+  "source": "Messner et al. 2023 Cell yeast deletion proteomes, Mendeley Data 10.17632/w8jtmnszd9.2: protein x sample matrix, non-imputed (DIA-NN), 4,699 knockout strains plus controls",
+  "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "messner2023/yeast5k_metadata.csv",
+  "url": "https://data.mendeley.com/public-files/datasets/w8jtmnszd9/files/8bdc9685-1af9-45d5-8eb5-b252eebbc807/file_downloaded",
+  "sha256": "48864282c82d516ae929dc87aff7fae9e05e9b922e316c001f3d29dce0ff878b",
+  "bytes": 377047,
+  "source": "Messner et al. 2023 Cell yeast deletion proteomes, Mendeley Data 10.17632/w8jtmnszd9.2: sample metadata: plate, sample type, ORF",
+  "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "messner2023/uniprot_yeast_oln.tsv",
+  "url": "https://rest.uniprot.org/uniprotkb/stream?query=organism_id:559292&fields=accession,gene_oln,gene_primary&format=tsv",
+  "sha256": "0f395a7ab1bd6413b767eeb3a1a517105cf95de9cab51f747b3ff1816269b512",
+  "bytes": 132498,
+  "source": "UniProt accession to systematic ORF name, S. cerevisiae S288C",
+  "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "complexes/corum_human.txt",
+  "url": "https://mips.helmholtz-muenchen.de/fastapi-corum/public/file/download_current_file?file_id=human&file_format=txt",
+  "sha256": "5e40556eb59bb767f3396ba8c080f64c777903ffca9102345fdc35662a2e0282",
+  "bytes": 6268940,
+  "source": "CORUM current release, human complexes (tab-separated text; served under a .zip name, not zipped)",
+  "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "complexes/complexportal_559292.tsv",
+  "url": "https://ftp.ebi.ac.uk/pub/databases/intact/complex/current/complextab/559292.tsv",
+  "sha256": "c104ffe324f69c3e9820e9b7ab9b648cd7177b390e402529ed7446ae59ab7ec5",
+  "bytes": 935090,
+  "source": "EBI Complex Portal, S. cerevisiae S288C curated complexes",
+  "downloaded": "2026-12-04"
+ }
+]

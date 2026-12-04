@@ -1,0 +1,1262 @@
+[
+{
+"complex": "CUL3-HRT1-ELC1-ELA1 ubiquitin ligase complex [CPX-1837]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.4776825435174281,
+"shift_other": 0.08613191294614071,
+"specific": -0.5638144564635689,
+"p": 0.001999000499750125,
+"members_perturbed": [
+"ELA1",
+"CUL3",
+"ELC1"
+],
+"q": 0.009195402298850575,
+"independent": true
+},
+{
+"complex": "TRAMP complex variant 4-1 [CPX-1678]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.7529792708491317,
+"shift_other": -0.21305080430251186,
+"specific": -0.5399284665466199,
+"p": 0.02798600699650175,
+"members_perturbed": [
+"HUL4",
+"PAP2",
+"AIR1"
+],
+"q": 0.08045977011494253,
+"independent": false
+},
+{
+"complex": "SEA complex [CPX-3231]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": -0.4138774781837286,
+"shift_other": 0.014762736573573514,
+"specific": -0.42864021475730213,
+"p": 0.0014992503748125937,
+"members_perturbed": [
+"NPR2",
+"RTC1",
+"SEH1"
+],
+"q": 0.007389162561576354,
+"independent": true
+},
+{
+"complex": "HIR histone chaperone complex [CPX-124]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.36253940648188077,
+"shift_other": -0.004707420588745334,
+"specific": -0.3578319858931354,
+"p": 0.06946526736631684,
+"members_perturbed": [
+"HIR3",
+"HIR2",
+"HIR1",
+"HPC2"
+],
+"q": 0.16896551724137934,
+"independent": false
+},
+{
+"complex": "NuA3 histone acetyltransferase complex [CPX-1810]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.23022004468036755,
+"shift_other": 0.04685838362841012,
+"specific": -0.27707842830877766,
+"p": 0.07946026986506746,
+"members_perturbed": [
+"SAS3",
+"YNG1",
+"EAF6",
+"NTO1"
+],
+"q": 0.1768631813125695,
+"independent": false
+},
+{
+"complex": "Central kinetochore CTF19 complex [CPX-1156]",
+"n_pert": 9,
+"n_meas": 12,
+"shift": -0.21335461682081072,
+"shift_other": 0.015924584184211124,
+"specific": -0.22927920100502186,
+"p": 0.011494252873563218,
+"members_perturbed": [
+"CHL4",
+"IML3",
+"CTF19",
+"CTF3",
+"NKP2",
+"MCM21",
+"NKP1",
+"MCM16",
+"MCM22"
+],
+"q": 0.03776683087027915,
+"independent": true
+},
+{
+"complex": "Kinetochore CCAN complex [CPX-2533]",
+"n_pert": 11,
+"n_meas": 14,
+"shift": -0.20071568431072936,
+"shift_other": 0.027394300675172466,
+"specific": -0.22810998498590182,
+"p": 0.0014992503748125937,
+"members_perturbed": [
+"CHL4",
+"IML3",
+"MHF1",
+"CTF19",
+"CTF3",
+"NKP2",
+"MCM21",
+"CNN1",
+"NKP1",
+"MCM16",
+"MCM22"
+],
+"q": 0.007389162561576354,
+"independent": false
+},
+{
+"complex": "ESCRT-I complex [CPX-940]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.1617056193163255,
+"shift_other": 0.0638379767892358,
+"specific": -0.2255435961055613,
+"p": 0.23388305847076463,
+"members_perturbed": [
+"MVB12",
+"VPS28",
+"SRN2"
+],
+"q": 0.41379310344827586,
+"independent": false
+},
+{
+"complex": "Synaptonemal complex [CPX-1387]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.24773501354726687,
+"shift_other": -0.03262689768786795,
+"specific": -0.21510811585939893,
+"p": 0.2688655672163918,
+"members_perturbed": [
+"GMC2",
+"HOP1",
+"RED1",
+"ZIP1"
+],
+"q": 0.4216300940438872,
+"independent": false
+},
+{
+"complex": "MIS complex [CPX-3211]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.24560345712630025,
+"shift_other": -0.05334430974803069,
+"specific": -0.19225914737826955,
+"p": 0.3153423288355822,
+"members_perturbed": [
+"MUM2",
+"KAR4",
+"IME4"
+],
+"q": 0.462949376375642,
+"independent": false
+},
+{
+"complex": "ATG1/ULK1 protein kinase complex [CPX-1676]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.20367023767016454,
+"shift_other": -0.020028056253622938,
+"specific": -0.1836421814165416,
+"p": 0.3488255872063968,
+"members_perturbed": [
+"ATG13",
+"ATG31",
+"ATG29",
+"ATG17",
+"ATG1"
+],
+"q": 0.49120337790288526,
+"independent": false
+},
+{
+"complex": "Anaphase-Promoting core complex [CPX-756]",
+"n_pert": 5,
+"n_meas": 13,
+"shift": -0.15285693864562366,
+"shift_other": 0.019521943945977744,
+"specific": -0.17237888259160142,
+"p": 0.014492753623188406,
+"members_perturbed": [
+"CDC26",
+"DOC1",
+"SWM1",
+"APC9",
+"MND2"
+],
+"q": 0.045454545454545456,
+"independent": true
+},
+{
+"complex": "DNA replication factor C complex, CTF18 variant [CPX-1731]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": -0.17938913052458375,
+"shift_other": -0.008761158993951539,
+"specific": -0.1706279715306322,
+"p": 0.3888055972013993,
+"members_perturbed": [
+"CTF18",
+"DCC1",
+"CTF8"
+],
+"q": 0.5260311020960108,
+"independent": false
+},
+{
+"complex": "Anaphase-Promoting Complex, CDH1 variant [CPX-761]",
+"n_pert": 6,
+"n_meas": 14,
+"shift": -0.14681326822231547,
+"shift_other": 0.020385284430875387,
+"specific": -0.16719855265319086,
+"p": 0.004997501249375313,
+"members_perturbed": [
+"CDC26",
+"DOC1",
+"SWM1",
+"APC9",
+"MND2",
+"CDH1"
+],
+"q": 0.018148820326678767,
+"independent": false
+},
+{
+"complex": "THO complex [CPX-1792]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.186702582007503,
+"shift_other": -0.023877675490760815,
+"specific": -0.1628249065167422,
+"p": 0.4062968515742129,
+"members_perturbed": [
+"MFT1",
+"TEX1",
+"THP2"
+],
+"q": 0.5391246684350133,
+"independent": false
+},
+{
+"complex": "Nuclear pore complex [CPX-824]",
+"n_pert": 16,
+"n_meas": 33,
+"shift": -0.22726086428390063,
+"shift_other": -0.06516716174932843,
+"specific": -0.1620937025345722,
+"p": 0.0029985007496251873,
+"members_perturbed": [
+"POM34",
+"NUP2",
+"NUP53",
+"POM152",
+"NUP42",
+"NUP133",
+"NUP60",
+"MLP2",
+"MLP1",
+"ASM4",
+"SEH1",
+"NUP188",
+"NUP100",
+"NUP170",
+"NUP157",
+"NUP120"
+],
+"q": 0.012170385395537525,
+"independent": true
+},
+{
+"complex": "ESCRT-III complex [CPX-1624]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.1308220184101518,
+"shift_other": 0.02642797324088462,
+"specific": -0.15724999165103642,
+"p": 0.512743628185907,
+"members_perturbed": [
+"SNF7",
+"VPS24",
+"DID4"
+],
+"q": 0.6432601880877743,
+"independent": false
+},
+{
+"complex": "NineTeen complex [CPX-1885]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": -0.08837530936948364,
+"shift_other": 0.06680921758755716,
+"specific": -0.1551845269570408,
+"p": 0.2658670664667666,
+"members_perturbed": [
+"SYF2",
+"SNT309",
+"NTC20",
+"ISY1"
+],
+"q": 0.4216300940438872,
+"independent": false
+},
+{
+"complex": "CORVET tethering complex [CPX-1626]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": -0.12435247358900199,
+"shift_other": -0.012362641224685937,
+"specific": -0.11198983236431606,
+"p": 0.3073463268365817,
+"members_perturbed": [
+"VPS16",
+"VPS8",
+"PEP5",
+"PEP3",
+"VPS3"
+],
+"q": 0.4610194902548725,
+"independent": false
+},
+{
+"complex": "CCAAT-binding factor complex [CPX-1830]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.09916553787896437,
+"shift_other": 0.006863177136611126,
+"specific": -0.1060287150155755,
+"p": 0.7241379310344828,
+"members_perturbed": [
+"HAP3",
+"HAP5",
+"HAP4",
+"HAP2"
+],
+"q": 0.8468731735827002,
+"independent": false
+},
+{
+"complex": "Anaphase-Promoting Complex, CDC20 variant [CPX-760]",
+"n_pert": 5,
+"n_meas": 14,
+"shift": -0.07613766568387215,
+"shift_other": 0.01650906279235263,
+"specific": -0.09264672847622478,
+"p": 0.1774112943528236,
+"members_perturbed": [
+"CDC26",
+"DOC1",
+"SWM1",
+"APC9",
+"MND2"
+],
+"q": 0.3308480894687792,
+"independent": false
+},
+{
+"complex": "CUL8-MMS1-MMS22-CTF4 E3 ubiquitin ligase complex [CPX-1165]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.08098385901930831,
+"shift_other": 0.00031827676479587554,
+"specific": -0.08130213578410418,
+"p": 0.5317341329335332,
+"members_perturbed": [
+"MMS22",
+"CTF4",
+"MMS1"
+],
+"q": 0.6551724137931034,
+"independent": false
+},
+{
+"complex": "CUL8-MMS1-MMS22-ESC4 E3 ubiquitin ligase complex [CPX-1157]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.16266471836023924,
+"shift_other": -0.08471543395978706,
+"specific": -0.07794928440045218,
+"p": 0.5567216391804098,
+"members_perturbed": [
+"MMS22",
+"RTT107",
+"MMS1"
+],
+"q": 0.6739261947973382,
+"independent": false
+},
+{
+"complex": "HOPS tethering complex [CPX-1625]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": -0.0732120908642101,
+"shift_other": -0.04598410976502062,
+"specific": -0.02722798109918948,
+"p": 0.8050974512743628,
+"members_perturbed": [
+"VPS16",
+"VPS41",
+"VAM6",
+"PEP5",
+"PEP3"
+],
+"q": 0.8546419098143235,
+"independent": false
+},
+{
+"complex": "SLIK (SAGA-like) complex [CPX-675]",
+"n_pert": 13,
+"n_meas": 18,
+"shift": -0.12309210385263898,
+"shift_other": -0.10414559998064245,
+"specific": -0.018946503871996534,
+"p": 0.7661169415292354,
+"members_perturbed": [
+"SGF11",
+"SUS1",
+"HFI1",
+"SGF29",
+"GCN5",
+"SPT20",
+"SPT7",
+"UBP8",
+"CHD1",
+"SGF73",
+"NGG1",
+"ADA2",
+"SPT3"
+],
+"q": 0.8489326765188835,
+"independent": false
+},
+{
+"complex": "Anaphase-Promoting complex AMA1 variant [CPX-762]",
+"n_pert": 6,
+"n_meas": 14,
+"shift": 0.0038360716593177865,
+"shift_other": 0.020885211492538545,
+"specific": -0.017049139833220758,
+"p": 0.775112443778111,
+"members_perturbed": [
+"CDC26",
+"DOC1",
+"SWM1",
+"APC9",
+"AMA1",
+"MND2"
+],
+"q": 0.8489326765188835,
+"independent": false
+},
+{
+"complex": "RNA polymerase I upstream activating factor complex [CPX-1101]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": 0.006344759245282439,
+"shift_other": 0.010843620064593973,
+"specific": -0.004498860819311534,
+"p": 0.9865067466266867,
+"members_perturbed": [
+"HHT1",
+"UAF30",
+"HHF1"
+],
+"q": 0.9865067466266867,
+"independent": false
+},
+{
+"complex": "SAGA complex [CPX-656]",
+"n_pert": 14,
+"n_meas": 19,
+"shift": -0.10256789280289766,
+"shift_other": -0.12165076349743796,
+"specific": 0.019082870694540302,
+"p": 0.7636181909045477,
+"members_perturbed": [
+"SGF11",
+"SUS1",
+"HFI1",
+"SGF29",
+"SPT8",
+"GCN5",
+"SPT20",
+"SPT7",
+"UBP8",
+"CHD1",
+"SGF73",
+"NGG1",
+"ADA2",
+"SPT3"
+],
+"q": 0.8489326765188835,
+"independent": false
+},
+{
+"complex": "U2 small nuclear ribonucleoprotein complex [CPX-26]",
+"n_pert": 6,
+"n_meas": 21,
+"shift": 0.07966568005525736,
+"shift_other": 0.05439724904916422,
+"specific": 0.025268431006093134,
+"p": 0.8520739630184908,
+"members_perturbed": [
+"BUD13",
+"MSL1",
+"LEA1",
+"PML1",
+"CUS2",
+"IST3"
+],
+"q": 0.8775090066906845,
+"independent": false
+},
+{
+"complex": "ADA complex [CPX-608]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.03301907347175036,
+"shift_other": 0.0041603575858986785,
+"specific": 0.028858715885851677,
+"p": 0.7976011994002998,
+"members_perturbed": [
+"SGF29",
+"GCN5",
+"AHC1",
+"NGG1",
+"ADA2"
+],
+"q": 0.8546419098143235,
+"independent": false
+},
+{
+"complex": "Shu complex [CPX-3087]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.2716949288696618,
+"shift_other": 0.22380087463460707,
+"specific": 0.04789405423505472,
+"p": 0.8935532233883059,
+"members_perturbed": [
+"SHU1",
+"PSY3",
+"CSM2"
+],
+"q": 0.9066937119675458,
+"independent": false
+},
+{
+"complex": "UTP-C complex variant 3 [CPX-773]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.04309191907244725,
+"shift_other": -0.10621459159119206,
+"specific": 0.06312267251874482,
+"p": 0.7666166916541729,
+"members_perturbed": [
+"CKB1",
+"CKA2",
+"CKB2"
+],
+"q": 0.8489326765188835,
+"independent": false
+},
+{
+"complex": "CCR4-NOT mRNA deadenylase complex [CPX-1800]",
+"n_pert": 5,
+"n_meas": 9,
+"shift": -0.05906994848235483,
+"shift_other": -0.1338996227979587,
+"specific": 0.07482967431560386,
+"p": 0.4917541229385307,
+"members_perturbed": [
+"MOT2",
+"CAF130",
+"CCR4",
+"CAF40",
+"NOT3"
+],
+"q": 0.6283524904214559,
+"independent": false
+},
+{
+"complex": "PRP19-associated complex [CPX-1651]",
+"n_pert": 13,
+"n_meas": 43,
+"shift": 0.11427626616796643,
+"shift_other": 0.038007213657948784,
+"specific": 0.07626905251001764,
+"p": 0.24687656171914044,
+"members_perturbed": [
+"CDC40",
+"CWC15",
+"SYF2",
+"BUD13",
+"SNT309",
+"ECM2",
+"MSL1",
+"LEA1",
+"NTC20",
+"ISY1",
+"CWC21",
+"IST3",
+"CWC27"
+],
+"q": 0.415475189234651,
+"independent": false
+},
+{
+"complex": "GID E3 ubiquitin ligase complex, GID11 variant [CPX-7885]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.15461342295801908,
+"shift_other": 0.07799189756620165,
+"specific": 0.07662152539181744,
+"p": 0.8365817091454273,
+"members_perturbed": [
+"VID30",
+"VID28",
+"RMD5"
+],
+"q": 0.8746081504702194,
+"independent": false
+},
+{
+"complex": "CURI complex variant 3 [CPX-776]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": -0.0421306401175957,
+"shift_other": -0.13087836989740412,
+"specific": 0.08874772977980841,
+"p": 0.671664167916042,
+"members_perturbed": [
+"CKB1",
+"CKA2",
+"CKB2"
+],
+"q": 0.7990487514863258,
+"independent": false
+},
+{
+"complex": "CKM complex [CPX-1853]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.058277745110402374,
+"shift_other": -0.15455502692595524,
+"specific": 0.09627728181555287,
+"p": 0.3563218390804598,
+"members_perturbed": [
+"SRB8",
+"SSN2",
+"SSN3",
+"SSN8"
+],
+"q": 0.49172413793103453,
+"independent": false
+},
+{
+"complex": "Core mediator complex [CPX-3226]",
+"n_pert": 10,
+"n_meas": 21,
+"shift": 0.04374994495387915,
+"shift_other": -0.06245440988592144,
+"specific": 0.10620435483980059,
+"p": 0.04297851074462768,
+"members_perturbed": [
+"NUT1",
+"PGD1",
+"MED2",
+"SRB5",
+"MED1",
+"GAL11",
+"SIN4",
+"CSE2",
+"SOH1",
+"SRB2"
+],
+"q": 0.11405835543766576,
+"independent": false
+},
+{
+"complex": "COMPASS complex [CPX-1039]",
+"n_pert": 7,
+"n_meas": 8,
+"shift": 0.10262382058481524,
+"shift_other": -0.009053649256318153,
+"specific": 0.1116774698411334,
+"p": 0.3373313343328336,
+"members_perturbed": [
+"SWD1",
+"BRE2",
+"SHG1",
+"SWD3",
+"SPP1",
+"SET1",
+"SDC1"
+],
+"q": 0.48491379310344823,
+"independent": false
+},
+{
+"complex": "RPD3S histone deacetylase complex [CPX-1851]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": 0.10507601250618522,
+"shift_other": -0.01357128812214115,
+"specific": 0.11864730062832636,
+"p": 0.2928535732133933,
+"members_perturbed": [
+"RCO1",
+"RPD3",
+"EAF3",
+"SIN3",
+"UME1"
+],
+"q": 0.4490421455938697,
+"independent": false
+},
+{
+"complex": "RSC chromatin remodelling complex, variant RSC2 [CPX-1888]",
+"n_pert": 6,
+"n_meas": 15,
+"shift": -0.08599608182655584,
+"shift_other": -0.2255732653493891,
+"specific": 0.13957718352283327,
+"p": 0.1934032983508246,
+"members_perturbed": [
+"HTL1",
+"LDB7",
+"RSC30",
+"NPL6",
+"RSC2",
+"RTT102"
+],
+"q": 0.3511796733212341,
+"independent": false
+},
+{
+"complex": "RSC chromatin remodelling complex, variant RSC1 [CPX-1889]",
+"n_pert": 6,
+"n_meas": 15,
+"shift": -0.039949436517640526,
+"shift_other": -0.21329992269488615,
+"specific": 0.17335048617724563,
+"p": 0.07196401799100449,
+"members_perturbed": [
+"HTL1",
+"LDB7",
+"RSC30",
+"NPL6",
+"RSC1",
+"RTT102"
+],
+"q": 0.16896551724137934,
+"independent": false
+},
+{
+"complex": "SWI/SNF chromatin remodelling complex [CPX-1150]",
+"n_pert": 8,
+"n_meas": 12,
+"shift": 0.04949245908364224,
+"shift_other": -0.1677377364933504,
+"specific": 0.21723019557699264,
+"p": 0.04297851074462768,
+"members_perturbed": [
+"SNF6",
+"SNF11",
+"SWI3",
+"SNF2",
+"SWP82",
+"SNF12",
+"SNF5",
+"RTT102"
+],
+"q": 0.11405835543766576,
+"independent": false
+},
+{
+"complex": "UTP-C complex variant 1 [CPX-772]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": 0.10388718433932091,
+"shift_other": -0.12025372501958893,
+"specific": 0.22414090935890985,
+"p": 0.1724137931034483,
+"members_perturbed": [
+"CKA1",
+"CKB1",
+"CKA2",
+"CKB2"
+],
+"q": 0.3308480894687792,
+"independent": false
+},
+{
+"complex": "HRD1 E3 ubiquitin ligase complex [CPX-3070]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": 0.19199678867210576,
+"shift_other": -0.037500807362572025,
+"specific": 0.2294975960346778,
+"p": 0.0734632683658171,
+"members_perturbed": [
+"UBX2",
+"YOS9",
+"HRD3",
+"USA1",
+"HRD1",
+"DER1"
+],
+"q": 0.16896551724137934,
+"independent": false
+},
+{
+"complex": "GID E3 ubiquitin ligase complex, GID10 variant [CPX-7884]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.23871087432473756,
+"shift_other": 0.0010225034556169469,
+"specific": 0.23768837086912062,
+"p": 0.4362818590704648,
+"members_perturbed": [
+"VID30",
+"VID28",
+"RMD5"
+],
+"q": 0.5679895901106051,
+"independent": false
+},
+{
+"complex": "TRAMP complex variant 4-2 [CPX-1679]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.09665154036906048,
+"shift_other": -0.15101337754695035,
+"specific": 0.24766491791601083,
+"p": 0.2608695652173913,
+"members_perturbed": [
+"HUL4",
+"AIR2",
+"PAP2"
+],
+"q": 0.4216300940438872,
+"independent": false
+},
+{
+"complex": "NuA4 histone acetyltransferase complex [CPX-3155]",
+"n_pert": 6,
+"n_meas": 13,
+"shift": 0.19444268115482333,
+"shift_other": -0.0744869221709088,
+"specific": 0.2689296033257321,
+"p": 0.00399800099950025,
+"members_perturbed": [
+"EAF5",
+"EAF1",
+"EAF7",
+"EAF6",
+"EAF3",
+"YAF9"
+],
+"q": 0.01532567049808429,
+"independent": true
+},
+{
+"complex": "TREX-2 transcription-export complex [CPX-1686]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.24079925526796503,
+"shift_other": -0.03278358871780042,
+"specific": 0.27358284398576543,
+"p": 0.15592203898050974,
+"members_perturbed": [
+"THP1",
+"SUS1",
+"SEM1",
+"SAC3"
+],
+"q": 0.31643002028397565,
+"independent": false
+},
+{
+"complex": "Casein kinase II complex, CKA1-CKA2 variant [CPX-581]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.23873318994987458,
+"shift_other": -0.040525664880865946,
+"specific": 0.27925885483074053,
+"p": 0.13193403298350825,
+"members_perturbed": [
+"CKA1",
+"CKB1",
+"CKA2",
+"CKB2"
+],
+"q": 0.27586206896551724,
+"independent": false
+},
+{
+"complex": "CURI complex variant 1 [CPX-774]",
+"n_pert": 4,
+"n_meas": 7,
+"shift": 0.13085912253001908,
+"shift_other": -0.15785291651673322,
+"specific": 0.2887120390467523,
+"p": 0.11244377811094453,
+"members_perturbed": [
+"CKA1",
+"CKB1",
+"CKA2",
+"CKB2"
+],
+"q": 0.24245689655172414,
+"independent": false
+},
+{
+"complex": "RPD3L histone deacetylase complex [CPX-1852]",
+"n_pert": 10,
+"n_meas": 10,
+"shift": 0.25774617017715296,
+"shift_other": -0.042278800168451446,
+"specific": 0.3000249703456044,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"SDS3",
+"CTI6",
+"RXT2",
+"SAP30",
+"DEP1",
+"RPD3",
+"RXT3",
+"PHO23",
+"SIN3",
+"UME1"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "Global genome repair CUL3-RAD7-RAD16-ELC1 ubiquitin ligase complex [CPX-1191]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.3634082997657643,
+"shift_other": 0.04590017322824873,
+"specific": 0.31750812653751553,
+"p": 0.17541229385307347,
+"members_perturbed": [
+"RAD16",
+"CUL3",
+"RAD7",
+"ELC1"
+],
+"q": 0.3308480894687792,
+"independent": false
+},
+{
+"complex": "UTP-C complex variant 2 [CPX-771]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": 0.17593998552686252,
+"shift_other": -0.1651041871733233,
+"specific": 0.34104417270018583,
+"p": 0.06546726636681659,
+"members_perturbed": [
+"CKA1",
+"CKB1",
+"CKB2"
+],
+"q": 0.1673052362707535,
+"independent": false
+},
+{
+"complex": "COP9 signalosome complex [CPX-1894]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": 0.3414576974364285,
+"shift_other": -0.01167970952847895,
+"specific": 0.3531374069649075,
+"p": 0.0024987506246876563,
+"members_perturbed": [
+"CSN9",
+"YJR084W",
+"CSI1",
+"RRI2",
+"PCI8",
+"RRI1"
+],
+"q": 0.010775862068965518,
+"independent": true
+},
+{
+"complex": "INO80 chromatin remodeling complex [CPX-863]",
+"n_pert": 9,
+"n_meas": 15,
+"shift": 0.36639708878542887,
+"shift_other": -0.05263293928465089,
+"specific": 0.4190300280700798,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"ARP5",
+"ARP8",
+"IES5",
+"IES4",
+"IES2",
+"NHP10",
+"IES1",
+"IES3",
+"IES6"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "DNA-directed RNA Polymerase I complex [CPX-1664]",
+"n_pert": 3,
+"n_meas": 14,
+"shift": 0.28361167433072104,
+"shift_other": -0.1495683111452862,
+"specific": 0.4331799854760072,
+"p": 0.24437781109445278,
+"members_perturbed": [
+"RPA12",
+"RPA14",
+"RPA49"
+],
+"q": 0.415475189234651,
+"independent": false
+},
+{
+"complex": "CURI complex variant 2 [CPX-775]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": 0.2740548462333914,
+"shift_other": -0.21534283603723472,
+"specific": 0.4893976822706261,
+"p": 0.015492253873063468,
+"members_perturbed": [
+"CKA1",
+"CKB1",
+"CKB2"
+],
+"q": 0.0464767616191904,
+"independent": true
+},
+{
+"complex": "Swr1 chromatin remodelling complex [CPX-2122]",
+"n_pert": 8,
+"n_meas": 14,
+"shift": 0.5106158318811262,
+"shift_other": -0.013792099310683273,
+"specific": 0.5244079311918095,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"SWC7",
+"ARP6",
+"VPS71",
+"VPS72",
+"SWR1",
+"SWC5",
+"YAF9",
+"SWC3"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "PAF1 complex [CPX-1726]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": 0.36953830735058557,
+"shift_other": -0.1735619607825118,
+"specific": 0.5431002681330974,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"CDC73",
+"CTR9",
+"PAF1",
+"LEO1",
+"RTF1"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "SET3C histone deacetylase complex [CPX-1342]",
+"n_pert": 7,
+"n_meas": 7,
+"shift": 0.6082814791214458,
+"shift_other": -0.051244479381343695,
+"specific": 0.6595259585027895,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"HOS4",
+"SNT1",
+"HST1",
+"SET3",
+"SIF2",
+"HOS2",
+"CPR1"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "LSM1-7-PAT1 complex [CPX-112]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": 0.5228478421582476,
+"shift_other": -0.21505279843402186,
+"specific": 0.7379006405922695,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"LSM1",
+"LSM6",
+"LSM7",
+"PAT1"
+],
+"q": 0.0028735632183908046,
+"independent": false
+},
+{
+"complex": "TREX complex [CPX-1793]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.77097165143828,
+"shift_other": 0.004680653891060688,
+"specific": 0.7662909975472193,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"MFT1",
+"TEX1",
+"THP2"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "19S proteasome regulatory complex [CPX-26739]",
+"n_pert": 3,
+"n_meas": 19,
+"shift": 1.27411132293688,
+"shift_other": 0.35328166256635835,
+"specific": 0.9208296603705215,
+"p": 0.008995502248875561,
+"members_perturbed": [
+"SEM1",
+"RPN13",
+"RPN10"
+],
+"q": 0.031034482758620686,
+"independent": false
+},
+{
+"complex": "LSM1-7 complex [CPX-45]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.8288752660061468,
+"shift_other": -0.23301654673841335,
+"specific": 1.0618918127445602,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"LSM1",
+"LSM6",
+"LSM7"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "Elongator holoenzyme complex [CPX-779]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": 0.8254081354802781,
+"shift_other": -0.29488343291128843,
+"specific": 1.1202915683915666,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"ELP2",
+"IKI3",
+"ELP3",
+"ELP6",
+"ELP4",
+"IKI1"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "ISW2 chromatin remodeling complex [CPX-728]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 1.1548204527819839,
+"shift_other": -0.10668040926896212,
+"specific": 1.261500862050946,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"DLS1",
+"ITC1",
+"ISW2",
+"DPB4"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "GID E3 ubiquitin ligase complex, GID4 variant [CPX-301]",
+"n_pert": 4,
+"n_meas": 7,
+"shift": 1.3871003091119776,
+"shift_other": 0.05945173110315151,
+"specific": 1.327648578008826,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"VID30",
+"VID28",
+"VID24",
+"RMD5"
+],
+"q": 0.0028735632183908046,
+"independent": true
+},
+{
+"complex": "26S proteasome complex [CPX-2262]",
+"n_pert": 4,
+"n_meas": 33,
+"shift": 1.7259657675870563,
+"shift_other": 0.3510056592887241,
+"specific": 1.3749601082983323,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"SEM1",
+"RPN13",
+"PRE9",
+"RPN10"
+],
+"q": 0.0028735632183908046,
+"independent": true
+}
+]

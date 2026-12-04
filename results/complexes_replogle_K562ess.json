@@ -1,0 +1,8223 @@
+[
+{
+"complex": "40S ribosomal subunit, cytoplasmic [CORUM 305]",
+"n_pert": 32,
+"n_meas": 32,
+"shift": -4.033410857437769,
+"shift_other": -0.4423164706316407,
+"specific": -3.591094386806128,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"FAU",
+"RPS10",
+"RPS11",
+"RPS12",
+"RPS13",
+"RPS14",
+"RPS15",
+"RPS15A",
+"RPS16",
+"RPS17",
+"RPS18",
+"RPS19",
+"RPS2",
+"RPS20",
+"RPS21",
+"RPS23",
+"RPS24",
+"RPS25",
+"RPS26",
+"RPS27",
+"RPS27A",
+"RPS28",
+"RPS29",
+"RPS3",
+"RPS3A",
+"RPS4X",
+"RPS5",
+"RPS6",
+"RPS7",
+"RPS8",
+"RPS9",
+"RPSA"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "40S ribosomal subunit, cytoplasmic [CORUM 338]",
+"n_pert": 31,
+"n_meas": 31,
+"shift": -3.9425650576346016,
+"shift_other": -0.4170031310990607,
+"specific": -3.525561926535541,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"FAU",
+"RPS10",
+"RPS11",
+"RPS12",
+"RPS13",
+"RPS14",
+"RPS15",
+"RPS15A",
+"RPS16",
+"RPS17",
+"RPS18",
+"RPS19",
+"RPS2",
+"RPS20",
+"RPS21",
+"RPS23",
+"RPS24",
+"RPS25",
+"RPS26",
+"RPS27A",
+"RPS28",
+"RPS29",
+"RPS3",
+"RPS3A",
+"RPS4X",
+"RPS5",
+"RPS6",
+"RPS7",
+"RPS8",
+"RPS9",
+"RPSA"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "Ribosome, cytoplasmic [CORUM 306]",
+"n_pert": 78,
+"n_meas": 79,
+"shift": -2.4403154325931533,
+"shift_other": -0.3103286481042199,
+"specific": -2.1299867844889335,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"FAU",
+"RPL10",
+"RPL10A",
+"RPL11",
+"RPL12",
+"RPL13",
+"RPL13A",
+"RPL14",
+"RPL15",
+"RPL17",
+"RPL18",
+"RPL18A",
+"RPL19",
+"RPL21",
+"RPL23",
+"RPL23A",
+"RPL24",
+"RPL26",
+"RPL27",
+"RPL27A",
+"RPL28",
+"RPL29",
+"RPL3",
+"RPL30",
+"RPL31",
+"RPL32",
+"RPL34",
+"RPL35",
+"RPL35A",
+"RPL36",
+"RPL36A",
+"RPL37",
+"RPL37A",
+"RPL38",
+"RPL39",
+"RPL4",
+"RPL41",
+"RPL5",
+"RPL6",
+"RPL7",
+"RPL7A",
+"RPL8",
+"RPL9",
+"RPLP0",
+"RPLP1",
+"RPLP2",
+"RPS10",
+"RPS11",
+"RPS12",
+"RPS13",
+"RPS14",
+"RPS15",
+"RPS15A",
+"RPS16",
+"RPS17",
+"RPS18",
+"RPS19",
+"RPS2",
+"RPS20",
+"RPS21",
+"RPS23",
+"RPS24",
+"RPS25",
+"RPS26",
+"RPS27",
+"RPS27A",
+"RPS28",
+"RPS29",
+"RPS3",
+"RPS3A",
+"RPS4X",
+"RPS5",
+"RPS6",
+"RPS7",
+"RPS8",
+"RPS9",
+"RPSA",
+"UBA52"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "Respiratory chain complex I (gamma subunit), mitochondrial [CORUM 2919]",
+"n_pert": 3,
+"n_meas": 13,
+"shift": -0.7928861715764355,
+"shift_other": 0.358124352806972,
+"specific": -1.1510105243834075,
+"p": 0.06896551724137931,
+"members_perturbed": [
+"NDUFA6",
+"NDUFA8",
+"NDUFS5"
+],
+"q": 0.2142110762800418,
+"independent": false
+},
+{
+"complex": "TRBP-DNA-PK complex [CORUM 5179]",
+"n_pert": 4,
+"n_meas": 7,
+"shift": -1.1877221143356655,
+"shift_other": -0.30933212742712735,
+"specific": -0.8783899869085382,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"NUMA1",
+"TOP1",
+"XRCC5",
+"XRCC6"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "TRBP containing complex (DICER, RPL7A, EIF6, MOV10 and subunits of the 60S ribosomal particle) [CORUM 5380]",
+"n_pert": 24,
+"n_meas": 25,
+"shift": -1.1050470627437943,
+"shift_other": -0.3242357362712737,
+"specific": -0.7808113264725205,
+"p": 0.022488755622188907,
+"members_perturbed": [
+"DICER1",
+"EIF6",
+"RPL10A",
+"RPL11",
+"RPL12",
+"RPL13",
+"RPL14",
+"RPL15",
+"RPL18A",
+"RPL19",
+"RPL21",
+"RPL27",
+"RPL28",
+"RPL30",
+"RPL32",
+"RPL34",
+"RPL35A",
+"RPL36",
+"RPL37A",
+"RPL7",
+"RPL7A",
+"RPLP1",
+"RPLP2",
+"RSL24D1"
+],
+"q": 0.0970567347904995,
+"independent": false
+},
+{
+"complex": "60S ribosomal subunit, cytoplasmic [CORUM 308]",
+"n_pert": 46,
+"n_meas": 47,
+"shift": -1.1691723595913088,
+"shift_other": -0.4218552343037229,
+"specific": -0.7473171252875859,
+"p": 0.0079960019990005,
+"members_perturbed": [
+"RPL10",
+"RPL10A",
+"RPL11",
+"RPL12",
+"RPL13",
+"RPL13A",
+"RPL14",
+"RPL15",
+"RPL17",
+"RPL18",
+"RPL18A",
+"RPL19",
+"RPL21",
+"RPL23",
+"RPL23A",
+"RPL24",
+"RPL26",
+"RPL27",
+"RPL27A",
+"RPL28",
+"RPL29",
+"RPL3",
+"RPL30",
+"RPL31",
+"RPL32",
+"RPL34",
+"RPL35",
+"RPL35A",
+"RPL36",
+"RPL36A",
+"RPL37",
+"RPL37A",
+"RPL38",
+"RPL39",
+"RPL4",
+"RPL41",
+"RPL5",
+"RPL6",
+"RPL7",
+"RPL7A",
+"RPL8",
+"RPL9",
+"RPLP0",
+"RPLP1",
+"RPLP2",
+"UBA52"
+],
+"q": 0.04047359036531117,
+"independent": true
+},
+{
+"complex": "Respiratory chain complex I (early intermediate NDUFAF1 assembly), mitochondrial [CORUM 2884]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": -0.6141823253412256,
+"shift_other": 0.05428662047395109,
+"specific": -0.6684689458151767,
+"p": 0.010994502748625687,
+"members_perturbed": [
+"NDUFA6",
+"NDUFB6",
+"NDUFS3"
+],
+"q": 0.05431019430044014,
+"independent": false
+},
+{
+"complex": "EIF2B1-EIF2B2-EIF2B3-EIF2B4-EIF2B5 complex [CORUM 7292]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.7253401966284996,
+"shift_other": -0.1763187006665476,
+"specific": -0.5490214959619519,
+"p": 0.0029985007496251873,
+"members_perturbed": [
+"EIF2B1",
+"EIF2B2",
+"EIF2B3",
+"EIF2B4",
+"EIF2B5"
+],
+"q": 0.01756264724780467,
+"independent": true
+},
+{
+"complex": "COG1-COG8-COG2-COG3-COG4 subcomplex [CORUM 3551]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.39789944635374647,
+"shift_other": 0.1483718368436243,
+"specific": -0.5462712831973707,
+"p": 0.0014992503748125937,
+"members_perturbed": [
+"COG1",
+"COG2",
+"COG3",
+"COG4",
+"COG8"
+],
+"q": 0.009456810056510206,
+"independent": true
+},
+{
+"complex": "MNK1-eIF4F complex [CORUM 5253]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.9121552909761806,
+"shift_other": -0.3712327592866265,
+"specific": -0.5409225316895541,
+"p": 0.14492753623188406,
+"members_perturbed": [
+"EIF4A1",
+"EIF4E",
+"EIF4G1"
+],
+"q": 0.354911829799386,
+"independent": false
+},
+{
+"complex": "GATOR2-SESN2 complex [CORUM 11606]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.40449634452786803,
+"shift_other": 0.11308190818660294,
+"specific": -0.517578252714471,
+"p": 0.01899050474762619,
+"members_perturbed": [
+"MIOS",
+"SEC13",
+"SEH1L",
+"WDR24"
+],
+"q": 0.08463159724485583,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (NIPA, SKP1A, CUL1, RBX1) [CORUM 2192]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.5426180536434219,
+"shift_other": -0.04402611285260875,
+"specific": -0.4985919407908131,
+"p": 0.04297851074462768,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1"
+],
+"q": 0.15457183688857326,
+"independent": false
+},
+{
+"complex": "Elongator complex (ELP1, ELP2, ELP3, ELP4, ELP5, ELP6) [CORUM 6332]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": -0.43574026087198114,
+"shift_other": 0.05825573846274179,
+"specific": -0.49399599933472294,
+"p": 0.001999000499750125,
+"members_perturbed": [
+"ELP2",
+"ELP3",
+"ELP5",
+"ELP6"
+],
+"q": 0.012232689625336584,
+"independent": true
+},
+{
+"complex": "Respiratory chain complex I (intermediate VII/650kD), mitochondrial [CORUM 2904]",
+"n_pert": 4,
+"n_meas": 10,
+"shift": -0.5219537126860685,
+"shift_other": -0.04731856325665544,
+"specific": -0.47463514942941304,
+"p": 0.06546726636681659,
+"members_perturbed": [
+"NDUFA2",
+"NDUFA6",
+"NDUFS3",
+"NDUFS5"
+],
+"q": 0.20807425744492095,
+"independent": false
+},
+{
+"complex": "BRCC complex [CORUM 5400]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.3978933836802696,
+"shift_other": 0.05965081975960311,
+"specific": -0.45754420343987273,
+"p": 0.0399800099950025,
+"members_perturbed": [
+"BRCA1",
+"BRCA2",
+"RAD51"
+],
+"q": 0.14767391079235156,
+"independent": false
+},
+{
+"complex": "Respiratory chain complex I (intermediate), mitochondrial [CORUM 2905]",
+"n_pert": 5,
+"n_meas": 11,
+"shift": -0.43104970879768123,
+"shift_other": 0.0002492266746296998,
+"specific": -0.4312989354723109,
+"p": 0.030484757621189407,
+"members_perturbed": [
+"NDUFA2",
+"NDUFA6",
+"NDUFB6",
+"NDUFS3",
+"NDUFS5"
+],
+"q": 0.12134709344356949,
+"independent": false
+},
+{
+"complex": "53BP1-containing complex [CORUM 5231]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.4632016790557809,
+"shift_other": -0.04116366079800345,
+"specific": -0.4220380182577775,
+"p": 0.031984007996002,
+"members_perturbed": [
+"RPA1",
+"RPA2",
+"XRCC5",
+"XRCC6"
+],
+"q": 0.1260908007534694,
+"independent": false
+},
+{
+"complex": "SURF complex [CORUM 784]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.6400443713916726,
+"shift_other": -0.2207681193624443,
+"specific": -0.41927625202922825,
+"p": 0.05847076461769116,
+"members_perturbed": [
+"ETF1",
+"GSPT1",
+"SMG1",
+"UPF1"
+],
+"q": 0.1949025487256372,
+"independent": false
+},
+{
+"complex": "EIF2B2-EIF2B3-EIF2B4-EIF2B5 complex [CORUM 7291]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.5259517876002713,
+"shift_other": -0.13484325028001184,
+"specific": -0.3911085373202594,
+"p": 0.079960019990005,
+"members_perturbed": [
+"EIF2B2",
+"EIF2B3",
+"EIF2B4",
+"EIF2B5"
+],
+"q": 0.23068885137850656,
+"independent": false
+},
+{
+"complex": "FA complex (Fanconi anemia complex) [CORUM 2739]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": -0.42334059679419006,
+"shift_other": -0.03519127330351521,
+"specific": -0.3881493234906749,
+"p": 0.05297351324337831,
+"members_perturbed": [
+"RMI1",
+"RPA1",
+"TOP3A"
+],
+"q": 0.1809928369148759,
+"independent": false
+},
+{
+"complex": "Mitotic checkpoint complex [CORUM 190]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.42966056374033235,
+"shift_other": -0.07818215285067048,
+"specific": -0.35147841088966186,
+"p": 0.22688655672163918,
+"members_perturbed": [
+"BUB1B",
+"BUB3",
+"CDC20",
+"MAD2L1"
+],
+"q": 0.46819090454772616,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (SKP1A, SKP2, CUL1, CKS1B, RBX1) [CORUM 3036]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.4249653675276774,
+"shift_other": -0.08139848293475953,
+"specific": -0.34356688459291784,
+"p": 0.1329335332333833,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1",
+"SKP2"
+],
+"q": 0.33562973114669653,
+"independent": false
+},
+{
+"complex": "SIN3 complex [CORUM 283]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": -0.2854914167425092,
+"shift_other": 0.04252190749319394,
+"specific": -0.3280133242357032,
+"p": 0.11044477761119441,
+"members_perturbed": [
+"RBBP4",
+"SAP18",
+"SIN3A"
+],
+"q": 0.29027153090121605,
+"independent": false
+},
+{
+"complex": "GATOR2-CASTOR1 complex [CORUM 11605]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.4570872658070304,
+"shift_other": -0.1388300652872604,
+"specific": -0.31825720051977,
+"p": 0.06446776611694154,
+"members_perturbed": [
+"MIOS",
+"SEC13",
+"SEH1L",
+"WDR24"
+],
+"q": 0.20649831334332835,
+"independent": false
+},
+{
+"complex": "39S ribosomal subunit, mitochondrial [CORUM 324]",
+"n_pert": 37,
+"n_meas": 47,
+"shift": -0.51438487428609,
+"shift_other": -0.20442655906186805,
+"specific": -0.309958315224222,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"MRPL1",
+"MRPL10",
+"MRPL13",
+"MRPL14",
+"MRPL15",
+"MRPL16",
+"MRPL17",
+"MRPL18",
+"MRPL19",
+"MRPL2",
+"MRPL20",
+"MRPL21",
+"MRPL22",
+"MRPL24",
+"MRPL27",
+"MRPL28",
+"MRPL3",
+"MRPL32",
+"MRPL33",
+"MRPL34",
+"MRPL35",
+"MRPL36",
+"MRPL37",
+"MRPL38",
+"MRPL39",
+"MRPL4",
+"MRPL41",
+"MRPL43",
+"MRPL44",
+"MRPL45",
+"MRPL49",
+"MRPL50",
+"MRPL51",
+"MRPL53",
+"MRPL54",
+"MRPL55",
+"MRPL9"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "Set1B complex [CORUM 2730]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.34334983517828477,
+"shift_other": -0.03586295656657097,
+"specific": -0.3074868786117138,
+"p": 0.0944527736131934,
+"members_perturbed": [
+"CXXC1",
+"RBBP5",
+"WDR5",
+"WDR82"
+],
+"q": 0.26165971068519794,
+"independent": false
+},
+{
+"complex": "KNL1-MIS12-NDC80-SPC24-ZWINT complex [CORUM 7542]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.39819543625860926,
+"shift_other": -0.09360567022300234,
+"specific": -0.30458976603560695,
+"p": 0.1454272863568216,
+"members_perturbed": [
+"MIS12",
+"NDC80",
+"SPC24",
+"ZWINT"
+],
+"q": 0.354911829799386,
+"independent": false
+},
+{
+"complex": "NDC80 kinetochore complex [CORUM 127]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.4142368412913783,
+"shift_other": -0.1245767660169134,
+"specific": -0.28966007527446486,
+"p": 0.2928535732133933,
+"members_perturbed": [
+"NDC80",
+"NUF2",
+"SPC24",
+"SPC25"
+],
+"q": 0.5336442889666277,
+"independent": false
+},
+{
+"complex": "p27-cyclinE-Cdk2 - Ubiquitin E3 ligase (SKP1A, SKP2, CUL1, CKS1B, RBX1) complex [CORUM 3015]",
+"n_pert": 5,
+"n_meas": 7,
+"shift": -0.34120472068589053,
+"shift_other": -0.05484559724226392,
+"specific": -0.28635912344362663,
+"p": 0.07146426786606697,
+"members_perturbed": [
+"CDK2",
+"CUL1",
+"RBX1",
+"SKP1",
+"SKP2"
+],
+"q": 0.21544374871387834,
+"independent": false
+},
+{
+"complex": "KEOPS complex [CORUM 7555]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.2721970153994259,
+"shift_other": 0.01026249395310839,
+"specific": -0.28245950935253433,
+"p": 0.28335832083958024,
+"members_perturbed": [
+"OSGEP",
+"TP53RK",
+"TPRKB"
+],
+"q": 0.5256873825530674,
+"independent": false
+},
+{
+"complex": "TFIIH transcription factor core complex [CORUM 1037]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.34091994433317774,
+"shift_other": -0.0681538012717252,
+"specific": -0.2727661430614525,
+"p": 0.09645177411294353,
+"members_perturbed": [
+"ERCC3",
+"GTF2H1",
+"GTF2H2",
+"GTF2H3",
+"GTF2H4"
+],
+"q": 0.26540421064635467,
+"independent": false
+},
+{
+"complex": "55S ribosome, mitochondrial [CORUM 320]",
+"n_pert": 61,
+"n_meas": 77,
+"shift": -0.46080626196132446,
+"shift_other": -0.19340643363958812,
+"specific": -0.26739982832173637,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"DAP3",
+"MRPL1",
+"MRPL10",
+"MRPL13",
+"MRPL14",
+"MRPL15",
+"MRPL16",
+"MRPL17",
+"MRPL18",
+"MRPL19",
+"MRPL2",
+"MRPL20",
+"MRPL21",
+"MRPL22",
+"MRPL24",
+"MRPL27",
+"MRPL28",
+"MRPL3",
+"MRPL32",
+"MRPL33",
+"MRPL34",
+"MRPL35",
+"MRPL36",
+"MRPL37",
+"MRPL38",
+"MRPL39",
+"MRPL4",
+"MRPL41",
+"MRPL43",
+"MRPL44",
+"MRPL45",
+"MRPL49",
+"MRPL50",
+"MRPL51",
+"MRPL53",
+"MRPL54",
+"MRPL55",
+"MRPL9",
+"MRPS10",
+"MRPS11",
+"MRPS12",
+"MRPS14",
+"MRPS16",
+"MRPS18A",
+"MRPS18B",
+"MRPS2",
+"MRPS21",
+"MRPS22",
+"MRPS23",
+"MRPS24",
+"MRPS25",
+"MRPS26",
+"MRPS27",
+"MRPS28",
+"MRPS31",
+"MRPS34",
+"MRPS35",
+"MRPS5",
+"MRPS6",
+"MRPS7",
+"MRPS9"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "DONSON-MCM2-MCM7-PCNA-TICRR complex [CORUM 7696]",
+"n_pert": 5,
+"n_meas": 4,
+"shift": -0.48779996445983276,
+"shift_other": -0.22352008159781048,
+"specific": -0.2642798828620223,
+"p": 0.272863568215892,
+"members_perturbed": [
+"DONSON",
+"MCM2",
+"MCM7",
+"PCNA",
+"TICRR"
+],
+"q": 0.5198326762544654,
+"independent": false
+},
+{
+"complex": "Exocyst complex [CORUM 6167]",
+"n_pert": 7,
+"n_meas": 8,
+"shift": -0.15481589710403323,
+"shift_other": 0.10927970226685084,
+"specific": -0.26409559937088406,
+"p": 0.01649175412293853,
+"members_perturbed": [
+"EXOC1",
+"EXOC2",
+"EXOC3",
+"EXOC4",
+"EXOC5",
+"EXOC7",
+"EXOC8"
+],
+"q": 0.07683658170914544,
+"independent": false
+},
+{
+"complex": "BRAFT complex [CORUM 244]",
+"n_pert": 5,
+"n_meas": 10,
+"shift": -0.2873032938909922,
+"shift_other": -0.026769976427126835,
+"specific": -0.2605333174638653,
+"p": 0.06196901549225387,
+"members_perturbed": [
+"RMI1",
+"RPA1",
+"RPA2",
+"RPA3",
+"TOP3A"
+],
+"q": 0.201645209141461,
+"independent": false
+},
+{
+"complex": "MTA2 complex [CORUM 888]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": -0.304579837400576,
+"shift_other": -0.054682521478948254,
+"specific": -0.24989731592162773,
+"p": 0.239880059970015,
+"members_perturbed": [
+"CHD4",
+"RBBP4",
+"SIN3A"
+],
+"q": 0.4844868206290943,
+"independent": false
+},
+{
+"complex": "Respiratory chain complex I (holoenzyme), mitochondrial [CORUM 178]",
+"n_pert": 14,
+"n_meas": 44,
+"shift": -0.21936709396304402,
+"shift_other": 0.0260987198368041,
+"specific": -0.2454658137998481,
+"p": 0.04147926036981509,
+"members_perturbed": [
+"NDUFA11",
+"NDUFA2",
+"NDUFA4",
+"NDUFA6",
+"NDUFA8",
+"NDUFAB1",
+"NDUFB10",
+"NDUFB3",
+"NDUFB4",
+"NDUFB6",
+"NDUFB7",
+"NDUFB8",
+"NDUFS3",
+"NDUFS5"
+],
+"q": 0.15049997125331138,
+"independent": false
+},
+{
+"complex": "MVB12B-PDCD6-PDCD6IP-TSG101-VPS28-VPS37C complex [CORUM 8164]",
+"n_pert": 5,
+"n_meas": 4,
+"shift": -0.1815851951112669,
+"shift_other": 0.06233787601401325,
+"specific": -0.24392307112528014,
+"p": 0.19990004997501248,
+"members_perturbed": [
+"PDCD6",
+"PDCD6IP",
+"TSG101",
+"VPS28",
+"VPS37C"
+],
+"q": 0.4313632657355533,
+"independent": false
+},
+{
+"complex": "BLM complex II [CORUM 2738]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": -0.30836120551909263,
+"shift_other": -0.0691961086737716,
+"specific": -0.23916509684532103,
+"p": 0.14192903548225888,
+"members_perturbed": [
+"RMI1",
+"RPA1",
+"RPA2",
+"RPA3",
+"TOP3A"
+],
+"q": 0.3505476177573864,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (CUL1, FBXO17, RBX1, SKP1) [CORUM 6902]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.21963468765742097,
+"shift_other": 0.015317066044014088,
+"specific": -0.23495175370143506,
+"p": 0.3293353323338331,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "Set1A complex [CORUM 2731]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": -0.26098697306432156,
+"shift_other": -0.031696605750569436,
+"specific": -0.22929036731375213,
+"p": 0.15242378810594703,
+"members_perturbed": [
+"CXXC1",
+"RBBP5",
+"SETD1A",
+"WDR5",
+"WDR82"
+],
+"q": 0.35624233337876515,
+"independent": false
+},
+{
+"complex": "TRF2-Rap1 complex II [CORUM 1207]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.023640008472552234,
+"shift_other": 0.2515481324861635,
+"specific": -0.22790812401361124,
+"p": 0.28235882058970513,
+"members_perturbed": [
+"POT1",
+"TERF2",
+"TINF2"
+],
+"q": 0.5256873825530674,
+"independent": false
+},
+{
+"complex": "APC/C complex [CORUM 8007]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.24533928509337266,
+"shift_other": -0.01825796499515513,
+"specific": -0.22708132009821752,
+"p": 0.15942028985507245,
+"members_perturbed": [
+"ANAPC1",
+"ANAPC2",
+"ANAPC5",
+"CDC16",
+"CDC23",
+"CDC27"
+],
+"q": 0.36720403843022303,
+"independent": false
+},
+{
+"complex": "EIF2S1-NCK1-PPP1CA-PPP1R15B complex [CORUM 8247]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.2748116164809283,
+"shift_other": -0.053716742823363674,
+"specific": -0.2210948736575646,
+"p": 0.41379310344827586,
+"members_perturbed": [
+"EIF2S1",
+"PPP1CA",
+"PPP1R15B"
+],
+"q": 0.655039275728931,
+"independent": false
+},
+{
+"complex": "TFIIH transcription factor complex [CORUM 107]",
+"n_pert": 9,
+"n_meas": 9,
+"shift": -0.2994186748221427,
+"shift_other": -0.07983512492911374,
+"specific": -0.21958354989302895,
+"p": 0.0239880059970015,
+"members_perturbed": [
+"CCNH",
+"CDK7",
+"ERCC2",
+"ERCC3",
+"GTF2H1",
+"GTF2H2",
+"GTF2H3",
+"GTF2H4",
+"MNAT1"
+],
+"q": 0.1024487756121939,
+"independent": false
+},
+{
+"complex": "COA3-HSPA9-TIMM44-TIM23(sort) complex, mitochondrial [CORUM 8563]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": -0.5118969879168341,
+"shift_other": -0.29627045490840614,
+"specific": -0.215626533008428,
+"p": 0.511744127936032,
+"members_perturbed": [
+"HSPA9",
+"ROMO1",
+"TIMM44"
+],
+"q": 0.7235003188061142,
+"independent": false
+},
+{
+"complex": "TFIIH transcription factor subcomplex, cdk7-specific [CORUM 8104]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.28850897524149194,
+"shift_other": -0.07474393245441964,
+"specific": -0.2137650427870723,
+"p": 0.11894052973513243,
+"members_perturbed": [
+"ERCC2",
+"ERCC3",
+"GTF2H1",
+"GTF2H2",
+"GTF2H3",
+"GTF2H4"
+],
+"q": 0.3067019949144924,
+"independent": false
+},
+{
+"complex": "TFIIH transcription factor subcomplex, p63-specific [CORUM 8105]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.28527232477348663,
+"shift_other": -0.07177832883401412,
+"specific": -0.2134939959394725,
+"p": 0.15292353823088456,
+"members_perturbed": [
+"CCNH",
+"CDK7",
+"ERCC2",
+"ERCC3",
+"MNAT1"
+],
+"q": 0.35624233337876515,
+"independent": false
+},
+{
+"complex": "CENP-H-I complex [CORUM 7394]",
+"n_pert": 4,
+"n_meas": 9,
+"shift": -0.20475037651690003,
+"shift_other": 0.001992513002381002,
+"specific": -0.20674288951928105,
+"p": 0.2888555722138931,
+"members_perturbed": [
+"CENPH",
+"CENPI",
+"CENPK",
+"CENPN"
+],
+"q": 0.5310797516040187,
+"independent": false
+},
+{
+"complex": "CAK-ERCC2 complex [CORUM 1030]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.26385500545399565,
+"shift_other": -0.06652725598299747,
+"specific": -0.19732774947099818,
+"p": 0.3258370814592704,
+"members_perturbed": [
+"CCNH",
+"CDK7",
+"ERCC2",
+"MNAT1"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "9-1-1-RAD17-RFC complex [CORUM 274]",
+"n_pert": 7,
+"n_meas": 7,
+"shift": -0.2055390127957289,
+"shift_other": -0.01150068375927415,
+"specific": -0.19403832903645474,
+"p": 0.15642178910544727,
+"members_perturbed": [
+"HUS1",
+"RAD17",
+"RAD9A",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.3623329578148779,
+"independent": false
+},
+{
+"complex": "SMC5-6-NSMCE4A complex [CORUM 7962]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": -0.14777059290153927,
+"shift_other": 0.044805440186125256,
+"specific": -0.19257603308766452,
+"p": 0.4007996001999001,
+"members_perturbed": [
+"NSMCE1",
+"NSMCE2",
+"SMC5",
+"SMC6"
+],
+"q": 0.6469599845746418,
+"independent": false
+},
+{
+"complex": "NPC subcomplex (NUP96, NUP107, NUP133, NUP160) [CORUM 1347]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.30332649238251375,
+"shift_other": -0.11490586061797774,
+"specific": -0.188420631764536,
+"p": 0.21539230384807595,
+"members_perturbed": [
+"NUP107",
+"NUP133",
+"NUP160",
+"NUP98"
+],
+"q": 0.4573228849492779,
+"independent": false
+},
+{
+"complex": "MMXD complex [CORUM 6895]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.1475995819259071,
+"shift_other": 0.0391499178963181,
+"specific": -0.18674949982222522,
+"p": 0.47876061969015493,
+"members_perturbed": [
+"CIAO1",
+"ERCC2",
+"MMS19"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "Condensin II [CORUM 160]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.2596342337478135,
+"shift_other": -0.07701524268404293,
+"specific": -0.1826189910637706,
+"p": 0.344327836081959,
+"members_perturbed": [
+"NCAPD3",
+"NCAPG2",
+"NCAPH2",
+"SMC2",
+"SMC4"
+],
+"q": 0.5833653421223272,
+"independent": false
+},
+{
+"complex": "PRAME complex [CORUM 7556]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": -0.22353407825812857,
+"shift_other": -0.0417489428769863,
+"specific": -0.18178513538114227,
+"p": 0.5422288855572214,
+"members_perturbed": [
+"CUL2",
+"OSGEP",
+"RBX1"
+],
+"q": 0.7424121272696985,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (SKP1A, SKP2, CUL1, RBX1) [CORUM 1051]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.3020030364014172,
+"shift_other": -0.12090791808778559,
+"specific": -0.1810951183136316,
+"p": 0.4352823588205897,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1",
+"SKP2"
+],
+"q": 0.6785770612792463,
+"independent": false
+},
+{
+"complex": "TFIIH transcription factor complex [CORUM 1029]",
+"n_pert": 9,
+"n_meas": 10,
+"shift": -0.2820597338982369,
+"shift_other": -0.1029959797687381,
+"specific": -0.17906375412949882,
+"p": 0.06796601699150424,
+"members_perturbed": [
+"CCNH",
+"CDK7",
+"ERCC2",
+"ERCC3",
+"GTF2H1",
+"GTF2H2",
+"GTF2H3",
+"GTF2H4",
+"MNAT1"
+],
+"q": 0.21271806844669267,
+"independent": false
+},
+{
+"complex": "Neddylin ligase (FBXO11, SKP1, CUL1, RBX1) [CORUM 1260]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.17928012935529303,
+"shift_other": -0.0003450422184073265,
+"specific": -0.1789350871368857,
+"p": 0.40679660169915044,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1"
+],
+"q": 0.6531109445277361,
+"independent": false
+},
+{
+"complex": "Respiratory chain complex I (lambda subunit), mitochondrial [CORUM 2920]",
+"n_pert": 3,
+"n_meas": 16,
+"shift": -0.20225959370209545,
+"shift_other": -0.025003633129511125,
+"specific": -0.17725596057258433,
+"p": 0.4672663668165917,
+"members_perturbed": [
+"NDUFA11",
+"NDUFA2",
+"NDUFS3"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "5S-DNA-TFIIIA-TFIIIC2 subcomplex [CORUM 1113]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.25146417275974325,
+"shift_other": -0.0821678257692402,
+"specific": -0.16929634699050305,
+"p": 0.328335832083958,
+"members_perturbed": [
+"GTF3A",
+"GTF3C1",
+"GTF3C2",
+"GTF3C3",
+"GTF3C4",
+"GTF3C5"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (FBXW7, CUL1, SKP1A, RBX1) [CORUM 1215]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.1858223607558782,
+"shift_other": -0.017154230461826517,
+"specific": -0.1686681302940517,
+"p": 0.47176411794102946,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "MCPH1-Condensin II complex [CORUM 7699]",
+"n_pert": 6,
+"n_meas": 8,
+"shift": -0.20550305901220287,
+"shift_other": -0.048437430858463255,
+"specific": -0.15706562815373962,
+"p": 0.2463768115942029,
+"members_perturbed": [
+"NCAPD3",
+"NCAPG2",
+"NCAPH2",
+"SMC2",
+"SMC4",
+"TERF2"
+],
+"q": 0.49375312343828087,
+"independent": false
+},
+{
+"complex": "COG complex [CORUM 162]",
+"n_pert": 6,
+"n_meas": 8,
+"shift": -0.09324421605394506,
+"shift_other": 0.057666634895276486,
+"specific": -0.15091085094922155,
+"p": 0.21639180409795103,
+"members_perturbed": [
+"COG1",
+"COG2",
+"COG3",
+"COG4",
+"COG6",
+"COG8"
+],
+"q": 0.4573228849492779,
+"independent": false
+},
+{
+"complex": "SMC5-6-EID3 complex [CORUM 7963]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.10949776698944756,
+"shift_other": 0.0396100560559427,
+"specific": -0.14910782304539028,
+"p": 0.5297351324337831,
+"members_perturbed": [
+"NSMCE1",
+"NSMCE2",
+"SMC5",
+"SMC6"
+],
+"q": 0.7340437525345072,
+"independent": false
+},
+{
+"complex": "28S ribosomal subunit, mitochondrial [CORUM 315]",
+"n_pert": 24,
+"n_meas": 30,
+"shift": -0.3473305009759355,
+"shift_other": -0.20004146075561,
+"specific": -0.1472890402203255,
+"p": 0.07896051974012994,
+"members_perturbed": [
+"DAP3",
+"MRPS10",
+"MRPS11",
+"MRPS12",
+"MRPS14",
+"MRPS16",
+"MRPS18A",
+"MRPS18B",
+"MRPS2",
+"MRPS21",
+"MRPS22",
+"MRPS23",
+"MRPS24",
+"MRPS25",
+"MRPS26",
+"MRPS27",
+"MRPS28",
+"MRPS31",
+"MRPS34",
+"MRPS35",
+"MRPS5",
+"MRPS6",
+"MRPS7",
+"MRPS9"
+],
+"q": 0.22960151130108702,
+"independent": false
+},
+{
+"complex": "CCNC-CDK8-MED1-MED6-MED7 complex [CORUM 2626]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.07637788901731073,
+"shift_other": 0.07036146574457106,
+"specific": -0.14673935476188177,
+"p": 0.4592703648175912,
+"members_perturbed": [
+"MED1",
+"MED6",
+"MED7"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "GATOR complex [CORUM 6217]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": -0.20889730690003677,
+"shift_other": -0.062220225979635016,
+"specific": -0.14667708092040177,
+"p": 0.33833083458270863,
+"members_perturbed": [
+"MIOS",
+"SEC13",
+"SEH1L",
+"WDR24"
+],
+"q": 0.5779818424121272,
+"independent": false
+},
+{
+"complex": "Condensin I complex [CORUM 10]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.30603474444737105,
+"shift_other": -0.16026889241632744,
+"specific": -0.1457658520310436,
+"p": 0.5387306346826587,
+"members_perturbed": [
+"NCAPD2",
+"NCAPG",
+"NCAPH",
+"SMC2",
+"SMC4"
+],
+"q": 0.7412065779190942,
+"independent": false
+},
+{
+"complex": "PSO4-WRN complex [CORUM 7937]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.0432142095299954,
+"shift_other": 0.09911509731696047,
+"specific": -0.14232930684695588,
+"p": 0.45977011494252873,
+"members_perturbed": [
+"BCAS2",
+"CDC5L",
+"PLRG1",
+"PRPF19"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "NAT complex [CORUM 229]",
+"n_pert": 4,
+"n_meas": 7,
+"shift": -0.011234934923784898,
+"shift_other": 0.13079135003004488,
+"specific": -0.1420262849538298,
+"p": 0.46926536731634183,
+"members_perturbed": [
+"MED10",
+"MED14",
+"MED21",
+"MED6"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "SIN3-ING1b complex II [CORUM 739]",
+"n_pert": 5,
+"n_meas": 16,
+"shift": -0.16441864244331011,
+"shift_other": -0.02654358724477042,
+"specific": -0.1378750551985397,
+"p": 0.27386306846576713,
+"members_perturbed": [
+"ACTL6A",
+"RBBP4",
+"SAP18",
+"SIN3A",
+"SMARCB1"
+],
+"q": 0.5198326762544654,
+"independent": false
+},
+{
+"complex": "MVB12B-PDCD6-PDCD6IP-TSG101-VPS28-VPS37D complex [CORUM 8165]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.016031369514839987,
+"shift_other": 0.12004324860584861,
+"specific": -0.1360746181206886,
+"p": 0.5497251374312844,
+"members_perturbed": [
+"PDCD6",
+"PDCD6IP",
+"TSG101",
+"VPS28"
+],
+"q": 0.7463155839298894,
+"independent": false
+},
+{
+"complex": "HAUS augmin-like complex [CORUM 6435]",
+"n_pert": 7,
+"n_meas": 6,
+"shift": -0.1008458901043935,
+"shift_other": 0.03224591983130379,
+"specific": -0.1330918099356973,
+"p": 0.32283858070964516,
+"members_perturbed": [
+"HAUS1",
+"HAUS3",
+"HAUS4",
+"HAUS5",
+"HAUS6",
+"HAUS7",
+"HAUS8"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "ER membrane protein complex (EMC8) [CORUM 7960]",
+"n_pert": 5,
+"n_meas": 9,
+"shift": -0.15173253878967016,
+"shift_other": -0.021582484422963927,
+"specific": -0.13015005436670624,
+"p": 0.38980509745127434,
+"members_perturbed": [
+"EMC1",
+"EMC3",
+"EMC4",
+"EMC7",
+"MMGT1"
+],
+"q": 0.6392803598200899,
+"independent": false
+},
+{
+"complex": "Sororin-cohesin complex [CORUM 5432]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": -0.18223376182030895,
+"shift_other": -0.052529157709212945,
+"specific": -0.12970460411109602,
+"p": 0.49025487256371814,
+"members_perturbed": [
+"CDCA5",
+"RAD21",
+"SMC1A",
+"SMC3"
+],
+"q": 0.6979322838580709,
+"independent": false
+},
+{
+"complex": "transcription factor IIIC multisubunit complex [CORUM 1105]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.19256089785627262,
+"shift_other": -0.06397622700703944,
+"specific": -0.1285846708492332,
+"p": 0.4827586206896552,
+"members_perturbed": [
+"GTF3C1",
+"GTF3C2",
+"GTF3C3",
+"GTF3C4",
+"GTF3C5"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "LARC complex (LCR-associated remodeling complex) [CORUM 778]",
+"n_pert": 7,
+"n_meas": 19,
+"shift": -0.2256992301728054,
+"shift_other": -0.10261179547916129,
+"specific": -0.12308743469364412,
+"p": 0.2783608195902049,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"CHD4",
+"HNRNPC",
+"RBBP4",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.5235226423485505,
+"independent": false
+},
+{
+"complex": "MLL-HCF complex [CORUM 1256]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": -0.17071495822093788,
+"shift_other": -0.05005395859552953,
+"specific": -0.12066099962540835,
+"p": 0.5482258870564718,
+"members_perturbed": [
+"HCFC1",
+"RBBP5",
+"WDR5"
+],
+"q": 0.7463155839298894,
+"independent": false
+},
+{
+"complex": "Nup 107-160 subcomplex [CORUM 87]",
+"n_pert": 8,
+"n_meas": 9,
+"shift": -0.22297142154342503,
+"shift_other": -0.10503240192781207,
+"specific": -0.11793901961561296,
+"p": 0.2063968015992004,
+"members_perturbed": [
+"NUP107",
+"NUP133",
+"NUP160",
+"NUP43",
+"NUP85",
+"NUP98",
+"SEC13",
+"SEH1L"
+],
+"q": 0.44305072594592754,
+"independent": false
+},
+{
+"complex": "MCM2-MCM4-MCM6-MCM7 complex [CORUM 2792]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.2865333420823566,
+"shift_other": -0.17676076545021738,
+"specific": -0.10977257663213921,
+"p": 0.7451274362818591,
+"members_perturbed": [
+"MCM2",
+"MCM4",
+"MCM6",
+"MCM7"
+],
+"q": 0.8679041161237563,
+"independent": false
+},
+{
+"complex": "Anaphase-promoting complex [CORUM 93]",
+"n_pert": 7,
+"n_meas": 7,
+"shift": -0.1503878994049733,
+"shift_other": -0.041459639140699195,
+"specific": -0.1089282602642741,
+"p": 0.4127936031984008,
+"members_perturbed": [
+"ANAPC1",
+"ANAPC2",
+"ANAPC4",
+"ANAPC5",
+"CDC16",
+"CDC23",
+"CDC27"
+],
+"q": 0.655039275728931,
+"independent": false
+},
+{
+"complex": "TIN2 complex [CORUM 1198]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.02142927745710356,
+"shift_other": 0.08708569047371509,
+"specific": -0.10851496793081865,
+"p": 0.5577211394302849,
+"members_perturbed": [
+"ACD",
+"POT1",
+"TERF2",
+"TINF2"
+],
+"q": 0.7521896946263711,
+"independent": false
+},
+{
+"complex": "LAS1L-PELP1-TEX10-WDR18-NOL9-SENP3  complex [CORUM 6855]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.4478541660129399,
+"shift_other": -0.34291424682443655,
+"specific": -0.10493991918850337,
+"p": 0.5297351324337831,
+"members_perturbed": [
+"LAS1L",
+"NOL9",
+"PELP1",
+"TEX10",
+"WDR18"
+],
+"q": 0.7340437525345072,
+"independent": false
+},
+{
+"complex": "SIN3-SAP25 complex [CORUM 691]",
+"n_pert": 4,
+"n_meas": 10,
+"shift": -0.08133061446891525,
+"shift_other": 0.02209304122536325,
+"specific": -0.1034236556942785,
+"p": 0.44227886056971516,
+"members_perturbed": [
+"RBBP4",
+"SAP130",
+"SAP18",
+"SIN3A"
+],
+"q": 0.6817080181713654,
+"independent": false
+},
+{
+"complex": "SAP complex (Sin3-associated protein complex) [CORUM 591]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": -0.09991759307074032,
+"shift_other": 0.003435443447442642,
+"specific": -0.10335303651818295,
+"p": 0.5317341329335332,
+"members_perturbed": [
+"RBBP4",
+"SAP130",
+"SIN3A"
+],
+"q": 0.7340437525345072,
+"independent": false
+},
+{
+"complex": "PC2 complex [CORUM 300]",
+"n_pert": 9,
+"n_meas": 11,
+"shift": 0.003398908778787485,
+"shift_other": 0.10431530168723246,
+"specific": -0.10091639290844498,
+"p": 0.28085957021489255,
+"members_perturbed": [
+"MED10",
+"MED14",
+"MED17",
+"MED20",
+"MED21",
+"MED27",
+"MED31",
+"MED6",
+"MED7"
+],
+"q": 0.5256873825530674,
+"independent": false
+},
+{
+"complex": "TRAP-SMCC mediator complex [CORUM 867]",
+"n_pert": 9,
+"n_meas": 9,
+"shift": 0.03510010738881772,
+"shift_other": 0.13165629214812324,
+"specific": -0.09655618475930552,
+"p": 0.1409295352323838,
+"members_perturbed": [
+"MED1",
+"MED11",
+"MED17",
+"MED18",
+"MED19",
+"MED22",
+"MED29",
+"MED4",
+"MED8"
+],
+"q": 0.35018854209259004,
+"independent": false
+},
+{
+"complex": "Cleavage and polyadenylation factor (CPSF) [CORUM 1144]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.11828828273257601,
+"shift_other": -0.02262599625252678,
+"specific": -0.09566228648004924,
+"p": 0.6341829085457271,
+"members_perturbed": [
+"CPSF1",
+"CPSF2",
+"CPSF3",
+"CPSF4",
+"FIP1L1"
+],
+"q": 0.8150940203879252,
+"independent": false
+},
+{
+"complex": "Repairosome sub-complex, XPA-specific [CORUM 8152]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": -0.03186349907737152,
+"shift_other": 0.06362362840486699,
+"specific": -0.0954871274822385,
+"p": 0.5922038980509745,
+"members_perturbed": [
+"GTF2H1",
+"PCNA",
+"RFC1",
+"RPA1"
+],
+"q": 0.7807189652762043,
+"independent": false
+},
+{
+"complex": "TRF1-TIN2 complex [CORUM 1201]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.020396946395875012,
+"shift_other": 0.07390163795226741,
+"specific": -0.09429858434814242,
+"p": 0.5832083958020989,
+"members_perturbed": [
+"ACD",
+"POT1",
+"TERF1",
+"TINF2"
+],
+"q": 0.7713401363834212,
+"independent": false
+},
+{
+"complex": "RPA1-RPA2-RPA3-XPA complex [CORUM 8248]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.019301808624260713,
+"shift_other": 0.07231612043594064,
+"specific": -0.09161792906020136,
+"p": 0.7386306846576711,
+"members_perturbed": [
+"RPA1",
+"RPA2",
+"RPA3"
+],
+"q": 0.8658385093167702,
+"independent": false
+},
+{
+"complex": "5FMC (Friends of Methylated Chtop) complex [CORUM 6854]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.45350894568671396,
+"shift_other": -0.3624776648013347,
+"specific": -0.09103128088537926,
+"p": 0.6921539230384808,
+"members_perturbed": [
+"LAS1L",
+"PELP1",
+"TEX10",
+"WDR18"
+],
+"q": 0.8346562013111093,
+"independent": false
+},
+{
+"complex": "Mis12 centromere complex [CORUM 1464]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.035958104545259606,
+"shift_other": 0.1239290922987937,
+"specific": -0.0879709877535341,
+"p": 0.6441779110444777,
+"members_perturbed": [
+"DSN1",
+"MIS12",
+"NSL1",
+"PMF1",
+"ZWINT"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "TIP60 histone acetylase complex [CORUM 525]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.3790759536101433,
+"shift_other": -0.295302592493555,
+"specific": -0.08377336111658829,
+"p": 0.6176911544227887,
+"members_perturbed": [
+"ACTL6A",
+"KAT5",
+"RUVBL1",
+"RUVBL2",
+"TRRAP"
+],
+"q": 0.8065394054565075,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (FBXO18, SKP1A, CUL1, RBX1) [CORUM 2191]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.14855284237048041,
+"shift_other": -0.06571440492605679,
+"specific": -0.08283843744442362,
+"p": 0.7236381809095452,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1"
+],
+"q": 0.8599758091968509,
+"independent": false
+},
+{
+"complex": "MVB12B-PDCD6-PDCD6IP-TSG101-VPS28-VPS37B complex [CORUM 8163]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 0.04114683117420979,
+"shift_other": 0.12247770709774523,
+"specific": -0.08133087592353544,
+"p": 0.656671664167916,
+"members_perturbed": [
+"PDCD6",
+"PDCD6IP",
+"TSG101",
+"VPS28"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "MVB12B-PDCD6-PDCD6IP-TSG101-VPS28-VPS37A complex [CORUM 8134]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": 0.057656624944794746,
+"shift_other": 0.13683633576371318,
+"specific": -0.07917971081891843,
+"p": 0.6466766616691654,
+"members_perturbed": [
+"PDCD6",
+"PDCD6IP",
+"TSG101",
+"VPS28",
+"VPS37A"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "BRAFT complex [CORUM 248]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": -0.14548769718968882,
+"shift_other": -0.069403374103016,
+"specific": -0.07608432308667282,
+"p": 0.6461769115442278,
+"members_perturbed": [
+"RPA1",
+"RPA2",
+"RPA3",
+"TOP3A"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "Exon junction complex (EIF4A3, MLN51, MAGOH, Y14) [CORUM 740]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.2160830948438216,
+"shift_other": -0.1410366391453057,
+"specific": -0.0750464556985159,
+"p": 0.8390804597701149,
+"members_perturbed": [
+"EIF4A3",
+"MAGOH",
+"RBM8A"
+],
+"q": 0.9223136421065605,
+"independent": false
+},
+{
+"complex": "Ku-ORC complex [CORUM 5251]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": -0.141064112002249,
+"shift_other": -0.0667469593213076,
+"specific": -0.0743171526809414,
+"p": 0.665167416291854,
+"members_perturbed": [
+"ORC3",
+"ORC4",
+"ORC6",
+"XRCC5",
+"XRCC6"
+],
+"q": 0.8251446565873689,
+"independent": false
+},
+{
+"complex": "CTF18-cohesion-RFC-POLH complex [CORUM 3070]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.09630650602970475,
+"shift_other": -0.025278157129568688,
+"specific": -0.07102834890013607,
+"p": 0.624687656171914,
+"members_perturbed": [
+"CHTF18",
+"CHTF8",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.810512465286344,
+"independent": false
+},
+{
+"complex": "TRF-Rap1 complex I, 2MD [CORUM 1206]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": 0.16328113390145027,
+"shift_other": 0.23113210349092542,
+"specific": -0.06785096958947515,
+"p": 0.672663668165917,
+"members_perturbed": [
+"POT1",
+"TERF1",
+"TERF2",
+"TINF2"
+],
+"q": 0.8257248621198383,
+"independent": false
+},
+{
+"complex": "WAVE2 complex [CORUM 186]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.061476114499903166,
+"shift_other": 0.006294529723305021,
+"specific": -0.06777064422320819,
+"p": 0.7451274362818591,
+"members_perturbed": [
+"BRK1",
+"CYFIP1",
+"NCKAP1"
+],
+"q": 0.8679041161237563,
+"independent": false
+},
+{
+"complex": "ER membrane protein complex (EMC9) [CORUM 7961]",
+"n_pert": 5,
+"n_meas": 9,
+"shift": -0.09270559794110092,
+"shift_other": -0.025182063645844032,
+"specific": -0.06752353429525688,
+"p": 0.6341829085457271,
+"members_perturbed": [
+"EMC1",
+"EMC3",
+"EMC4",
+"EMC7",
+"MMGT1"
+],
+"q": 0.8150940203879252,
+"independent": false
+},
+{
+"complex": "Exon junction complex (EIF4A3, MLN51, UPF3B, MAGOH, Y14, PYM) [CORUM 755]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": -0.13437899551730567,
+"shift_other": -0.06698276263455871,
+"specific": -0.06739623288274696,
+"p": 0.7901049475262368,
+"members_perturbed": [
+"EIF4A3",
+"MAGOH",
+"RBM8A"
+],
+"q": 0.8924050371508461,
+"independent": false
+},
+{
+"complex": "Telomere-associated protein complex [CORUM 138]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.06267419226427615,
+"shift_other": 0.12968505581056294,
+"specific": -0.0670108635462868,
+"p": 0.6571714142928535,
+"members_perturbed": [
+"ACD",
+"POT1",
+"TERF1",
+"TERF2",
+"TINF2"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "mSin3A corepressor complex [CORUM 592]",
+"n_pert": 3,
+"n_meas": 9,
+"shift": -0.04659334855319893,
+"shift_other": 0.01641931553085716,
+"specific": -0.06301266408405609,
+"p": 0.671664167916042,
+"members_perturbed": [
+"RBBP4",
+"SAP130",
+"SIN3A"
+],
+"q": 0.8257248621198383,
+"independent": false
+},
+{
+"complex": "IGF2BP1 complex [CORUM 6838]",
+"n_pert": 5,
+"n_meas": 9,
+"shift": -0.5291156513745398,
+"shift_other": -0.4680952957823755,
+"specific": -0.06102035559216423,
+"p": 0.8010994502748626,
+"members_perturbed": [
+"DHX9",
+"HNRNPU",
+"RPL26",
+"RPS6",
+"YBX1"
+],
+"q": 0.8980971470786345,
+"independent": false
+},
+{
+"complex": "WDTC1-DDB1-CUL4-ROC1 E3 ligase complex [CORUM 7979]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.1160955787538726,
+"shift_other": -0.05729937281630526,
+"specific": -0.058796205937567333,
+"p": 0.750624687656172,
+"members_perturbed": [
+"DDB1",
+"RBX1",
+"WDTC1"
+],
+"q": 0.8716828026664635,
+"independent": false
+},
+{
+"complex": "ATAC complex, GCN5-linked [CORUM 6657]",
+"n_pert": 5,
+"n_meas": 7,
+"shift": -0.054244096283347934,
+"shift_other": 0.0034129472512963365,
+"specific": -0.05765704353464427,
+"p": 0.6521739130434783,
+"members_perturbed": [
+"DR1",
+"TADA2A",
+"TADA3",
+"WDR5",
+"YEATS2"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "TIM22 holo-complex (AGK, TIMM9, TIMM10, TIMM10B, TIMM22, TIMM29), mitochondrial [CORUM 8557]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": -0.07819672253453525,
+"shift_other": -0.023746918152344133,
+"specific": -0.054449804382191117,
+"p": 0.8275862068965517,
+"members_perturbed": [
+"TIMM10",
+"TIMM22",
+"TIMM9"
+],
+"q": 0.9170549860205033,
+"independent": false
+},
+{
+"complex": "SMCC complex [CORUM 301]",
+"n_pert": 11,
+"n_meas": 15,
+"shift": 0.05639471517997175,
+"shift_other": 0.1099584814375288,
+"specific": -0.05356376625755705,
+"p": 0.5177411294352824,
+"members_perturbed": [
+"MED1",
+"MED10",
+"MED12",
+"MED14",
+"MED17",
+"MED20",
+"MED21",
+"MED27",
+"MED31",
+"MED6",
+"MED7"
+],
+"q": 0.7294634469706728,
+"independent": false
+},
+{
+"complex": "TRAPP complex oligomer [CORUM 6468]",
+"n_pert": 6,
+"n_meas": 11,
+"shift": -0.027484859453128275,
+"shift_other": 0.0257349390743231,
+"specific": -0.05321979852745137,
+"p": 0.6496751624187906,
+"members_perturbed": [
+"TRAPPC1",
+"TRAPPC11",
+"TRAPPC3",
+"TRAPPC4",
+"TRAPPC5",
+"TRAPPC8"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "RAD17-RFC complex [CORUM 266]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.058949514558002195,
+"shift_other": -0.0057522520212550336,
+"specific": -0.05319726253674716,
+"p": 0.7631184407796102,
+"members_perturbed": [
+"RAD17",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.876410534228684,
+"independent": false
+},
+{
+"complex": "Rap1 complex [CORUM 1204]",
+"n_pert": 5,
+"n_meas": 7,
+"shift": 0.06168909256919082,
+"shift_other": 0.11292514790400796,
+"specific": -0.051236055334817135,
+"p": 0.7391304347826086,
+"members_perturbed": [
+"ACD",
+"POT1",
+"TERF1",
+"TERF2",
+"TINF2"
+],
+"q": 0.8658385093167702,
+"independent": false
+},
+{
+"complex": "20S methylosome-SmD complex [CORUM 819]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.5888895915732493,
+"shift_other": -0.5399582977516358,
+"specific": -0.04893129382161343,
+"p": 0.8605697151424287,
+"members_perturbed": [
+"CLNS1A",
+"PRMT5",
+"SNRPD1",
+"SNRPD3"
+],
+"q": 0.93589809869601,
+"independent": false
+},
+{
+"complex": "SIN3-ING1b complex I [CORUM 738]",
+"n_pert": 3,
+"n_meas": 9,
+"shift": -0.052646895319742044,
+"shift_other": -0.005556200941024768,
+"specific": -0.047090694378717275,
+"p": 0.7786106946526736,
+"members_perturbed": [
+"RBBP4",
+"SAP18",
+"SIN3A"
+],
+"q": 0.8867510689099893,
+"independent": false
+},
+{
+"complex": "CHTF18-RFC2-5 complex [CORUM 2199]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.05071439805998505,
+"shift_other": -0.003933676238396618,
+"specific": -0.046780721821588434,
+"p": 0.7896051974012993,
+"members_perturbed": [
+"CHTF18",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.8924050371508461,
+"independent": false
+},
+{
+"complex": "Anaphase-promoting complex [CORUM 96]",
+"n_pert": 8,
+"n_meas": 8,
+"shift": -0.07086615689051995,
+"shift_other": -0.024813233187045973,
+"specific": -0.046052923703473976,
+"p": 0.7126436781609196,
+"members_perturbed": [
+"ANAPC1",
+"ANAPC10",
+"ANAPC2",
+"ANAPC4",
+"ANAPC5",
+"CDC16",
+"CDC23",
+"CDC27"
+],
+"q": 0.8568443051201673,
+"independent": false
+},
+{
+"complex": "BRG1-SIN3A-HDAC containing SWI/SNF remodeling complex I [CORUM 803]",
+"n_pert": 5,
+"n_meas": 11,
+"shift": -0.13370476298827733,
+"shift_other": -0.08998991260176556,
+"specific": -0.04371485038651177,
+"p": 0.7691154422788605,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"SIN3A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.8783769675051053,
+"independent": false
+},
+{
+"complex": "APC/C-ANAPC16 complex [CORUM 7851]",
+"n_pert": 7,
+"n_meas": 8,
+"shift": -0.03905332201612188,
+"shift_other": 0.004463673516305277,
+"specific": -0.04351699553242716,
+"p": 0.735632183908046,
+"members_perturbed": [
+"ANAPC1",
+"ANAPC2",
+"ANAPC4",
+"ANAPC5",
+"CDC16",
+"CDC23",
+"CDC27"
+],
+"q": 0.8658385093167702,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (CDC34, NEDD8, BTRC, CUL1, SKP1A, RBX1) [CORUM 2188]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.05649135173029668,
+"shift_other": -0.013853404038019681,
+"specific": -0.042637947692276995,
+"p": 0.8315842078960519,
+"members_perturbed": [
+"CUL1",
+"NEDD8",
+"RBX1",
+"SKP1"
+],
+"q": 0.9190014157341814,
+"independent": false
+},
+{
+"complex": "B-WICH complex [CORUM 6302]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": -0.2608166660455171,
+"shift_other": -0.22163119383438712,
+"specific": -0.03918547221113,
+"p": 0.8490754622688655,
+"members_perturbed": [
+"DDX21",
+"MYBBP1A",
+"SF3B1"
+],
+"q": 0.9258535625804118,
+"independent": false
+},
+{
+"complex": "hTREX84 complex [CORUM 6160]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.27200699652382576,
+"shift_other": -0.23403375153485043,
+"specific": -0.037973244988975335,
+"p": 0.8060969515242379,
+"members_perturbed": [
+"THOC1",
+"THOC2",
+"THOC3",
+"THOC5",
+"THOC6",
+"THOC7"
+],
+"q": 0.8980971470786345,
+"independent": false
+},
+{
+"complex": "Menin-associated histone methyltransferase complex [CORUM 1254]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.001181981177286277,
+"shift_other": 0.03710160931590367,
+"specific": -0.0359196281386174,
+"p": 0.8360819590204898,
+"members_perturbed": [
+"POLR2B",
+"RBBP5",
+"WDR5"
+],
+"q": 0.9214881806408622,
+"independent": false
+},
+{
+"complex": "BRG1-SIN3A complex [CORUM 713]",
+"n_pert": 6,
+"n_meas": 14,
+"shift": -0.07109242321351215,
+"shift_other": -0.03671039611861055,
+"specific": -0.0343820270949016,
+"p": 0.7581209395302348,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"RBBP4",
+"SIN3A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.8731168123803267,
+"independent": false
+},
+{
+"complex": "mTORC2-TELO2-TTI1 complex [CORUM 11687]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.09367831323011036,
+"shift_other": -0.05979004294918433,
+"specific": -0.03388827028092603,
+"p": 0.863568215892054,
+"members_perturbed": [
+"MLST8",
+"MTOR",
+"TELO2",
+"TTI1"
+],
+"q": 0.9366745198829158,
+"independent": false
+},
+{
+"complex": "TFIIIC containing-TOP1-SUB1 complex [CORUM 1106]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": -0.18290392477073023,
+"shift_other": -0.15143542673003557,
+"specific": -0.031468498040694654,
+"p": 0.8465767116441779,
+"members_perturbed": [
+"GTF3C1",
+"GTF3C2",
+"GTF3C3",
+"GTF3C4",
+"GTF3C5",
+"TOP1"
+],
+"q": 0.9255905380643012,
+"independent": false
+},
+{
+"complex": "Respiratory chain complex I (beta subunit), mitochondrial [CORUM 2914]",
+"n_pert": 8,
+"n_meas": 16,
+"shift": 0.011465979970691723,
+"shift_other": 0.04262858614778859,
+"specific": -0.031162606177096867,
+"p": 0.8460769615192404,
+"members_perturbed": [
+"NDUFA4",
+"NDUFAB1",
+"NDUFB10",
+"NDUFB3",
+"NDUFB4",
+"NDUFB6",
+"NDUFB7",
+"NDUFB8"
+],
+"q": 0.9255905380643012,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (SMAD3, BTRC, CUL1, SKP1A, RBX1) [CORUM 2189]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.03136581325326141,
+"shift_other": -0.003481478258864502,
+"specific": -0.02788433499439691,
+"p": 0.8840579710144928,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1"
+],
+"q": 0.9538520213577423,
+"independent": false
+},
+{
+"complex": "Mediator complex [CORUM 5450]",
+"n_pert": 20,
+"n_meas": 24,
+"shift": 0.1171578661848736,
+"shift_other": 0.1413446569251249,
+"specific": -0.024186790740251304,
+"p": 0.5527236381809095,
+"members_perturbed": [
+"MED1",
+"MED10",
+"MED11",
+"MED14",
+"MED17",
+"MED18",
+"MED19",
+"MED20",
+"MED21",
+"MED22",
+"MED26",
+"MED27",
+"MED29",
+"MED30",
+"MED31",
+"MED4",
+"MED6",
+"MED7",
+"MED8",
+"OPA1"
+],
+"q": 0.7479098734461153,
+"independent": false
+},
+{
+"complex": "eIF3 complex (EIF3S6, EIF3S5, EIF3S4, EIF3S3, EIF3S6IP, EIF3S2, EIF3S9, EIF3S12,  EIF3S10, EIF3S8,  EIF3S1, EIF3S7) [CORUM 742]",
+"n_pert": 10,
+"n_meas": 11,
+"shift": -0.2605432183339044,
+"shift_other": -0.24158718123433942,
+"specific": -0.018956037099565004,
+"p": 0.9045477261369316,
+"members_perturbed": [
+"EIF3A",
+"EIF3B",
+"EIF3D",
+"EIF3E",
+"EIF3F",
+"EIF3G",
+"EIF3H",
+"EIF3I",
+"EIF3J",
+"EIF3L"
+],
+"q": 0.9643489943340018,
+"independent": false
+},
+{
+"complex": "BRCA1 C complex [CORUM 2787]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.013495874330026136,
+"shift_other": 0.028165152484583712,
+"specific": -0.014669278154557576,
+"p": 0.9580209895052474,
+"members_perturbed": [
+"BARD1",
+"BRCA1",
+"RBBP8"
+],
+"q": 0.9844325957322091,
+"independent": false
+},
+{
+"complex": "Mediator complex [CORUM 230]",
+"n_pert": 22,
+"n_meas": 27,
+"shift": 0.13525391485165142,
+"shift_other": 0.14914243524665677,
+"specific": -0.01388852039500535,
+"p": 0.7171414292853573,
+"members_perturbed": [
+"MED1",
+"MED10",
+"MED11",
+"MED12",
+"MED14",
+"MED17",
+"MED18",
+"MED19",
+"MED20",
+"MED21",
+"MED22",
+"MED26",
+"MED27",
+"MED28",
+"MED29",
+"MED30",
+"MED31",
+"MED4",
+"MED6",
+"MED7",
+"MED8",
+"MED9"
+],
+"q": 0.8572244489999898,
+"independent": false
+},
+{
+"complex": "tRNA splicing endonuclease [CORUM 5283]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.05679057575552243,
+"shift_other": -0.044758233157837224,
+"specific": -0.012032342597685208,
+"p": 0.9555222388805598,
+"members_perturbed": [
+"CLP1",
+"TSEN2",
+"TSEN34",
+"TSEN54"
+],
+"q": 0.9843319546257022,
+"independent": false
+},
+{
+"complex": "RFC complex [CORUM 279]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.0025323232134191187,
+"shift_other": 0.009459267148365244,
+"specific": -0.011991590361784363,
+"p": 0.9420289855072463,
+"members_perturbed": [
+"RFC1",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.9828841924215558,
+"independent": false
+},
+{
+"complex": "Set1B complex [CORUM 6470]",
+"n_pert": 6,
+"n_meas": 10,
+"shift": 0.016002756308807518,
+"shift_other": 0.02694479384272878,
+"specific": -0.010942037533921263,
+"p": 0.9120439780109945,
+"members_perturbed": [
+"CXXC1",
+"HCFC1",
+"OGT",
+"RBBP5",
+"WDR5",
+"WDR82"
+],
+"q": 0.968751375607533,
+"independent": false
+},
+{
+"complex": "eIF3 complex (EIF3S6, EIF3S5, EIF3S4, EIF3S3, EIF3S6IP, EIF3S2, EIF3S9, EIF3S12,  EIF3S10, EIF3S8,  EIF3S1, EIF3S7, PCID1) [CORUM 1097]",
+"n_pert": 11,
+"n_meas": 12,
+"shift": -0.25608661317892806,
+"shift_other": -0.24528663978293117,
+"specific": -0.010799973395996892,
+"p": 0.9445277361319341,
+"members_perturbed": [
+"EIF3A",
+"EIF3B",
+"EIF3D",
+"EIF3E",
+"EIF3F",
+"EIF3G",
+"EIF3H",
+"EIF3I",
+"EIF3J",
+"EIF3L",
+"EIF3M"
+],
+"q": 0.9828841924215558,
+"independent": false
+},
+{
+"complex": "CENP-A NAC-CAD complex [CORUM 1179]",
+"n_pert": 5,
+"n_meas": 13,
+"shift": 0.024843722062114295,
+"shift_other": 0.0309151915365595,
+"specific": -0.006071469474445205,
+"p": 0.9630184907546226,
+"members_perturbed": [
+"CENPC",
+"CENPH",
+"CENPK",
+"CENPN",
+"CENPT"
+],
+"q": 0.9870939530234882,
+"independent": false
+},
+{
+"complex": "BRD7-SWI\u2013SNF complex [CORUM 7372]",
+"n_pert": 3,
+"n_meas": 11,
+"shift": -0.10485997161646139,
+"shift_other": -0.10014306875483023,
+"specific": -0.004716902861631164,
+"p": 0.974512743628186,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"SMARCE1"
+],
+"q": 0.9905072216367063,
+"independent": false
+},
+{
+"complex": "MLL2 complex [CORUM 6460]",
+"n_pert": 4,
+"n_meas": 9,
+"shift": -0.027257203258156094,
+"shift_other": -0.02258474200391236,
+"specific": -0.004672461254243733,
+"p": 0.9760119940029985,
+"members_perturbed": [
+"HCFC1",
+"OGT",
+"RBBP5",
+"WDR5"
+],
+"q": 0.9905072216367063,
+"independent": false
+},
+{
+"complex": "LINC complex, quiescent cells [CORUM 5596]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.04197839064878839,
+"shift_other": -0.03735841076110402,
+"specific": -0.004619979887684367,
+"p": 0.9865067466266867,
+"members_perturbed": [
+"LIN52",
+"LIN54",
+"RBBP4"
+],
+"q": 0.9962260249185753,
+"independent": false
+},
+{
+"complex": "NBAS-RINT1-ZW10-ZWILCH complex [CORUM 8577]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.010073694971078517,
+"shift_other": -0.005899898641036136,
+"specific": -0.004173796330042381,
+"p": 0.9895052473763118,
+"members_perturbed": [
+"NBAS",
+"RINT1",
+"ZW10"
+],
+"q": 0.9967988978483732,
+"independent": false
+},
+{
+"complex": "MLL1-WDR5 complex [CORUM 5386]",
+"n_pert": 15,
+"n_meas": 24,
+"shift": -0.09976860001441408,
+"shift_other": -0.09728727063790063,
+"specific": -0.0024813293765134498,
+"p": 0.953023488255872,
+"members_perturbed": [
+"E2F6",
+"HCFC1",
+"KANSL1",
+"KAT8",
+"LAS1L",
+"MCRS1",
+"PELP1",
+"PRPF31",
+"RBBP5",
+"RUVBL1",
+"TAF1",
+"TAF6",
+"TAF7",
+"TEX10",
+"WDR5"
+],
+"q": 0.9843319546257022,
+"independent": false
+},
+{
+"complex": "RNF8-ATX3-p97 complex [CORUM 7784]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": 0.0011731732181189114,
+"shift_other": 0.003155308575750541,
+"specific": -0.0019821353576316295,
+"p": 0.9950024987506247,
+"members_perturbed": [
+"NPLOC4",
+"RNF8",
+"VCP"
+],
+"q": 0.9974352676962254,
+"independent": false
+},
+{
+"complex": "SMG1-UPF2-Y14-MAGOH-UPF3B-EIF4A3 complex [CORUM 6742]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.02529561421501183,
+"shift_other": 0.026452578950216635,
+"specific": -0.0011569647352048067,
+"p": 0.9950024987506247,
+"members_perturbed": [
+"EIF4A3",
+"MAGOH",
+"RBM8A",
+"SMG1",
+"UPF2"
+],
+"q": 0.9974352676962254,
+"independent": false
+},
+{
+"complex": "Cell cycle kinase complex CDC2 [CORUM 310]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.23257509580398317,
+"shift_other": -0.23301112575095972,
+"specific": 0.00043602994697655717,
+"p": 0.9985007496251874,
+"members_perturbed": [
+"CCNB1",
+"CCND1",
+"CDK1",
+"PCNA"
+],
+"q": 0.9985007496251874,
+"independent": false
+},
+{
+"complex": "BRM-SIN3A complex [CORUM 714]",
+"n_pert": 6,
+"n_meas": 15,
+"shift": -0.02987773459639496,
+"shift_other": -0.03221597846635547,
+"specific": 0.0023382438699605067,
+"p": 0.9835082458770614,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"RBBP4",
+"SIN3A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.9956503229866548,
+"independent": false
+},
+{
+"complex": "TRAPP III complex [CORUM 8613]",
+"n_pert": 6,
+"n_meas": 11,
+"shift": 0.013390266902966038,
+"shift_other": 0.009211113168772295,
+"specific": 0.004179153734193744,
+"p": 0.9725137431284357,
+"members_perturbed": [
+"TRAPPC1",
+"TRAPPC11",
+"TRAPPC3",
+"TRAPPC4",
+"TRAPPC5",
+"TRAPPC8"
+],
+"q": 0.9905072216367063,
+"independent": false
+},
+{
+"complex": "CRSP complex [CORUM 218]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": 0.07142975677803717,
+"shift_other": 0.06396781344240686,
+"specific": 0.007461943335630314,
+"p": 0.9555222388805598,
+"members_perturbed": [
+"MED1",
+"MED14",
+"MED17",
+"MED26",
+"MED27",
+"MED7"
+],
+"q": 0.9843319546257022,
+"independent": false
+},
+{
+"complex": "ATAC complex, YEATS2-linked [CORUM 6665]",
+"n_pert": 5,
+"n_meas": 11,
+"shift": -0.021060379579327444,
+"shift_other": -0.03129779602636508,
+"specific": 0.010237416447037635,
+"p": 0.9215392303848076,
+"members_perturbed": [
+"DR1",
+"TADA2A",
+"TADA3",
+"WDR5",
+"YEATS2"
+],
+"q": 0.9753757142047533,
+"independent": false
+},
+{
+"complex": "p400-associated complex [CORUM 1166]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.4049906502357132,
+"shift_other": -0.41578377260958166,
+"specific": 0.01079312237386848,
+"p": 0.9505247376311844,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"EP400",
+"RUVBL1",
+"RUVBL2",
+"TRRAP"
+],
+"q": 0.9843319546257022,
+"independent": false
+},
+{
+"complex": "Nuclear pore complex [CORUM 8674]",
+"n_pert": 24,
+"n_meas": 30,
+"shift": -0.1402009393272583,
+"shift_other": -0.1524636320406497,
+"specific": 0.012262692713391393,
+"p": 0.7666166916541729,
+"members_perturbed": [
+"AAAS",
+"AHCTF1",
+"GLE1",
+"NDC1",
+"NUP107",
+"NUP133",
+"NUP153",
+"NUP155",
+"NUP160",
+"NUP205",
+"NUP214",
+"NUP35",
+"NUP43",
+"NUP54",
+"NUP62",
+"NUP85",
+"NUP88",
+"NUP93",
+"NUP98",
+"RAE1",
+"RANBP2",
+"SEC13",
+"SEH1L",
+"TPR"
+],
+"q": 0.877968836810645,
+"independent": false
+},
+{
+"complex": "E2F-6 complex [CORUM 1194]",
+"n_pert": 3,
+"n_meas": 11,
+"shift": -0.014405358333093254,
+"shift_other": -0.027471285546943582,
+"specific": 0.013065927213850328,
+"p": 0.9445277361319341,
+"members_perturbed": [
+"E2F6",
+"MAX",
+"TFDP1"
+],
+"q": 0.9828841924215558,
+"independent": false
+},
+{
+"complex": "Exon junction complex (EIF4A3, MLN51, UPF3B, MAGOH, Y14) [CORUM 754]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.05282663365836967,
+"shift_other": -0.06832076540660294,
+"specific": 0.015494131748233268,
+"p": 0.9685157421289355,
+"members_perturbed": [
+"EIF4A3",
+"MAGOH",
+"RBM8A"
+],
+"q": 0.9902530031742234,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (FBXW11, SKP1A, CUL1, RBX1) [CORUM 1052]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.011450001852233835,
+"shift_other": -0.005220997505743697,
+"specific": 0.016670999357977532,
+"p": 0.9445277361319341,
+"members_perturbed": [
+"CUL1",
+"RBX1",
+"SKP1"
+],
+"q": 0.9828841924215558,
+"independent": false
+},
+{
+"complex": "mTORC1-TELO2-TTI1 complex [CORUM 11686]",
+"n_pert": 5,
+"n_meas": 4,
+"shift": -0.15895089080334537,
+"shift_other": -0.1774427796575786,
+"specific": 0.018491888854233224,
+"p": 0.9255372313843079,
+"members_perturbed": [
+"MLST8",
+"MTOR",
+"RPTOR",
+"TELO2",
+"TTI1"
+],
+"q": 0.9755019662405302,
+"independent": false
+},
+{
+"complex": "dREAM-like complex [CORUM 7844]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": -0.05806815499647175,
+"shift_other": -0.07685828305361096,
+"specific": 0.018790128057139213,
+"p": 0.9230384807596201,
+"members_perturbed": [
+"LIN52",
+"LIN54",
+"RBBP4",
+"TFDP1"
+],
+"q": 0.9753757142047533,
+"independent": false
+},
+{
+"complex": "Condensin I-PARP-1-XRCC1 complex [CORUM 159]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": -0.08993415257595233,
+"shift_other": -0.1095381346946478,
+"specific": 0.019603982118695476,
+"p": 0.9055472263868066,
+"members_perturbed": [
+"NCAPD2",
+"NCAPG",
+"NCAPH",
+"SMC2",
+"SMC4",
+"XRCC1"
+],
+"q": 0.9643489943340018,
+"independent": false
+},
+{
+"complex": "CDC5L core complex [CORUM 1182]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": -0.2939034826724033,
+"shift_other": -0.3161071043132349,
+"specific": 0.022203621640831617,
+"p": 0.8825587206396801,
+"members_perturbed": [
+"BCAS2",
+"CDC5L",
+"HSPA8",
+"PLRG1",
+"PRPF19"
+],
+"q": 0.9538520213577423,
+"independent": false
+},
+{
+"complex": "AHCYL1-CPSF complex [CORUM 8072]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.02961063388456746,
+"shift_other": 0.005734801524798705,
+"specific": 0.023875832359768756,
+"p": 0.894552723638181,
+"members_perturbed": [
+"CPSF1",
+"CPSF2",
+"CPSF3",
+"CPSF4",
+"FIP1L1"
+],
+"q": 0.9576151871844757,
+"independent": false
+},
+{
+"complex": "KIF4A-KIF14-KIF20A-KIF23-PRC1 complex [CORUM 8076]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.10388846038353342,
+"shift_other": -0.12905241146415017,
+"specific": 0.025163951080616753,
+"p": 0.9310344827586207,
+"members_perturbed": [
+"KIF14",
+"KIF20A",
+"KIF23",
+"KIF4A",
+"PRC1"
+],
+"q": 0.9787798408488063,
+"independent": false
+},
+{
+"complex": "TRAP complex [CORUM 535]",
+"n_pert": 10,
+"n_meas": 15,
+"shift": 0.10158638247944274,
+"shift_other": 0.07497638065202061,
+"specific": 0.026610001827422125,
+"p": 0.7386306846576711,
+"members_perturbed": [
+"MED1",
+"MED10",
+"MED12",
+"MED14",
+"MED17",
+"MED21",
+"MED27",
+"MED31",
+"MED4",
+"MED6"
+],
+"q": 0.8658385093167702,
+"independent": false
+},
+{
+"complex": "Brg1-associated complex II [CORUM 3063]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": -0.07027546432611277,
+"shift_other": -0.09929695876182848,
+"specific": 0.02902149443571571,
+"p": 0.8930534732633684,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"SMARCB1"
+],
+"q": 0.9576151871844757,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (CUL1/2/3, CSN1/8, RBX1, SKP1/2) [CORUM 2715]",
+"n_pert": 8,
+"n_meas": 8,
+"shift": -0.07470703370926254,
+"shift_other": -0.10581010425559598,
+"specific": 0.031103070546333433,
+"p": 0.8035982008995503,
+"members_perturbed": [
+"COPS8",
+"CUL1",
+"CUL2",
+"CUL3",
+"GPS1",
+"RBX1",
+"SKP1",
+"SKP2"
+],
+"q": 0.8980971470786345,
+"independent": false
+},
+{
+"complex": "APC/C complex, 1.5 MDa [CORUM 8008]",
+"n_pert": 9,
+"n_meas": 10,
+"shift": -0.0018380114831415273,
+"shift_other": -0.037389964030256885,
+"specific": 0.03555195254711536,
+"p": 0.7361319340329835,
+"members_perturbed": [
+"ANAPC1",
+"ANAPC11",
+"ANAPC2",
+"ANAPC4",
+"ANAPC5",
+"CDC16",
+"CDC23",
+"CDC26",
+"CDC27"
+],
+"q": 0.8658385093167702,
+"independent": false
+},
+{
+"complex": "SMCC complex [CORUM 228]",
+"n_pert": 5,
+"n_meas": 8,
+"shift": 0.023398084393315633,
+"shift_other": -0.012642290057259586,
+"specific": 0.036040374450575216,
+"p": 0.7566216891554223,
+"members_perturbed": [
+"MED1",
+"MED14",
+"MED21",
+"MED31",
+"MED6"
+],
+"q": 0.8731168123803267,
+"independent": false
+},
+{
+"complex": "TIP60-C complex [CORUM 10896]",
+"n_pert": 15,
+"n_meas": 20,
+"shift": -0.10104215167290283,
+"shift_other": -0.13788457236634732,
+"specific": 0.0368424206934445,
+"p": 0.47876061969015493,
+"members_perturbed": [
+"ACTL6A",
+"BRD8",
+"DMAP1",
+"EP400",
+"HIST2H2AC",
+"HIST2H2BF",
+"ING3",
+"KAT5",
+"MRGBP",
+"RUVBL1",
+"RUVBL2",
+"TRRAP",
+"TUBB",
+"VPS72",
+"YEATS4"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "PCNA-CHL12-RFC2-5 complex [CORUM 2797]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.012101711666312964,
+"shift_other": -0.053132887156873074,
+"specific": 0.04103117549056011,
+"p": 0.7981009495252374,
+"members_perturbed": [
+"CHTF18",
+"PCNA",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.8980971470786345,
+"independent": false
+},
+{
+"complex": "Polycystin-1 multiprotein complex [CORUM 5177]",
+"n_pert": 4,
+"n_meas": 9,
+"shift": 0.10855044881116312,
+"shift_other": 0.06449245854513923,
+"specific": 0.04405799026602389,
+"p": 0.8150924537731135,
+"members_perturbed": [
+"BCAR1",
+"PTK2",
+"PXN",
+"TLN1"
+],
+"q": 0.9056582819701261,
+"independent": false
+},
+{
+"complex": "NuA4/Tip60-HAT complex [CORUM 529]",
+"n_pert": 12,
+"n_meas": 16,
+"shift": -0.04578912567651117,
+"shift_other": -0.09579031734073065,
+"specific": 0.05000119166421948,
+"p": 0.3983008495752124,
+"members_perturbed": [
+"ACTL6A",
+"BRD8",
+"DMAP1",
+"EP400",
+"ING3",
+"KAT5",
+"MRGBP",
+"RUVBL1",
+"RUVBL2",
+"TRRAP",
+"VPS72",
+"YEATS4"
+],
+"q": 0.64546777994402,
+"independent": false
+},
+{
+"complex": "GAIT complex [CORUM 5385]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.4862135433214826,
+"shift_other": -0.5370734393321882,
+"specific": 0.05085989601070562,
+"p": 0.8900549725137431,
+"members_perturbed": [
+"EPRS",
+"GAPDH",
+"QARS",
+"RPL13A"
+],
+"q": 0.9576151871844757,
+"independent": false
+},
+{
+"complex": "LINC complex, S-phase [CORUM 5589]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 0.03675550648465348,
+"shift_other": -0.01720387766938476,
+"specific": 0.05395938415403824,
+"p": 0.8050974512743628,
+"members_perturbed": [
+"LIN52",
+"LIN54",
+"MYBL2",
+"RBBP4"
+],
+"q": 0.8980971470786345,
+"independent": false
+},
+{
+"complex": "DGCR8 multiprotein complex [CORUM 3082]",
+"n_pert": 8,
+"n_meas": 11,
+"shift": -0.35431946407790826,
+"shift_other": -0.41110062795408553,
+"specific": 0.056781163876177265,
+"p": 0.7526236881559221,
+"members_perturbed": [
+"DDX5",
+"DHX9",
+"HNRNPH1",
+"HNRNPR",
+"HNRNPU",
+"HSPA5",
+"ILF3",
+"NCL"
+],
+"q": 0.8716828026664635,
+"independent": false
+},
+{
+"complex": "BRM-SIN3A-HDAC complex [CORUM 806]",
+"n_pert": 5,
+"n_meas": 12,
+"shift": 0.0017310894134635823,
+"shift_other": -0.05619945709232957,
+"specific": 0.05793054650579315,
+"p": 0.679160419790105,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"SIN3A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.8281022693401074,
+"independent": false
+},
+{
+"complex": "ARC-L complex [CORUM 287]",
+"n_pert": 7,
+"n_meas": 13,
+"shift": 0.16590111941476846,
+"shift_other": 0.10687422013728429,
+"specific": 0.05902689927748417,
+"p": 0.5742128935532234,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17",
+"MED21",
+"MED6",
+"MED7"
+],
+"q": 0.7668641249407869,
+"independent": false
+},
+{
+"complex": "ARC complex [CORUM 232]",
+"n_pert": 9,
+"n_meas": 13,
+"shift": 0.19747369747114984,
+"shift_other": 0.13749074613300147,
+"specific": 0.05998295133814838,
+"p": 0.48075962018990503,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17",
+"MED26",
+"MED4",
+"MED6",
+"MED7",
+"MED8"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "SNAPc (small nuclear RNA-activating protein) complex [CORUM 114]",
+"n_pert": 5,
+"n_meas": 4,
+"shift": 0.2216375528785411,
+"shift_other": 0.15469192332687362,
+"specific": 0.06694562955166747,
+"p": 0.6841579210394803,
+"members_perturbed": [
+"SNAPC1",
+"SNAPC2",
+"SNAPC3",
+"SNAPC4",
+"SNAPC5"
+],
+"q": 0.828656468226064,
+"independent": false
+},
+{
+"complex": "Set1A complex [CORUM 6469]",
+"n_pert": 7,
+"n_meas": 9,
+"shift": 0.0476519387902099,
+"shift_other": -0.019783849280535667,
+"specific": 0.06743578807074557,
+"p": 0.47726136931534235,
+"members_perturbed": [
+"CXXC1",
+"HCFC1",
+"OGT",
+"RBBP5",
+"SETD1A",
+"WDR5",
+"WDR82"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "ING2 complex [CORUM 2851]",
+"n_pert": 3,
+"n_meas": 13,
+"shift": 0.07808213942141136,
+"shift_other": 0.006907016974943873,
+"specific": 0.07117512244646748,
+"p": 0.526736631684158,
+"members_perturbed": [
+"RBBP4",
+"SAP130",
+"SIN3A"
+],
+"q": 0.7340437525345072,
+"independent": false
+},
+{
+"complex": "H2A.Z histone-exchange complex p400/TIP60 [CORUM 7627]",
+"n_pert": 18,
+"n_meas": 24,
+"shift": -0.15243078377643135,
+"shift_other": -0.22513789244603355,
+"specific": 0.0727071086696022,
+"p": 0.17491254372813594,
+"members_perturbed": [
+"ACTL6A",
+"BRD8",
+"DMAP1",
+"EP400",
+"H2AFZ",
+"HIST1H2BC",
+"ING3",
+"IPO9",
+"KAT5",
+"MRGBP",
+"RUVBL1",
+"RUVBL2",
+"SRCAP",
+"TRRAP",
+"VPS72",
+"XRCC5",
+"XRCC6",
+"YEATS4"
+],
+"q": 0.39621073441179966,
+"independent": false
+},
+{
+"complex": "NuA4/Tip60-HAT complex [CORUM 528]",
+"n_pert": 11,
+"n_meas": 15,
+"shift": -0.029457010280880127,
+"shift_other": -0.10440149752901061,
+"specific": 0.07494448724813048,
+"p": 0.25037481259370314,
+"members_perturbed": [
+"ACTL6A",
+"BRD8",
+"DMAP1",
+"EP400",
+"ING3",
+"KAT5",
+"MRGBP",
+"RUVBL1",
+"RUVBL2",
+"TRRAP",
+"YEATS4"
+],
+"q": 0.49831880176416643,
+"independent": false
+},
+{
+"complex": "SOG complex [CORUM 6753]",
+"n_pert": 4,
+"n_meas": 7,
+"shift": 0.07216792040579637,
+"shift_other": -0.003950386053759839,
+"specific": 0.07611830645955621,
+"p": 0.6216891554222889,
+"members_perturbed": [
+"MIOS",
+"SEC13",
+"SEH1L",
+"WDR24"
+],
+"q": 0.8091827102321855,
+"independent": false
+},
+{
+"complex": "BRD4 complex [CORUM 2600]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": 0.20954453226315758,
+"shift_other": 0.13237124767475936,
+"specific": 0.07717328458839823,
+"p": 0.5652173913043478,
+"members_perturbed": [
+"BRD4",
+"CDK9",
+"MED1",
+"MED12",
+"MED14",
+"MED17"
+],
+"q": 0.7598004276550249,
+"independent": false
+},
+{
+"complex": "MOF complex [CORUM 1401]",
+"n_pert": 6,
+"n_meas": 10,
+"shift": 0.07495166457579557,
+"shift_other": -0.0029679200131947575,
+"specific": 0.07791958458899033,
+"p": 0.42128935532233885,
+"members_perturbed": [
+"KAT8",
+"RBBP5",
+"SETD1A",
+"TAF1",
+"TAF6",
+"WDR5"
+],
+"q": 0.6643409064698421,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (VHL, TCEB1, TCEB2, CUL2, RBX1) [CORUM 205]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": 0.1005847108265266,
+"shift_other": 0.020095913186959004,
+"specific": 0.0804887976395676,
+"p": 0.7901049475262368,
+"members_perturbed": [
+"CUL2",
+"RBX1",
+"VHL"
+],
+"q": 0.8924050371508461,
+"independent": false
+},
+{
+"complex": "PBAF complex, BAF200-specific [CORUM 556]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": -0.08950490100507254,
+"shift_other": -0.17003606423073245,
+"specific": 0.08053116322565991,
+"p": 0.7156421789105447,
+"members_perturbed": [
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.8572244489999898,
+"independent": false
+},
+{
+"complex": "SMN complex [CORUM 1751]",
+"n_pert": 7,
+"n_meas": 9,
+"shift": -0.055562410288534446,
+"shift_other": -0.13656058294595194,
+"specific": 0.08099817265741749,
+"p": 0.5432283858070964,
+"members_perturbed": [
+"DDX20",
+"GEMIN4",
+"GEMIN5",
+"GEMIN6",
+"GEMIN7",
+"SNRPB",
+"STRAP"
+],
+"q": 0.7424121272696985,
+"independent": false
+},
+{
+"complex": "PBAF complex [CORUM 7975]",
+"n_pert": 4,
+"n_meas": 14,
+"shift": -0.0871933422128618,
+"shift_other": -0.16841709680638006,
+"specific": 0.08122375459351826,
+"p": 0.6041979010494752,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.7939780109945027,
+"independent": false
+},
+{
+"complex": "Exon junction complex [CORUM 785]",
+"n_pert": 6,
+"n_meas": 8,
+"shift": -0.18329287911342396,
+"shift_other": -0.26453874162049523,
+"specific": 0.08124586250707128,
+"p": 0.6851574212893553,
+"members_perturbed": [
+"ALYREF",
+"EIF4A3",
+"MAGOH",
+"RBM8A",
+"RNPS1",
+"SRRM1"
+],
+"q": 0.828656468226064,
+"independent": false
+},
+{
+"complex": "THO complex [CORUM 774]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.14387853944712872,
+"shift_other": -0.22713848673046655,
+"specific": 0.08325994728333783,
+"p": 0.6676661669165417,
+"members_perturbed": [
+"THOC1",
+"THOC2",
+"THOC5",
+"THOC6",
+"THOC7"
+],
+"q": 0.8251446565873689,
+"independent": false
+},
+{
+"complex": "Repairosome complex, XPA-specific [CORUM 8151]",
+"n_pert": 6,
+"n_meas": 10,
+"shift": 0.13543211299628907,
+"shift_other": 0.05041373264273061,
+"specific": 0.08501838035355846,
+"p": 0.48825587206396803,
+"members_perturbed": [
+"ERCC2",
+"ERCC3",
+"GTF2H1",
+"PCNA",
+"RFC1",
+"RPA2"
+],
+"q": 0.6975083886628115,
+"independent": false
+},
+{
+"complex": "PRC1.6b complex [CORUM 8390]",
+"n_pert": 4,
+"n_meas": 13,
+"shift": 0.030551866226073598,
+"shift_other": -0.05652610549878767,
+"specific": 0.08707797172486127,
+"p": 0.4687656171914043,
+"members_perturbed": [
+"E2F6",
+"MAX",
+"TFDP1",
+"WDR5"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "ELL-ICE1-ICE2-ZC3H8 complex [CORUM 8469]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.3165931336880647,
+"shift_other": 0.22066252682095625,
+"specific": 0.09593060686710844,
+"p": 0.7236381809095452,
+"members_perturbed": [
+"ELL",
+"ICE1",
+"ZC3H8"
+],
+"q": 0.8599758091968509,
+"independent": false
+},
+{
+"complex": "PSO4 complex [CORUM 7936]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.22417353472118498,
+"shift_other": 0.12755078914468018,
+"specific": 0.0966227455765048,
+"p": 0.6761619190404797,
+"members_perturbed": [
+"BCAS2",
+"CDC5L",
+"PLRG1",
+"PRPF19"
+],
+"q": 0.82754145315402,
+"independent": false
+},
+{
+"complex": "Prefoldin complex [CORUM 112]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": 0.2766121966445752,
+"shift_other": 0.178565733215068,
+"specific": 0.09804646342950721,
+"p": 0.6336831584207896,
+"members_perturbed": [
+"PFDN1",
+"PFDN2",
+"PFDN4",
+"PFDN5",
+"PFDN6",
+"VBP1"
+],
+"q": 0.8150940203879252,
+"independent": false
+},
+{
+"complex": "NARC1 complex [CORUM 7595]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.2773373556885464,
+"shift_other": -0.3756254072770508,
+"specific": 0.0982880515885044,
+"p": 0.5822088955522239,
+"members_perturbed": [
+"ALYREF",
+"CDC5L",
+"PRPF19",
+"RBMX",
+"TOP1"
+],
+"q": 0.7713401363834212,
+"independent": false
+},
+{
+"complex": "PBAF complex (Polybromo- and BAF containing complex) [CORUM 1238]",
+"n_pert": 3,
+"n_meas": 9,
+"shift": -0.04510820157567352,
+"shift_other": -0.1434270212850249,
+"specific": 0.09831881970935138,
+"p": 0.6361819090454772,
+"members_perturbed": [
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.8151080709645177,
+"independent": false
+},
+{
+"complex": "HEXIM1-DNA-PK-paraspeckle components-ribonucleoprotein complex [CORUM 7285]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": -0.3199614486835837,
+"shift_other": -0.41911915191350113,
+"specific": 0.0991577032299174,
+"p": 0.6116941529235382,
+"members_perturbed": [
+"RBM14",
+"SFPQ",
+"XRCC5",
+"XRCC6"
+],
+"q": 0.8012607114972865,
+"independent": false
+},
+{
+"complex": "DSS1 complex [CORUM 1154]",
+"n_pert": 10,
+"n_meas": 12,
+"shift": 0.08503140754645667,
+"shift_other": -0.014557166736476992,
+"specific": 0.09958857428293366,
+"p": 0.13793103448275862,
+"members_perturbed": [
+"BRCA2",
+"INTS2",
+"INTS4",
+"INTS5",
+"INTS6",
+"INTS7",
+"INTS8",
+"INTS9",
+"LENG8",
+"SEM1"
+],
+"q": 0.3448275862068965,
+"independent": false
+},
+{
+"complex": "DDX11-RAD21-SMC1A-SMC3 complex [CORUM 6303]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.11135501002693791,
+"shift_other": -0.21475499334449122,
+"specific": 0.1033999833175533,
+"p": 0.6681659170414792,
+"members_perturbed": [
+"DDX11",
+"RAD21",
+"SMC1A",
+"SMC3"
+],
+"q": 0.8251446565873689,
+"independent": false
+},
+{
+"complex": "5S-DNA-TFIIIA-TFIIIC2-TFIIIB subcomplex [CORUM 1114]",
+"n_pert": 9,
+"n_meas": 8,
+"shift": 0.05920737907013091,
+"shift_other": -0.04779282880676911,
+"specific": 0.10700020787690002,
+"p": 0.3708145927036482,
+"members_perturbed": [
+"BDP1",
+"BRF1",
+"GTF3A",
+"GTF3C1",
+"GTF3C2",
+"GTF3C3",
+"GTF3C4",
+"GTF3C5",
+"TBP"
+],
+"q": 0.6130402540665152,
+"independent": false
+},
+{
+"complex": "MIB complex, mitochondrial [CORUM 6249]",
+"n_pert": 3,
+"n_meas": 11,
+"shift": -0.05388294714694061,
+"shift_other": -0.16185218409708063,
+"specific": 0.10796923695014002,
+"p": 0.6571714142928535,
+"members_perturbed": [
+"DNAJC11",
+"MICOS10",
+"SAMM50"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "RFC2-5 subcomplex [CORUM 2200]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.11716909038134424,
+"shift_other": 0.008118318527928981,
+"specific": 0.10905077185341526,
+"p": 0.6521739130434783,
+"members_perturbed": [
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.8189674159880546,
+"independent": false
+},
+{
+"complex": "SMCC complex [CORUM 547]",
+"n_pert": 8,
+"n_meas": 13,
+"shift": 0.15051546412657882,
+"shift_other": 0.0412056734445074,
+"specific": 0.10930979068207142,
+"p": 0.22438780609695153,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17",
+"MED21",
+"MED27",
+"MED4",
+"MED6"
+],
+"q": 0.4670000025368027,
+"independent": false
+},
+{
+"complex": "TFTC-type histone acetyl transferase complex [CORUM 441]",
+"n_pert": 5,
+"n_meas": 9,
+"shift": 0.15730802932567353,
+"shift_other": 0.04711300159866419,
+"specific": 0.11019502772700934,
+"p": 0.36531734132933535,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17",
+"TRRAP"
+],
+"q": 0.6063972062551721,
+"independent": false
+},
+{
+"complex": "Gamma-tubulin complex [CORUM 6893]",
+"n_pert": 6,
+"n_meas": 5,
+"shift": 0.10962299751455797,
+"shift_other": -0.0016041529879744388,
+"specific": 0.1112271505025324,
+"p": 0.48225887056471767,
+"members_perturbed": [
+"TUBG1",
+"TUBGCP2",
+"TUBGCP3",
+"TUBGCP4",
+"TUBGCP5",
+"TUBGCP6"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "BRD4-RFC complex [CORUM 2203]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": 0.15309447823152836,
+"shift_other": 0.041721477326223916,
+"specific": 0.11137300090530444,
+"p": 0.47126436781609193,
+"members_perturbed": [
+"BRD4",
+"RFC1",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "NuA4/Tip60 HAT complex [CORUM 2857]",
+"n_pert": 10,
+"n_meas": 14,
+"shift": 0.08146754302502104,
+"shift_other": -0.030188213258802325,
+"specific": 0.11165575628382338,
+"p": 0.1294352823588206,
+"members_perturbed": [
+"ACTL6A",
+"BRD8",
+"DMAP1",
+"EP400",
+"ING3",
+"KAT5",
+"RUVBL1",
+"RUVBL2",
+"TRRAP",
+"YEATS4"
+],
+"q": 0.33167791104447775,
+"independent": false
+},
+{
+"complex": "PRC1.6a complex [CORUM 8389]",
+"n_pert": 4,
+"n_meas": 13,
+"shift": 0.050295218616101936,
+"shift_other": -0.06256629064802254,
+"specific": 0.11286150926412447,
+"p": 0.36431784107946025,
+"members_perturbed": [
+"E2F6",
+"MAX",
+"TFDP1",
+"WDR5"
+],
+"q": 0.6063972062551721,
+"independent": false
+},
+{
+"complex": "PBAF complex [CORUM 7978]",
+"n_pert": 4,
+"n_meas": 14,
+"shift": -0.03404476033811439,
+"shift_other": -0.14970623039023295,
+"specific": 0.11566147005211856,
+"p": 0.42778610694652675,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.6694362742292975,
+"independent": false
+},
+{
+"complex": "BASC complex (BRCA1-associated genome surveillance complex) [CORUM 433]",
+"n_pert": 4,
+"n_meas": 12,
+"shift": 0.09938352311635842,
+"shift_other": -0.01660866337272785,
+"specific": 0.11599218648908627,
+"p": 0.4782608695652174,
+"members_perturbed": [
+"BRCA1",
+"RFC1",
+"RFC2",
+"RFC4"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "ESR1-Mediator complex [CORUM 7581]",
+"n_pert": 9,
+"n_meas": 15,
+"shift": 0.2743447305677592,
+"shift_other": 0.1566996921472272,
+"specific": 0.117645038420532,
+"p": 0.1729135432283858,
+"members_perturbed": [
+"MED1",
+"MED10",
+"MED12",
+"MED14",
+"MED17",
+"MED20",
+"MED21",
+"MED6",
+"MED7"
+],
+"q": 0.39385862624243434,
+"independent": false
+},
+{
+"complex": "PBAF complex (Polybromo- and BAF containing complex) [CORUM 149]",
+"n_pert": 4,
+"n_meas": 10,
+"shift": -0.039092312400900525,
+"shift_other": -0.15770259672714476,
+"specific": 0.11861028432624424,
+"p": 0.4672663668165917,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "MLL1 complex [CORUM 6462]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": 0.11886813575423692,
+"shift_other": -3.368918559590317e-06,
+"specific": 0.11887150467279652,
+"p": 0.351824087956022,
+"members_perturbed": [
+"HCFC1",
+"OGT",
+"RBBP5",
+"WDR5"
+],
+"q": 0.5936126586912305,
+"independent": false
+},
+{
+"complex": "ESCRT-III complex [CORUM 1186]",
+"n_pert": 6,
+"n_meas": 10,
+"shift": 0.27633889736640166,
+"shift_other": 0.15488295204413827,
+"specific": 0.12145594532226339,
+"p": 0.30184907546226886,
+"members_perturbed": [
+"CHMP1A",
+"CHMP2A",
+"CHMP3",
+"CHMP4B",
+"CHMP5",
+"CHMP6"
+],
+"q": 0.5451899600860363,
+"independent": false
+},
+{
+"complex": "DRIP complex [CORUM 548]",
+"n_pert": 8,
+"n_meas": 11,
+"shift": 0.2233915151973861,
+"shift_other": 0.10053765596983495,
+"specific": 0.12285385922755114,
+"p": 0.23138430784607697,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17",
+"MED26",
+"MED4",
+"MED6",
+"MED7"
+],
+"q": 0.46964141691530475,
+"independent": false
+},
+{
+"complex": "NuA4/Tip60-HAT complex A [CORUM 798]",
+"n_pert": 11,
+"n_meas": 15,
+"shift": 0.06089160038824753,
+"shift_other": -0.06250032037810566,
+"specific": 0.12339192076635319,
+"p": 0.063968015992004,
+"members_perturbed": [
+"ACTL6A",
+"BRD8",
+"DMAP1",
+"EP400",
+"ING3",
+"KAT5",
+"MRGBP",
+"RUVBL1",
+"RUVBL2",
+"TRRAP",
+"YEATS4"
+],
+"q": 0.20649831334332835,
+"independent": false
+},
+{
+"complex": "cBAF complex [CORUM 7974]",
+"n_pert": 4,
+"n_meas": 14,
+"shift": 0.04886709165014569,
+"shift_other": -0.0758922152306714,
+"specific": 0.12475930688081709,
+"p": 0.3618190904547726,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.6054931717814562,
+"independent": false
+},
+{
+"complex": "Splicing-associated factors complex (ALYREF, DEK, RBM8A, RNPS1, SRRM1) [CORUM 5449]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.1436301566420254,
+"shift_other": -0.26896910851962424,
+"specific": 0.12533895187759886,
+"p": 0.6806596701649176,
+"members_perturbed": [
+"ALYREF",
+"RBM8A",
+"RNPS1",
+"SRRM1"
+],
+"q": 0.8281022693401074,
+"independent": false
+},
+{
+"complex": "SWI-SNF chromatin remodeling-related-BRCA1 complex [CORUM 238]",
+"n_pert": 4,
+"n_meas": 10,
+"shift": 0.07633265843143583,
+"shift_other": -0.052276996757272876,
+"specific": 0.1286096551887087,
+"p": 0.4397801099450275,
+"members_perturbed": [
+"ACTL6A",
+"BRCA1",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.681187708032776,
+"independent": false
+},
+{
+"complex": "Anti-Sm protein complex [CORUM 832]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": -0.10399682603782723,
+"shift_other": -0.23323232521632214,
+"specific": 0.12923549917849492,
+"p": 0.4732633683158421,
+"members_perturbed": [
+"CLNS1A",
+"DDX20",
+"GEMIN4",
+"PRMT5",
+"SNRPB"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "Rixosome [CORUM 8623]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.28580781418143814,
+"shift_other": -0.4176786932075701,
+"specific": 0.13187087902613198,
+"p": 0.440279860069965,
+"members_perturbed": [
+"LAS1L",
+"MDN1",
+"NOL9",
+"PELP1",
+"TEX10",
+"WDR18"
+],
+"q": 0.681187708032776,
+"independent": false
+},
+{
+"complex": "v-ATPase-Ragulator-AXIN/LKB1-AMPK complex [CORUM 6888]",
+"n_pert": 7,
+"n_meas": 13,
+"shift": 0.17993858739398608,
+"shift_other": 0.047242165514391976,
+"specific": 0.1326964218795941,
+"p": 0.19290354822588707,
+"members_perturbed": [
+"ATP6V0C",
+"ATP6V0D1",
+"ATP6V1A",
+"ATP6V1B2",
+"LAMTOR2",
+"LAMTOR3",
+"LAMTOR4"
+],
+"q": 0.42513502606985276,
+"independent": false
+},
+{
+"complex": "ZFAND2B complex [CORUM 8497]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.190682258014611,
+"shift_other": 0.057055979398301086,
+"specific": 0.1336262786163099,
+"p": 0.5782108945527237,
+"members_perturbed": [
+"FAF2",
+"NPLOC4",
+"VCP"
+],
+"q": 0.7696963206708335,
+"independent": false
+},
+{
+"complex": "CBP80/20- dependent translation complex [CORUM 6129]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.10340266356764483,
+"shift_other": -0.24050537116991655,
+"specific": 0.13710270760227172,
+"p": 0.5692153923038481,
+"members_perturbed": [
+"EIF3B",
+"EIF4A3",
+"NCBP1",
+"NCBP2"
+],
+"q": 0.7626742184463324,
+"independent": false
+},
+{
+"complex": "RNA polymerase II complex, chromatin structure modifying [CORUM 3065]",
+"n_pert": 4,
+"n_meas": 9,
+"shift": 0.01861741359325291,
+"shift_other": -0.12128575316021242,
+"specific": 0.13990316675346534,
+"p": 0.3293353323338331,
+"members_perturbed": [
+"ACTL6A",
+"MED21",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "Exosome [CORUM 788]",
+"n_pert": 10,
+"n_meas": 10,
+"shift": -0.1256742242976382,
+"shift_other": -0.2679530069562616,
+"specific": 0.14227878265862343,
+"p": 0.22988505747126436,
+"members_perturbed": [
+"DIS3",
+"EXOSC1",
+"EXOSC2",
+"EXOSC3",
+"EXOSC4",
+"EXOSC5",
+"EXOSC6",
+"EXOSC7",
+"EXOSC8",
+"EXOSC9"
+],
+"q": 0.4689197689712358,
+"independent": false
+},
+{
+"complex": "Exosome [CORUM 789]",
+"n_pert": 11,
+"n_meas": 11,
+"shift": -0.09830822470819255,
+"shift_other": -0.24208541682557505,
+"specific": 0.1437771921173825,
+"p": 0.18040979510244878,
+"members_perturbed": [
+"DIS3",
+"EXOSC1",
+"EXOSC10",
+"EXOSC2",
+"EXOSC3",
+"EXOSC4",
+"EXOSC5",
+"EXOSC6",
+"EXOSC7",
+"EXOSC8",
+"EXOSC9"
+],
+"q": 0.4041968086994754,
+"independent": false
+},
+{
+"complex": "FXN42-ISD11-ISCU-NFS1 complex [CORUM 8087]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -0.008121856069393214,
+"shift_other": -0.15278438393699106,
+"specific": 0.14466252786759784,
+"p": 0.5017491254372813,
+"members_perturbed": [
+"FXN",
+"ISCU",
+"LYRM4",
+"NFS1"
+],
+"q": 0.7118240187864545,
+"independent": false
+},
+{
+"complex": "PBAF complex [CORUM 554]",
+"n_pert": 3,
+"n_meas": 10,
+"shift": 0.025193062455874254,
+"shift_other": -0.12224350148039864,
+"specific": 0.14743656393627289,
+"p": 0.4587706146926537,
+"members_perturbed": [
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "VDR-DRIP complex [CORUM 9739]",
+"n_pert": 7,
+"n_meas": 12,
+"shift": 0.22928225576739866,
+"shift_other": 0.08105772737664857,
+"specific": 0.1482245283907501,
+"p": 0.11544227886056972,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17",
+"MED4",
+"MED6",
+"MED7"
+],
+"q": 0.2995654071698328,
+"independent": false
+},
+{
+"complex": "BRCA2-PALB2-RAD51-RAD51C-XRCC3 complex [CORUM 8309]",
+"n_pert": 5,
+"n_meas": 4,
+"shift": 0.2281249416521634,
+"shift_other": 0.0763615548438925,
+"specific": 0.1517633868082709,
+"p": 0.4267866066966517,
+"members_perturbed": [
+"BRCA2",
+"PALB2",
+"RAD51",
+"RAD51C",
+"XRCC3"
+],
+"q": 0.6694362742292975,
+"independent": false
+},
+{
+"complex": "mRNA decay complex (UPF1, UPF2, UPF3B, DCP2, XRN1, XRN2, EXOSC2, EXOSC4, EXOSC10, PARN) [CORUM 822]",
+"n_pert": 8,
+"n_meas": 10,
+"shift": 0.1712860872091176,
+"shift_other": 0.013899053347075137,
+"specific": 0.15738703386204245,
+"p": 0.1054472763618191,
+"members_perturbed": [
+"EXOSC10",
+"EXOSC2",
+"EXOSC4",
+"PARN",
+"UPF1",
+"UPF2",
+"XRN1",
+"XRN2"
+],
+"q": 0.28257113273428647,
+"independent": false
+},
+{
+"complex": "ARC92-Mediator complex [CORUM 909]",
+"n_pert": 7,
+"n_meas": 11,
+"shift": 0.2926152972332351,
+"shift_other": 0.13422355504980296,
+"specific": 0.15839174218343213,
+"p": 0.18590704647676162,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17",
+"MED26",
+"MED6",
+"MED7"
+],
+"q": 0.4142493970406101,
+"independent": false
+},
+{
+"complex": "cBAF complex [CORUM 7977]",
+"n_pert": 4,
+"n_meas": 14,
+"shift": 0.10201916838983059,
+"shift_other": -0.05718134881452427,
+"specific": 0.15920051720435485,
+"p": 0.24687656171914044,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.49375312343828087,
+"independent": false
+},
+{
+"complex": "PCNA-RFC2-5 complex [CORUM 2201]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": 0.09397419301691959,
+"shift_other": -0.06799198654756725,
+"specific": 0.16196617956448683,
+"p": 0.4102948525737131,
+"members_perturbed": [
+"PCNA",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.6545559904872467,
+"independent": false
+},
+{
+"complex": "BAF complex [CORUM 1237]",
+"n_pert": 3,
+"n_meas": 9,
+"shift": 0.06810851315009463,
+"shift_other": -0.09727216462049411,
+"specific": 0.16538067777058874,
+"p": 0.4077961019490255,
+"members_perturbed": [
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.6531109445277361,
+"independent": false
+},
+{
+"complex": "mTORC1-TFEB-Rag-Ragulator complex [CORUM 11681]",
+"n_pert": 6,
+"n_meas": 9,
+"shift": 0.15198060058065063,
+"shift_other": -0.01616230272936132,
+"specific": 0.16814290331001194,
+"p": 0.10294852573713144,
+"members_perturbed": [
+"LAMTOR2",
+"LAMTOR3",
+"LAMTOR4",
+"MLST8",
+"MTOR",
+"RPTOR"
+],
+"q": 0.27769010231726243,
+"independent": false
+},
+{
+"complex": "SOX9-TRAP complex [CORUM 8417]",
+"n_pert": 5,
+"n_meas": 10,
+"shift": 0.16538566789805936,
+"shift_other": -0.005286364181805561,
+"specific": 0.17067203207986492,
+"p": 0.19790104947526238,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17",
+"MED6"
+],
+"q": 0.4293091549463364,
+"independent": false
+},
+{
+"complex": "CCR4-NOT complex, CNOT8-CNOT6-specific [CORUM 7215]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": 0.25719384457665784,
+"shift_other": 0.08513813488175954,
+"specific": 0.1720557096948983,
+"p": 0.19590204897551225,
+"members_perturbed": [
+"CNOT1",
+"CNOT2",
+"CNOT3"
+],
+"q": 0.42723319191468095,
+"independent": false
+},
+{
+"complex": "ORC complex (origin recognition complex) [CORUM 1031]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.24182646561637516,
+"shift_other": 0.0676503960229973,
+"specific": 0.17417606959337786,
+"p": 0.35582208895552225,
+"members_perturbed": [
+"ORC1",
+"ORC3",
+"ORC4",
+"ORC5",
+"ORC6"
+],
+"q": 0.5978977724252628,
+"independent": false
+},
+{
+"complex": "BAF complex [CORUM 555]",
+"n_pert": 3,
+"n_meas": 9,
+"shift": 0.0820561678893466,
+"shift_other": -0.09478451931003422,
+"specific": 0.1768406871993808,
+"p": 0.39780109945027486,
+"members_perturbed": [
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.64546777994402,
+"independent": false
+},
+{
+"complex": "Histone H3.1 complex [CORUM 1149]",
+"n_pert": 5,
+"n_meas": 8,
+"shift": -0.04932721572036473,
+"shift_other": -0.22711962031198085,
+"specific": 0.17779240459161613,
+"p": 0.2698650674662669,
+"members_perturbed": [
+"ASF1B",
+"CHAF1A",
+"CHAF1B",
+"NASP",
+"RBBP4"
+],
+"q": 0.5170312040241561,
+"independent": false
+},
+{
+"complex": "P-TEFb-BRD4-TRAP220 complex [CORUM 2601]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.35672989878059597,
+"shift_other": 0.17879438123402328,
+"specific": 0.1779355175465727,
+"p": 0.5317341329335332,
+"members_perturbed": [
+"BRD4",
+"CDK9",
+"MED1"
+],
+"q": 0.7340437525345072,
+"independent": false
+},
+{
+"complex": "SRCAP-containing complex [CORUM 8022]",
+"n_pert": 7,
+"n_meas": 7,
+"shift": -0.05939836450099207,
+"shift_other": -0.23942800086080668,
+"specific": 0.18002963635981462,
+"p": 0.21989005497251374,
+"members_perturbed": [
+"ACTL6A",
+"ACTR6",
+"DMAP1",
+"RUVBL1",
+"RUVBL2",
+"SRCAP",
+"YEATS4"
+],
+"q": 0.4623329360960545,
+"independent": false
+},
+{
+"complex": "Exosome [CORUM 7443]",
+"n_pert": 10,
+"n_meas": 13,
+"shift": -0.07471365959367086,
+"shift_other": -0.26221915054716843,
+"specific": 0.18750549095349756,
+"p": 0.07496251874062969,
+"members_perturbed": [
+"EXOSC1",
+"EXOSC10",
+"EXOSC2",
+"EXOSC3",
+"EXOSC4",
+"EXOSC5",
+"EXOSC6",
+"EXOSC7",
+"EXOSC8",
+"EXOSC9"
+],
+"q": 0.2225865484523925,
+"independent": false
+},
+{
+"complex": "BAF complex [CORUM 566]",
+"n_pert": 4,
+"n_meas": 9,
+"shift": 0.05193363548457146,
+"shift_other": -0.13796720895427067,
+"specific": 0.18990084443884214,
+"p": 0.3148425787106447,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.5636919531500626,
+"independent": false
+},
+{
+"complex": "EBAFa complex [CORUM 1252]",
+"n_pert": 3,
+"n_meas": 10,
+"shift": 0.10222220888537788,
+"shift_other": -0.08777296969980078,
+"specific": 0.18999517858517867,
+"p": 0.32033983008495753,
+"members_perturbed": [
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "RNA polymerase III complex [CORUM 7992]",
+"n_pert": 13,
+"n_meas": 15,
+"shift": -0.04458358187573889,
+"shift_other": -0.23738638817869917,
+"specific": 0.1928028063029603,
+"p": 0.014492753623188406,
+"members_perturbed": [
+"CRCP",
+"POLR1C",
+"POLR2H",
+"POLR2K",
+"POLR2L",
+"POLR3A",
+"POLR3B",
+"POLR3C",
+"POLR3D",
+"POLR3E",
+"POLR3F",
+"POLR3H",
+"POLR3K"
+],
+"q": 0.06909336029659588,
+"independent": false
+},
+{
+"complex": "CCR4-NOT complex, CNOT7-CNOT6-specific [CORUM 7192]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": 0.24531566403671734,
+"shift_other": 0.05247195888542419,
+"specific": 0.19284370515129315,
+"p": 0.19390304847576212,
+"members_perturbed": [
+"CNOT1",
+"CNOT2",
+"CNOT3"
+],
+"q": 0.42513502606985276,
+"independent": false
+},
+{
+"complex": "BRCA1-RNA polymerase II complex [CORUM 2825]",
+"n_pert": 25,
+"n_meas": 26,
+"shift": 0.11524129040469865,
+"shift_other": -0.0812453782784994,
+"specific": 0.19648666868319803,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"BRCA1",
+"ERCC2",
+"ERCC3",
+"GTF2B",
+"GTF2E1",
+"GTF2E2",
+"GTF2F1",
+"GTF2F2",
+"GTF2H1",
+"GTF2H2",
+"GTF2H3",
+"GTF2H4",
+"MED21",
+"POLR2A",
+"POLR2B",
+"POLR2C",
+"POLR2D",
+"POLR2E",
+"POLR2F",
+"POLR2G",
+"POLR2H",
+"POLR2I",
+"POLR2K",
+"POLR2L",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "CENP-A NAC complex [CORUM 927]",
+"n_pert": 4,
+"n_meas": 7,
+"shift": 0.2516200266520545,
+"shift_other": 0.05474939643515164,
+"specific": 0.19687063021690288,
+"p": 0.3268365817091454,
+"members_perturbed": [
+"CENPC",
+"CENPH",
+"CENPN",
+"CENPT"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "EBAFb complex [CORUM 1239]",
+"n_pert": 3,
+"n_meas": 10,
+"shift": 0.09979881074498219,
+"shift_other": -0.09797367795651936,
+"specific": 0.19777248870150155,
+"p": 0.2993503248375812,
+"members_perturbed": [
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.5430691733779128,
+"independent": false
+},
+{
+"complex": "BRG1-associated complex [CORUM 807]",
+"n_pert": 4,
+"n_meas": 9,
+"shift": 0.0674003496018076,
+"shift_other": -0.13401162285619192,
+"specific": 0.20141197245799952,
+"p": 0.27636181909045476,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.5221582757008593,
+"independent": false
+},
+{
+"complex": "PPP1CA-PNUTS-TOX4-WDR82 complex [CORUM 8244]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.525094344217788,
+"shift_other": 0.32211422252844646,
+"specific": 0.20298012168934154,
+"p": 0.4682658670664668,
+"members_perturbed": [
+"PPP1CA",
+"PPP1R10",
+"WDR82"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "Cohesin-SA2 complex [CORUM 166]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.16992827229592788,
+"shift_other": -0.04105320913972353,
+"specific": 0.21098148143565143,
+"p": 0.4567716141929036,
+"members_perturbed": [
+"RAD21",
+"SMC1A",
+"SMC3"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "CSA complex [CORUM 727]",
+"n_pert": 9,
+"n_meas": 12,
+"shift": 0.21950397337837685,
+"shift_other": 0.00792531296294268,
+"specific": 0.21157866041543416,
+"p": 0.06996501749125437,
+"members_perturbed": [
+"COPS2",
+"COPS3",
+"COPS4",
+"COPS5",
+"COPS6",
+"COPS8",
+"DDB1",
+"GPS1",
+"RBX1"
+],
+"q": 0.21544374871387834,
+"independent": false
+},
+{
+"complex": "Transcription initiation factor complex (TAF5, TAF6, TAF9, TAF11, TBP) [CORUM 1321]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": 0.23054295220008914,
+"shift_other": 0.01792015648077525,
+"specific": 0.2126227957193139,
+"p": 0.34382808595702147,
+"members_perturbed": [
+"TAF5",
+"TAF6",
+"TBP"
+],
+"q": 0.5833653421223272,
+"independent": false
+},
+{
+"complex": "Histone H3.3 complex [CORUM 1150]",
+"n_pert": 5,
+"n_meas": 8,
+"shift": 0.11762132938142182,
+"shift_other": -0.095338275092276,
+"specific": 0.21295960447369783,
+"p": 0.18840579710144928,
+"members_perturbed": [
+"ASF1B",
+"H3F3A",
+"HIRA",
+"NASP",
+"RBBP4"
+],
+"q": 0.4175479827653741,
+"independent": false
+},
+{
+"complex": "DDB2 complex [CORUM 726]",
+"n_pert": 9,
+"n_meas": 11,
+"shift": 0.2254016683702439,
+"shift_other": 0.008600263575186978,
+"specific": 0.2168014047950569,
+"p": 0.0769615192403798,
+"members_perturbed": [
+"COPS2",
+"COPS3",
+"COPS4",
+"COPS5",
+"COPS6",
+"COPS8",
+"DDB1",
+"GPS1",
+"RBX1"
+],
+"q": 0.22538730634682658,
+"independent": false
+},
+{
+"complex": "Polyadenylation complex (CSTF1, CSTF2, CSTF3, SYMPK CPSF1, CPSF2, CPSF3) [CORUM 1147]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": 0.16149695436235456,
+"shift_other": -0.05733949927605064,
+"specific": 0.2188364536384052,
+"p": 0.04547726136931534,
+"members_perturbed": [
+"CPSF1",
+"CPSF2",
+"CPSF3",
+"CSTF1",
+"CSTF3",
+"SYMPK"
+],
+"q": 0.15936476206341274,
+"independent": false
+},
+{
+"complex": "CRSP-Mediator 2 complex [CORUM 910]",
+"n_pert": 6,
+"n_meas": 9,
+"shift": 0.30302470122351644,
+"shift_other": 0.08288052133513488,
+"specific": 0.22014417988838156,
+"p": 0.019490254872563718,
+"members_perturbed": [
+"MED14",
+"MED17",
+"MED18",
+"MED4",
+"MED6",
+"MED7"
+],
+"q": 0.08592477954571101,
+"independent": false
+},
+{
+"complex": "BAF complex [CORUM 1251]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": 0.132824393416645,
+"shift_other": -0.08831353762369645,
+"specific": 0.22113793104034146,
+"p": 0.32033983008495753,
+"members_perturbed": [
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "STAGA complex [CORUM 476]",
+"n_pert": 5,
+"n_meas": 11,
+"shift": 0.2437156238806864,
+"shift_other": 0.02095206832764124,
+"specific": 0.22276355555304517,
+"p": 0.05547226386806597,
+"members_perturbed": [
+"SF3B3",
+"TADA3",
+"TAF10",
+"TAF12",
+"TRRAP"
+],
+"q": 0.1879638693050169,
+"independent": false
+},
+{
+"complex": "USP22-SAGA complex [CORUM 6641]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.25029593720285587,
+"shift_other": 0.027284105552884692,
+"specific": 0.22301183164997118,
+"p": 0.16541729135432284,
+"members_perturbed": [
+"TADA3",
+"TAF10",
+"TRRAP"
+],
+"q": 0.3788887679065496,
+"independent": false
+},
+{
+"complex": "RC sub-complex [CORUM 1003]",
+"n_pert": 9,
+"n_meas": 9,
+"shift": 0.17532310719157415,
+"shift_other": -0.04934276974931632,
+"specific": 0.22466587694089046,
+"p": 0.05897051474262868,
+"members_perturbed": [
+"CCNA2",
+"CDK2",
+"POLA1",
+"POLA2",
+"RFC1",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.19498315358449805,
+"independent": false
+},
+{
+"complex": "Anti-HDAC2 complex [CORUM 632]",
+"n_pert": 4,
+"n_meas": 17,
+"shift": 0.13881956313928898,
+"shift_other": -0.08623671031852295,
+"specific": 0.22505627345781193,
+"p": 0.05697151424287856,
+"members_perturbed": [
+"CHD4",
+"RBBP4",
+"RCOR1",
+"SIN3A"
+],
+"q": 0.1914616462260673,
+"independent": false
+},
+{
+"complex": "Dynein-2 complex, cytoplasmic [CORUM 6236]",
+"n_pert": 3,
+"n_meas": 10,
+"shift": 0.2602242484461091,
+"shift_other": 0.03482227683681487,
+"specific": 0.2254019716092942,
+"p": 0.2613693153423288,
+"members_perturbed": [
+"DYNLL1",
+"DYNLRB1",
+"NUDCD3"
+],
+"q": 0.5127340635902145,
+"independent": false
+},
+{
+"complex": "NSL complex [CORUM 7221]",
+"n_pert": 8,
+"n_meas": 9,
+"shift": 0.24622196788373574,
+"shift_other": 0.01642265121106005,
+"specific": 0.2297993166726757,
+"p": 0.0034982508745627187,
+"members_perturbed": [
+"HCFC1",
+"KANSL1",
+"KANSL2",
+"KANSL3",
+"KAT8",
+"MCRS1",
+"OGT",
+"WDR5"
+],
+"q": 0.019920595257926593,
+"independent": true
+},
+{
+"complex": "ORC 1-5 complex (origin recognition 1-5 complex) [CORUM 1038]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 0.28818449999148843,
+"shift_other": 0.05800588289857898,
+"specific": 0.23017861709290946,
+"p": 0.2593703148425787,
+"members_perturbed": [
+"ORC1",
+"ORC3",
+"ORC4",
+"ORC5"
+],
+"q": 0.5112587936800831,
+"independent": false
+},
+{
+"complex": "HCF-1 complex [CORUM 2721]",
+"n_pert": 8,
+"n_meas": 18,
+"shift": 0.018564119044455485,
+"shift_other": -0.21209284479618576,
+"specific": 0.23065696384064124,
+"p": 0.005997001499250375,
+"members_perturbed": [
+"HCFC1",
+"HSPA5",
+"HSPA8",
+"OGT",
+"RBBP4",
+"SETD1A",
+"SIN3A",
+"WDR5"
+],
+"q": 0.0319320859050994,
+"independent": true
+},
+{
+"complex": "MCM complex [CORUM 387]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": 0.09636861331006068,
+"shift_other": -0.1400680890802432,
+"specific": 0.2364367023903039,
+"p": 0.3238380809595202,
+"members_perturbed": [
+"MCM2",
+"MCM3",
+"MCM4",
+"MCM5",
+"MCM6",
+"MCM7"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "NuA4/Tip60 HAT complex [CORUM 2856]",
+"n_pert": 8,
+"n_meas": 10,
+"shift": 0.23118097277273683,
+"shift_other": -0.0059376419562116815,
+"specific": 0.23711861472894852,
+"p": 0.011494252873563218,
+"members_perturbed": [
+"ACTL6A",
+"BRD8",
+"DMAP1",
+"EP400",
+"ING3",
+"KAT5",
+"RUVBL1",
+"TRRAP"
+],
+"q": 0.056102900930487136,
+"independent": false
+},
+{
+"complex": "Integrator-RNAPII complex [CORUM 1155]",
+"n_pert": 11,
+"n_meas": 13,
+"shift": 0.2326170948412586,
+"shift_other": -0.010853496797516673,
+"specific": 0.24347059163877527,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"INTS1",
+"INTS2",
+"INTS3",
+"INTS4",
+"INTS5",
+"INTS6",
+"INTS7",
+"INTS8",
+"INTS9",
+"POLR2A",
+"POLR2B"
+],
+"q": 0.006609598426593154,
+"independent": false
+},
+{
+"complex": "RNA polymerase II holoenzyme complex [CORUM 103]",
+"n_pert": 23,
+"n_meas": 24,
+"shift": 0.14398506989421342,
+"shift_other": -0.10059090526851468,
+"specific": 0.2445759751627281,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"ERCC2",
+"ERCC3",
+"GTF2B",
+"GTF2E1",
+"GTF2E2",
+"GTF2F1",
+"GTF2F2",
+"GTF2H1",
+"GTF2H2",
+"GTF2H3",
+"GTF2H4",
+"POLR2A",
+"POLR2B",
+"POLR2C",
+"POLR2D",
+"POLR2E",
+"POLR2F",
+"POLR2G",
+"POLR2H",
+"POLR2I",
+"POLR2K",
+"POLR2L",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "PCID2-ENY2-GANP-SEM1-CETN2 complex [CORUM 8117]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": 0.13732490637993805,
+"shift_other": -0.1133035442078865,
+"specific": 0.25062845058782457,
+"p": 0.3263368315842079,
+"members_perturbed": [
+"MCM3AP",
+"PCID2",
+"SEM1"
+],
+"q": 0.5649685617442326,
+"independent": false
+},
+{
+"complex": "SMN containing complex [CORUM 1746]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": 0.28574543580269923,
+"shift_other": 0.03150867576218289,
+"specific": 0.2542367600405163,
+"p": 0.47476261869065467,
+"members_perturbed": [
+"GEMIN4",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3"
+],
+"q": 0.6920665541355197,
+"independent": false
+},
+{
+"complex": "STAGA complex [CORUM 475]",
+"n_pert": 5,
+"n_meas": 10,
+"shift": 0.25206433920375015,
+"shift_other": -0.0024403958247159133,
+"specific": 0.25450473502846604,
+"p": 0.0384807596201899,
+"members_perturbed": [
+"SF3B3",
+"TADA3",
+"TAF10",
+"TAF12",
+"TRRAP"
+],
+"q": 0.14474414169062258,
+"independent": false
+},
+{
+"complex": "DNMT1-associated protein complex [CORUM 8162]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": 0.13755662517290201,
+"shift_other": -0.11726996328458583,
+"specific": 0.25482658845748785,
+"p": 0.2283858070964518,
+"members_perturbed": [
+"DNMT1",
+"KAT5",
+"PCNA",
+"USP7"
+],
+"q": 0.46819090454772616,
+"independent": false
+},
+{
+"complex": "NuA4/Tip60-HAT complex B [CORUM 787]",
+"n_pert": 6,
+"n_meas": 8,
+"shift": 0.1380352382744635,
+"shift_other": -0.11704801425971606,
+"specific": 0.25508325253417957,
+"p": 0.03498250874562719,
+"members_perturbed": [
+"ACTL6A",
+"DMAP1",
+"KAT5",
+"RUVBL1",
+"RUVBL2",
+"TRRAP"
+],
+"q": 0.1340451269692257,
+"independent": false
+},
+{
+"complex": "SNF2h-cohesin-NuRD complex [CORUM 282]",
+"n_pert": 4,
+"n_meas": 16,
+"shift": 0.17918550393828453,
+"shift_other": -0.07890926177053567,
+"specific": 0.2580947657088202,
+"p": 0.08045977011494253,
+"members_perturbed": [
+"RAD21",
+"RBBP4",
+"SMC1A",
+"SMC3"
+],
+"q": 0.23068885137850656,
+"independent": false
+},
+{
+"complex": "Ubiquitin E3 ligase (CDT1, DDB1, CUL4A, RBX1) [CORUM 2172]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.20178428860302497,
+"shift_other": -0.05858328985692805,
+"specific": 0.260367578459953,
+"p": 0.29185407296351823,
+"members_perturbed": [
+"CDT1",
+"DDB1",
+"RBX1"
+],
+"q": 0.5336442889666277,
+"independent": false
+},
+{
+"complex": "SRCAP complex [CORUM 304]",
+"n_pert": 8,
+"n_meas": 9,
+"shift": -0.09445810998030352,
+"shift_other": -0.35561782892911176,
+"specific": 0.26115971894880824,
+"p": 0.04397801099450275,
+"members_perturbed": [
+"ACTL6A",
+"ACTR6",
+"H2AFZ",
+"RUVBL1",
+"RUVBL2",
+"SRCAP",
+"VPS72",
+"YEATS4"
+],
+"q": 0.156791169632575,
+"independent": false
+},
+{
+"complex": "Arp2/3 protein complex [CORUM 27]",
+"n_pert": 5,
+"n_meas": 7,
+"shift": 0.30407900266980226,
+"shift_other": 0.0423582644089368,
+"specific": 0.26172073826086545,
+"p": 0.30484757621189407,
+"members_perturbed": [
+"ACTR2",
+"ACTR3",
+"ARPC2",
+"ARPC3",
+"ARPC4"
+],
+"q": 0.5481908168722657,
+"independent": false
+},
+{
+"complex": "CHTOP-ERH-PRMT1-PRMT5-WDR77 complex [CORUM 6858]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.06173107147597497,
+"shift_other": -0.32548278663419916,
+"specific": 0.2637517151582242,
+"p": 0.26636681659170414,
+"members_perturbed": [
+"CHTOP",
+"ERH",
+"PRMT1",
+"PRMT5",
+"WDR77"
+],
+"q": 0.5136868185625496,
+"independent": false
+},
+{
+"complex": "TERF2-RAP1 complex [CORUM 2766]",
+"n_pert": 4,
+"n_meas": 7,
+"shift": 0.325046748626672,
+"shift_other": 0.060033645431600856,
+"specific": 0.26501310319507115,
+"p": 0.1089455272363818,
+"members_perturbed": [
+"TERF2",
+"TINF2",
+"XRCC5",
+"XRCC6"
+],
+"q": 0.29004978030465284,
+"independent": false
+},
+{
+"complex": "DNA polymerase alpha-primase complex [CORUM 1100]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.17208692261118053,
+"shift_other": -0.09405474660159886,
+"specific": 0.2661416692127794,
+"p": 0.26686656671664166,
+"members_perturbed": [
+"POLA1",
+"POLA2",
+"PRIM1",
+"PRIM2"
+],
+"q": 0.5136868185625496,
+"independent": false
+},
+{
+"complex": "Rap1 complex [CORUM 1193]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.2421250098477943,
+"shift_other": -0.025211657342928104,
+"specific": 0.2673366671907224,
+"p": 0.2518740629685157,
+"members_perturbed": [
+"TERF2",
+"XRCC5",
+"XRCC6"
+],
+"q": 0.49888099428546595,
+"independent": false
+},
+{
+"complex": "CDC5L-PRP19 complex [CORUM 7938]",
+"n_pert": 7,
+"n_meas": 7,
+"shift": 0.1114076780526372,
+"shift_other": -0.1592515872461609,
+"specific": 0.2706592652987981,
+"p": 0.044977511244377814,
+"members_perturbed": [
+"BCAS2",
+"CDC5L",
+"CTNNBL1",
+"CWC15",
+"HSPA8",
+"PLRG1",
+"PRPF19"
+],
+"q": 0.1589722380189216,
+"independent": false
+},
+{
+"complex": "Exon junction complex [CORUM 777]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": 0.15050493245571378,
+"shift_other": -0.1233105735885863,
+"specific": 0.27381550604430005,
+"p": 0.11244377811094453,
+"members_perturbed": [
+"ALYREF",
+"NXF1",
+"RBM8A",
+"RNPS1",
+"SRRM1",
+"UPF2"
+],
+"q": 0.2936429874234857,
+"independent": false
+},
+{
+"complex": "NUMAC complex (nucleosomal methylation activator complex) [CORUM 86]",
+"n_pert": 3,
+"n_meas": 10,
+"shift": 0.24951698271609332,
+"shift_other": -0.03250679135944235,
+"specific": 0.2820237740755357,
+"p": 0.15142428785607195,
+"members_perturbed": [
+"ACTB",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.35624233337876515,
+"independent": false
+},
+{
+"complex": "INO80 chromatin remodeling complex [CORUM 302]",
+"n_pert": 8,
+"n_meas": 12,
+"shift": 0.10545379988643606,
+"shift_other": -0.1766966037797683,
+"specific": 0.28215040366620436,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"ACTL6A",
+"ACTR8",
+"INO80",
+"INO80B",
+"MCRS1",
+"NFRKB",
+"RUVBL1",
+"RUVBL2"
+],
+"q": 0.006609598426593154,
+"independent": true
+},
+{
+"complex": "DNA polymerase zeta [CORUM 7672]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.22887807738195415,
+"shift_other": -0.05678435075294232,
+"specific": 0.28566242813489645,
+"p": 0.2658670664667666,
+"members_perturbed": [
+"MAD2L2",
+"POLD2",
+"POLD3",
+"REV3L"
+],
+"q": 0.5136868185625496,
+"independent": false
+},
+{
+"complex": "7SK snRNP-LEC complex [CORUM 7807]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": 0.3481426515843732,
+"shift_other": 0.061964633598606024,
+"specific": 0.28617801798576714,
+"p": 0.08745627186406797,
+"members_perturbed": [
+"ELL",
+"ICE1",
+"MEPCE",
+"ZC3H8"
+],
+"q": 0.24559637989224567,
+"independent": false
+},
+{
+"complex": "SMN complex [CORUM 1752]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.20479533397398858,
+"shift_other": -0.08430351319277843,
+"specific": 0.28909884716676704,
+"p": 0.08545727136431784,
+"members_perturbed": [
+"DDX20",
+"GEMIN4",
+"GEMIN5",
+"GEMIN6",
+"GEMIN7"
+],
+"q": 0.24163780178876082,
+"independent": false
+},
+{
+"complex": "CSA-POLIIa complex [CORUM 728]",
+"n_pert": 10,
+"n_meas": 13,
+"shift": 0.28270781466642714,
+"shift_other": -0.010560509781265945,
+"specific": 0.2932683244476931,
+"p": 0.004497751124437781,
+"members_perturbed": [
+"COPS2",
+"COPS3",
+"COPS4",
+"COPS5",
+"COPS6",
+"COPS8",
+"DDB1",
+"GPS1",
+"POLR2A",
+"RBX1"
+],
+"q": 0.024919972446209325,
+"independent": false
+},
+{
+"complex": "Brm-associated complex [CORUM 711]",
+"n_pert": 4,
+"n_meas": 9,
+"shift": 0.18082698291101656,
+"shift_other": -0.11253985903015477,
+"specific": 0.29336684194117135,
+"p": 0.08545727136431784,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.24163780178876082,
+"independent": false
+},
+{
+"complex": "DMAP1-associated complex [CORUM 799]",
+"n_pert": 9,
+"n_meas": 10,
+"shift": 0.2097837438799996,
+"shift_other": -0.0854101521204305,
+"specific": 0.2951938960004301,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"ACTL6A",
+"BRD8",
+"DMAP1",
+"EP400",
+"RUVBL1",
+"RUVBL2",
+"SRCAP",
+"TRRAP",
+"VPS72"
+],
+"q": 0.006609598426593154,
+"independent": true
+},
+{
+"complex": "ORC 2-5 complex (origin recognition 2-5 complex) [CORUM 1034]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.37508875338733105,
+"shift_other": 0.0752110569776054,
+"specific": 0.29987769640972567,
+"p": 0.21139430284857572,
+"members_perturbed": [
+"ORC3",
+"ORC4",
+"ORC5"
+],
+"q": 0.4514149175412294,
+"independent": false
+},
+{
+"complex": "EIF4G1-HSP70-HSPA8-HNRNPD-PABPC1 complex [CORUM 1308]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.7265322116240659,
+"shift_other": -1.0270318308641924,
+"specific": 0.30049961924012647,
+"p": 0.5222388805597201,
+"members_perturbed": [
+"EIF4G1",
+"HSPA8",
+"PABPC1"
+],
+"q": 0.7332806199639906,
+"independent": false
+},
+{
+"complex": "RAB3IP-TRAPP II complex [CORUM 8578]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": 0.33214653881248835,
+"shift_other": 0.029699142717743154,
+"specific": 0.3024473960947452,
+"p": 0.11044477761119441,
+"members_perturbed": [
+"TRAPPC1",
+"TRAPPC3",
+"TRAPPC4",
+"TRAPPC5"
+],
+"q": 0.29027153090121605,
+"independent": false
+},
+{
+"complex": "BRCA1-IRIS-pre-replication complex [CORUM 2210]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.2119145149790801,
+"shift_other": -0.09064399869716248,
+"specific": 0.3025585136762426,
+"p": 0.39480259870064965,
+"members_perturbed": [
+"BRCA1",
+"CDC6",
+"ORC1"
+],
+"q": 0.6448966751683919,
+"independent": false
+},
+{
+"complex": "STAGA complex, SPT3-linked [CORUM 6664]",
+"n_pert": 5,
+"n_meas": 15,
+"shift": 0.32306908722137717,
+"shift_other": 0.016805452548090814,
+"specific": 0.3062636346732864,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"SAP130",
+"TADA3",
+"TAF10",
+"TAF12",
+"TRRAP"
+],
+"q": 0.006609598426593154,
+"independent": false
+},
+{
+"complex": "12S U11 snRNP [CORUM 1068]",
+"n_pert": 15,
+"n_meas": 15,
+"shift": -0.07180862645043545,
+"shift_other": -0.38054147053099363,
+"specific": 0.3087328440805582,
+"p": 0.0069965017491254375,
+"members_perturbed": [
+"PDCD7",
+"PRKRIP1",
+"SNRNP25",
+"SNRNP35",
+"SNRNP48",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG",
+"SRSF7",
+"TOE1",
+"YBX1"
+],
+"q": 0.03631095844482822,
+"independent": false
+},
+{
+"complex": "SAGA complex, GCN5-linked [CORUM 6643]",
+"n_pert": 4,
+"n_meas": 13,
+"shift": 0.3632392699448409,
+"shift_other": 0.05315821135237129,
+"specific": 0.3100810585924696,
+"p": 0.004997501249375313,
+"members_perturbed": [
+"TADA3",
+"TAF10",
+"TAF12",
+"TRRAP"
+],
+"q": 0.02731967349658504,
+"independent": true
+},
+{
+"complex": "BRM-associated complex [CORUM 808]",
+"n_pert": 4,
+"n_meas": 10,
+"shift": 0.22281536543263497,
+"shift_other": -0.08791945150997228,
+"specific": 0.31073481694260724,
+"p": 0.0704647676161919,
+"members_perturbed": [
+"ACTL6A",
+"PRMT5",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.21544374871387834,
+"independent": false
+},
+{
+"complex": "PCID2-ENY2-GANP-SEM1-CETN3 complex [CORUM 8118]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": 0.246142835475374,
+"shift_other": -0.06497254457425918,
+"specific": 0.3111153800496332,
+"p": 0.223888055972014,
+"members_perturbed": [
+"MCM3AP",
+"PCID2",
+"SEM1"
+],
+"q": 0.4670000025368027,
+"independent": false
+},
+{
+"complex": "THRA-TRAP complex [CORUM 66]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": 0.28289987929875093,
+"shift_other": -0.030685179983796773,
+"specific": 0.3135850592825477,
+"p": 0.027486256871564217,
+"members_perturbed": [
+"MED1",
+"MED12",
+"MED14",
+"MED17"
+],
+"q": 0.11269365317341329,
+"independent": false
+},
+{
+"complex": "R2TP complex [CORUM 8735]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.09625543099450884,
+"shift_other": -0.4128077212919767,
+"specific": 0.31655229029746784,
+"p": 0.2283858070964518,
+"members_perturbed": [
+"RPAP3",
+"RUVBL1",
+"RUVBL2"
+],
+"q": 0.46819090454772616,
+"independent": false
+},
+{
+"complex": "BASC (Ab 80) complex (BRCA1-associated genome surveillance complex) [CORUM 434]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": 0.2876990195403091,
+"shift_other": -0.028921370485303632,
+"specific": 0.3166203900256127,
+"p": 0.15092453773113443,
+"members_perturbed": [
+"BRCA1",
+"RFC1",
+"RFC2",
+"RFC4"
+],
+"q": 0.35624233337876515,
+"independent": false
+},
+{
+"complex": "STRIPAK complex [CORUM 8171]",
+"n_pert": 4,
+"n_meas": 10,
+"shift": 0.24938978516255117,
+"shift_other": -0.06816268832866934,
+"specific": 0.3175524734912205,
+"p": 0.013993003498250875,
+"members_perturbed": [
+"MOB4",
+"PPP2CA",
+"PPP2R1A",
+"STRIP1"
+],
+"q": 0.06749566393273951,
+"independent": false
+},
+{
+"complex": "ASF1-interacting protein complex [CORUM 2235]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 0.20883881678929705,
+"shift_other": -0.11269141503179672,
+"specific": 0.32153023182109375,
+"p": 0.10094952523738131,
+"members_perturbed": [
+"ASF1B",
+"CHAF1A",
+"CHAF1B",
+"HIRA"
+],
+"q": 0.27410135991606843,
+"independent": false
+},
+{
+"complex": "NCBP1-NCBP2-PHAX-RAN-XPO1 complex [CORUM 1176]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": -0.02674907602897103,
+"shift_other": -0.35356604850465184,
+"specific": 0.3268169724756808,
+"p": 0.14992503748125938,
+"members_perturbed": [
+"NCBP1",
+"NCBP2",
+"PHAX",
+"RAN",
+"XPO1"
+],
+"q": 0.35624233337876515,
+"independent": false
+},
+{
+"complex": "Integrator complex [CORUM 1153]",
+"n_pert": 9,
+"n_meas": 11,
+"shift": 0.3003162926138863,
+"shift_other": -0.027651797590015844,
+"specific": 0.32796809020390216,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"INTS1",
+"INTS2",
+"INTS3",
+"INTS4",
+"INTS5",
+"INTS6",
+"INTS7",
+"INTS8",
+"INTS9"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "SMN complex (16 subunits) [CORUM 1143]",
+"n_pert": 14,
+"n_meas": 15,
+"shift": 0.031322603791320035,
+"shift_other": -0.2993022251678744,
+"specific": 0.33062482895919443,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"DDX20",
+"GEMIN4",
+"GEMIN5",
+"GEMIN6",
+"GEMIN7",
+"GEMIN8",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG",
+"STRAP"
+],
+"q": 0.006609598426593154,
+"independent": false
+},
+{
+"complex": "LSm1-7 complex [CORUM 561]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": 0.0421901997662262,
+"shift_other": -0.2936804745275462,
+"specific": 0.3358706742937724,
+"p": 0.07546226886556721,
+"members_perturbed": [
+"LSM2",
+"LSM3",
+"LSM4",
+"LSM5",
+"LSM6",
+"LSM7"
+],
+"q": 0.2225865484523925,
+"independent": false
+},
+{
+"complex": "Postsplicing complex [CORUM 814]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": 0.4729359863071764,
+"shift_other": 0.13700486942147297,
+"specific": 0.33593111688570343,
+"p": 0.02948525737131434,
+"members_perturbed": [
+"NXF1",
+"RBM8A",
+"RNPS1",
+"UPF1",
+"UPF2",
+"UPF3A"
+],
+"q": 0.11851917178665569,
+"independent": false
+},
+{
+"complex": "TOM complex (TOMM5, TOMM6, TOMM7, TOMM20, TOMM22, TOMM40, TOMM70), mitochondrial [CORUM 6497]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": -0.07997571279035572,
+"shift_other": -0.41650020474858884,
+"specific": 0.33652449195823314,
+"p": 0.37631184407796103,
+"members_perturbed": [
+"TOMM20",
+"TOMM22",
+"TOMM40"
+],
+"q": 0.6196299440641125,
+"independent": false
+},
+{
+"complex": "GCN5-TRRAP histone acetyltransferase complex [CORUM 438]",
+"n_pert": 4,
+"n_meas": 10,
+"shift": 0.34032989208813363,
+"shift_other": -0.007346102145124997,
+"specific": 0.3476759942332586,
+"p": 0.03948025987006497,
+"members_perturbed": [
+"BRCA1",
+"TADA3",
+"TAF10",
+"TRRAP"
+],
+"q": 0.14715369587933305,
+"independent": false
+},
+{
+"complex": "SMN complex [CORUM 1745]",
+"n_pert": 12,
+"n_meas": 14,
+"shift": 0.009213682053795925,
+"shift_other": -0.3395719446912697,
+"specific": 0.34878562674506564,
+"p": 0.0014992503748125937,
+"members_perturbed": [
+"DDX20",
+"GEMIN4",
+"GEMIN5",
+"GEMIN6",
+"GEMIN7",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG"
+],
+"q": 0.009456810056510206,
+"independent": false
+},
+{
+"complex": "AQR-ISY1-PPIE-PRPF19-XAB2-ZNF830 complex [CORUM 7657]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": 0.4399031813893605,
+"shift_other": 0.08983580347440814,
+"specific": 0.35006737791495235,
+"p": 0.02848575712143928,
+"members_perturbed": [
+"AQR",
+"ISY1",
+"PPIE",
+"PRPF19",
+"XAB2",
+"ZNF830"
+],
+"q": 0.11563525168109014,
+"independent": false
+},
+{
+"complex": "LSm2-8 complex [CORUM 562]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": 0.04732700471712161,
+"shift_other": -0.3035364993702384,
+"specific": 0.35086350408736,
+"p": 0.07546226886556721,
+"members_perturbed": [
+"LSM2",
+"LSM3",
+"LSM4",
+"LSM5",
+"LSM6",
+"LSM7"
+],
+"q": 0.2225865484523925,
+"independent": false
+},
+{
+"complex": "DNA synthesome complex, leukemia cells [CORUM 1098]",
+"n_pert": 18,
+"n_meas": 19,
+"shift": 0.3219356830320876,
+"shift_other": -0.0333545184261174,
+"specific": 0.355290201458205,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PCNA",
+"POLA1",
+"POLA2",
+"POLD1",
+"POLD2",
+"POLD3",
+"PRIM1",
+"PRIM2",
+"RFC1",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5",
+"RPA1",
+"RPA2",
+"RPA3",
+"TOP1",
+"TOP2A"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "ALYREF-NXF1-RBM8A-UPF3A complex [CORUM 7966]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.15638491728073622,
+"shift_other": -0.20150077032723032,
+"specific": 0.3578856876079666,
+"p": 0.14942528735632185,
+"members_perturbed": [
+"ALYREF",
+"NXF1",
+"RBM8A",
+"UPF3A"
+],
+"q": 0.35624233337876515,
+"independent": false
+},
+{
+"complex": "COG1-COG8-COG5-COG6-COG7 subcomplex [CORUM 3552]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": 0.39072454429901077,
+"shift_other": 0.03245411351460049,
+"specific": 0.3582704307844103,
+"p": 0.050974512743628186,
+"members_perturbed": [
+"COG1",
+"COG6",
+"COG8"
+],
+"q": 0.1756264724780467,
+"independent": false
+},
+{
+"complex": "Chromosomal passenger complex CPC (INCENP, CDCA8, BIRC5, AURKB) [CORUM 1118]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.20596438121340105,
+"shift_other": -0.15926383041156683,
+"specific": 0.3652282116249679,
+"p": 0.2848575712143928,
+"members_perturbed": [
+"AURKB",
+"BIRC5",
+"CDCA8",
+"INCENP"
+],
+"q": 0.5260883071977525,
+"independent": false
+},
+{
+"complex": "BRCA1-BARD1-BACH1-DNA damage complex II [CORUM 2815]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": 0.39594210222457404,
+"shift_other": 0.02748668953548646,
+"specific": 0.3684554126890876,
+"p": 0.026486756621689155,
+"members_perturbed": [
+"BARD1",
+"BRCA1",
+"RBBP8",
+"TOPBP1"
+],
+"q": 0.11081194096829136,
+"independent": false
+},
+{
+"complex": "NELF complex [CORUM 2598]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.4110572793079297,
+"shift_other": 0.040624225174931375,
+"specific": 0.3704330541329983,
+"p": 0.09195402298850575,
+"members_perturbed": [
+"NELFA",
+"NELFB",
+"NELFCD",
+"NELFE"
+],
+"q": 0.25647040425365547,
+"independent": false
+},
+{
+"complex": "RC complex, G2/M-phase-specific [CORUM 1005]",
+"n_pert": 15,
+"n_meas": 19,
+"shift": 0.3016456088246623,
+"shift_other": -0.07046524144747486,
+"specific": 0.37211085027213714,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"CCNB1",
+"CDK1",
+"POLA1",
+"POLA2",
+"POLD1",
+"POLD2",
+"POLD3",
+"POLE",
+"POLE2",
+"RFC1",
+"RFC2",
+"RPA1",
+"RPA2",
+"RPA3",
+"TOP1"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "DNA synthesome complex, breast cancer MCF7 cells [CORUM 1111]",
+"n_pert": 20,
+"n_meas": 23,
+"shift": 0.3283510000210086,
+"shift_other": -0.044939316630228696,
+"specific": 0.3732903166512373,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PCNA",
+"POLA1",
+"POLA2",
+"POLD1",
+"POLD2",
+"POLD3",
+"POLE",
+"POLE2",
+"PRIM1",
+"PRIM2",
+"RFC1",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5",
+"RPA1",
+"RPA2",
+"RPA3",
+"TOP1",
+"TOP2A"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "PCAF complex [CORUM 471]",
+"n_pert": 5,
+"n_meas": 8,
+"shift": 0.42465985296391684,
+"shift_other": 0.0499529264532243,
+"specific": 0.37470692651069254,
+"p": 0.015492253873063468,
+"members_perturbed": [
+"TADA2A",
+"TADA3",
+"TAF10",
+"TAF12",
+"TRRAP"
+],
+"q": 0.07300947227535658,
+"independent": false
+},
+{
+"complex": "TFIID complex [CORUM 155]",
+"n_pert": 6,
+"n_meas": 8,
+"shift": 0.3968998985370149,
+"shift_other": 0.020985551396061744,
+"specific": 0.3759143471409532,
+"p": 0.0024987506246876563,
+"members_perturbed": [
+"TAF1",
+"TAF10",
+"TAF2",
+"TAF5",
+"TAF6",
+"TBP"
+],
+"q": 0.014847648639448392,
+"independent": false
+},
+{
+"complex": "Transcription initiation factor complex (TAF1, TAF5, TAF11, TAF12, TBP) [CORUM 1318]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 0.45987522654568164,
+"shift_other": 0.08339825447926608,
+"specific": 0.37647697206641556,
+"p": 0.025987006496751622,
+"members_perturbed": [
+"TAF1",
+"TAF12",
+"TAF5",
+"TBP"
+],
+"q": 0.10984198622338315,
+"independent": false
+},
+{
+"complex": "C complex spliceosome [CORUM 1181]",
+"n_pert": 62,
+"n_meas": 76,
+"shift": 0.17170268083523293,
+"shift_other": -0.20719814199343317,
+"specific": 0.3789008228286661,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"ALYREF",
+"AQR",
+"CACTIN",
+"CDC40",
+"CDC5L",
+"CRNKL1",
+"CWC15",
+"CWC22",
+"DDX23",
+"DDX41",
+"DDX5",
+"DHX8",
+"EFTUD2",
+"EIF4A3",
+"HNRNPC",
+"HNRNPH1",
+"HNRNPK",
+"HNRNPM",
+"HNRNPR",
+"HNRNPU",
+"ISY1",
+"LSM2",
+"LSM3",
+"MAGOH",
+"PABPC1",
+"PLRG1",
+"PNN",
+"PPIE",
+"PPIL1",
+"PPWD1",
+"PRPF19",
+"PRPF6",
+"PRPF8",
+"RBM22",
+"RBM8A",
+"RBMX",
+"SART1",
+"SF3A1",
+"SF3A2",
+"SF3A3",
+"SF3B1",
+"SF3B2",
+"SF3B3",
+"SLU7",
+"SNRNP200",
+"SNRNP40",
+"SNRPA1",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG",
+"SNW1",
+"SRRM1",
+"SRRM2",
+"SRSF1",
+"SYF2",
+"TFIP11",
+"U2AF1",
+"XAB2"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "SMN-PolII-RHA complex [CORUM 1749]",
+"n_pert": 7,
+"n_meas": 9,
+"shift": 0.29216044248306483,
+"shift_other": -0.09580680993510786,
+"specific": 0.3879672524181727,
+"p": 0.017491254372813594,
+"members_perturbed": [
+"DDX20",
+"DHX9",
+"GEMIN4",
+"GTF2B",
+"POLR2A",
+"SNRPB",
+"TBP"
+],
+"q": 0.08057768868374802,
+"independent": false
+},
+{
+"complex": "CCR4-NOT complex, CNOT8-CNOT6L-specific [CORUM 7216]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": 0.4668474292920126,
+"shift_other": 0.07825651012084167,
+"specific": 0.38859091917117095,
+"p": 0.010494752623688156,
+"members_perturbed": [
+"CNOT1",
+"CNOT2",
+"CNOT3"
+],
+"q": 0.05247376311844078,
+"independent": false
+},
+{
+"complex": "CCT complex (chaperonin containing TCP1 complex) [CORUM 126]",
+"n_pert": 8,
+"n_meas": 8,
+"shift": -0.05055897690498187,
+"shift_other": -0.440795085815367,
+"specific": 0.3902361089103852,
+"p": 0.2638680659670165,
+"members_perturbed": [
+"CCT2",
+"CCT3",
+"CCT4",
+"CCT5",
+"CCT6A",
+"CCT7",
+"CCT8",
+"TCP1"
+],
+"q": 0.5136868185625496,
+"independent": false
+},
+{
+"complex": "RC complex, S-phase-specific [CORUM 1004]",
+"n_pert": 18,
+"n_meas": 23,
+"shift": 0.32603954502440496,
+"shift_other": -0.07239495300957999,
+"specific": 0.39843449803398495,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"CCNA2",
+"CDK2",
+"POLA1",
+"POLA2",
+"POLD1",
+"POLD2",
+"POLD3",
+"POLE",
+"POLE2",
+"RFC1",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5",
+"RPA1",
+"RPA2",
+"RPA3",
+"TOP1"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "CCR4-NOT complex, CNOT7-CNOT6L-specific [CORUM 7214]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": 0.45496722854443883,
+"shift_other": 0.045590334124506346,
+"specific": 0.40937689441993247,
+"p": 0.026986506746626688,
+"members_perturbed": [
+"CNOT1",
+"CNOT2",
+"CNOT3"
+],
+"q": 0.11176230066784791,
+"independent": false
+},
+{
+"complex": "Telomerase holoenzyme [CORUM 6245]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.29081518542511897,
+"shift_other": -0.12026429926080136,
+"specific": 0.4110794846859203,
+"p": 0.06746626686656672,
+"members_perturbed": [
+"DKC1",
+"GAR1",
+"NHP2",
+"NOP10",
+"SMG6"
+],
+"q": 0.21271806844669267,
+"independent": false
+},
+{
+"complex": "DAB complex [CORUM 493]",
+"n_pert": 11,
+"n_meas": 15,
+"shift": 0.5159380588175188,
+"shift_other": 0.10205582002149902,
+"specific": 0.4138822387960197,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"GTF2A1",
+"GTF2A2",
+"GTF2B",
+"TAF1",
+"TAF10",
+"TAF12",
+"TAF2",
+"TAF5",
+"TAF6",
+"TAF7",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "BRCA1-BARD1-BACH1-DNA damage complex I [CORUM 2817]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": 0.46318689465892193,
+"shift_other": 0.04650702952788806,
+"specific": 0.4166798651310339,
+"p": 0.15092453773113443,
+"members_perturbed": [
+"BARD1",
+"BRCA1",
+"TOPBP1"
+],
+"q": 0.35624233337876515,
+"independent": false
+},
+{
+"complex": "PPP1CB-PNUTS-TOX4-WDR82 complex [CORUM 8245]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.7547378737967906,
+"shift_other": 0.33670752298464696,
+"specific": 0.4180303508121436,
+"p": 0.13343328335832083,
+"members_perturbed": [
+"PPP1CB",
+"PPP1R10",
+"WDR82"
+],
+"q": 0.33562973114669653,
+"independent": false
+},
+{
+"complex": "TFTC complex (TATA-binding protein-free TAF-II-containing complex) [CORUM 470]",
+"n_pert": 9,
+"n_meas": 15,
+"shift": 0.4673882857310791,
+"shift_other": 0.0490653255346689,
+"specific": 0.4183229601964102,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"SF3B3",
+"TADA3",
+"TAF10",
+"TAF12",
+"TAF2",
+"TAF5",
+"TAF6",
+"TAF7",
+"TRRAP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "CCR4-NOT-TOB1 complex [CORUM 8441]",
+"n_pert": 3,
+"n_meas": 8,
+"shift": 0.4704771493947028,
+"shift_other": 0.05007195001225727,
+"specific": 0.4204051993824455,
+"p": 0.0079960019990005,
+"members_perturbed": [
+"CNOT1",
+"CNOT2",
+"CNOT3"
+],
+"q": 0.04047359036531117,
+"independent": true
+},
+{
+"complex": "CNS-P53 complex [CORUM 2179]",
+"n_pert": 7,
+"n_meas": 8,
+"shift": 0.44113233664358525,
+"shift_other": 0.016445079109954172,
+"specific": 0.42468725753363107,
+"p": 0.0034982508745627187,
+"members_perturbed": [
+"COPS2",
+"COPS3",
+"COPS4",
+"COPS5",
+"COPS6",
+"COPS8",
+"GPS1"
+],
+"q": 0.019920595257926593,
+"independent": true
+},
+{
+"complex": "TFTC complex (TATA-binding protein-free TAF-II-containing complex) [CORUM 513]",
+"n_pert": 9,
+"n_meas": 15,
+"shift": 0.47017909047136125,
+"shift_other": 0.03663867864731937,
+"specific": 0.4335404118240419,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"SF3B3",
+"TADA3",
+"TAF10",
+"TAF12",
+"TAF2",
+"TAF5",
+"TAF6",
+"TAF7",
+"TRRAP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "TFIID-beta complex [CORUM 469]",
+"n_pert": 8,
+"n_meas": 11,
+"shift": 0.5749391723693602,
+"shift_other": 0.13997988291431368,
+"specific": 0.4349592894550465,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"TAF1",
+"TAF10",
+"TAF12",
+"TAF2",
+"TAF5",
+"TAF6",
+"TAF7",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "BBS-chaperonin complex [CORUM 6247]",
+"n_pert": 6,
+"n_meas": 8,
+"shift": 0.1409251715965607,
+"shift_other": -0.29452305693616304,
+"specific": 0.43544822853272375,
+"p": 0.1794102948525737,
+"members_perturbed": [
+"CCT2",
+"CCT3",
+"CCT4",
+"CCT5",
+"CCT8",
+"TCP1"
+],
+"q": 0.40416604884371,
+"independent": false
+},
+{
+"complex": "TFIID complex, B-cell specific [CORUM 485]",
+"n_pert": 7,
+"n_meas": 10,
+"shift": 0.5914506065236965,
+"shift_other": 0.15130687573170679,
+"specific": 0.44014373079198976,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"TAF1",
+"TAF10",
+"TAF12",
+"TAF5",
+"TAF6",
+"TAF7",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "TREX complex [CORUM 770]",
+"n_pert": 7,
+"n_meas": 8,
+"shift": 0.16229577154729696,
+"shift_other": -0.28181772746200007,
+"specific": 0.44411349900929703,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"ALYREF",
+"THOC1",
+"THOC2",
+"THOC3",
+"THOC5",
+"THOC6",
+"THOC7"
+],
+"q": 0.006609598426593154,
+"independent": true
+},
+{
+"complex": "TIM23(motor) subcomplex (GRPEL1, GRPEL2, HSPA9, TIMM44), mitochondrial [CORUM 7126]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.0037762491523944766,
+"shift_other": -0.4403619389050986,
+"specific": 0.4441381880574931,
+"p": 0.07096451774112944,
+"members_perturbed": [
+"GRPEL1",
+"HSPA9",
+"TIMM44"
+],
+"q": 0.21544374871387834,
+"independent": false
+},
+{
+"complex": "20S methylosome and RG-containing Sm protein complex [CORUM 834]",
+"n_pert": 6,
+"n_meas": 6,
+"shift": -0.014427897176713117,
+"shift_other": -0.4636174141038436,
+"specific": 0.4491895169271305,
+"p": 0.04047976011994003,
+"members_perturbed": [
+"CLNS1A",
+"PRMT5",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3"
+],
+"q": 0.1481848361533519,
+"independent": false
+},
+{
+"complex": "TFTC complex (TATA-binding protein-free TAF-II-containing complex) [CORUM 462]",
+"n_pert": 9,
+"n_meas": 14,
+"shift": 0.49140623375930403,
+"shift_other": 0.041046563837483764,
+"specific": 0.45035966992182025,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"SF3B3",
+"TADA3",
+"TAF10",
+"TAF12",
+"TAF2",
+"TAF5",
+"TAF6",
+"TAF7",
+"TRRAP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "DDX27-PeBoW complex [CORUM 6306]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.17681466268312676,
+"shift_other": -0.2844642207575072,
+"specific": 0.46127888344063395,
+"p": 0.13193403298350825,
+"members_perturbed": [
+"BOP1",
+"DDX27",
+"PES1",
+"WDR12"
+],
+"q": 0.33562973114669653,
+"independent": false
+},
+{
+"complex": "SMN complex, U7 snRNA specific [CORUM 2757]",
+"n_pert": 7,
+"n_meas": 6,
+"shift": -0.033555505815737206,
+"shift_other": -0.49775221444654716,
+"specific": 0.46419670863081,
+"p": 0.03298350824587706,
+"members_perturbed": [
+"LSM10",
+"LSM11",
+"SNRPB",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG"
+],
+"q": 0.12757772057367545,
+"independent": false
+},
+{
+"complex": "TFIID-beta complex [CORUM 514]",
+"n_pert": 7,
+"n_meas": 11,
+"shift": 0.5992481891179947,
+"shift_other": 0.12892757898204665,
+"specific": 0.47032061013594806,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"TAF1",
+"TAF10",
+"TAF12",
+"TAF5",
+"TAF6",
+"TAF7",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "Ragulator complex [CORUM 8324]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": 0.43010579246680064,
+"shift_other": -0.05242723782234655,
+"specific": 0.4825330302891472,
+"p": 0.03298350824587706,
+"members_perturbed": [
+"LAMTOR2",
+"LAMTOR3",
+"LAMTOR4"
+],
+"q": 0.12757772057367545,
+"independent": false
+},
+{
+"complex": "TFIID complex [CORUM 508]",
+"n_pert": 7,
+"n_meas": 9,
+"shift": 0.644960341123311,
+"shift_other": 0.1509154528112478,
+"specific": 0.4940448883120632,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"TAF1",
+"TAF10",
+"TAF12",
+"TAF5",
+"TAF6",
+"TAF7",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "Dynein-dynactin complex [CORUM 6039]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.317763271674742,
+"shift_other": -0.1841482698970027,
+"specific": 0.5019115415717447,
+"p": 0.1504247876061969,
+"members_perturbed": [
+"DCTN1",
+"DYNC1H1",
+"DYNLL1"
+],
+"q": 0.35624233337876515,
+"independent": false
+},
+{
+"complex": "Spliceosome, C complex [CORUM 8369]",
+"n_pert": 34,
+"n_meas": 39,
+"shift": 0.4830841942010766,
+"shift_other": -0.03959194093379566,
+"specific": 0.5226761351348723,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"AQR",
+"BCAS2",
+"BUD31",
+"CDC40",
+"CDC5L",
+"CRNKL1",
+"CWC15",
+"CWC22",
+"CWC25",
+"EFTUD2",
+"EIF4A3",
+"ISY1",
+"MAGOH",
+"PLRG1",
+"PPIE",
+"PPIL1",
+"PPWD1",
+"PRPF19",
+"PRPF8",
+"RBM22",
+"RBM8A",
+"SNRNP200",
+"SNRPA1",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG",
+"SNW1",
+"SRRM2",
+"SYF2",
+"XAB2"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "TFIID complex [CORUM 509]",
+"n_pert": 7,
+"n_meas": 11,
+"shift": 0.6070712410369581,
+"shift_other": 0.08046193818163666,
+"specific": 0.5266093028553214,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"TAF1",
+"TAF10",
+"TAF12",
+"TAF5",
+"TAF6",
+"TAF7",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "RNA polymerase II (RNAPII) [CORUM 2685]",
+"n_pert": 16,
+"n_meas": 16,
+"shift": 0.45180384051429795,
+"shift_other": -0.07568127232798447,
+"specific": 0.5274851128422824,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"CTDP1",
+"GTF2B",
+"GTF2F1",
+"GTF2F2",
+"POLR2A",
+"POLR2B",
+"POLR2C",
+"POLR2D",
+"POLR2E",
+"POLR2F",
+"POLR2G",
+"POLR2H",
+"POLR2I",
+"POLR2K",
+"POLR2L",
+"RPAP1"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "DA complex [CORUM 492]",
+"n_pert": 10,
+"n_meas": 14,
+"shift": 0.5979361725451047,
+"shift_other": 0.06940175915669188,
+"specific": 0.5285344133884128,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"GTF2A1",
+"GTF2A2",
+"TAF1",
+"TAF10",
+"TAF12",
+"TAF2",
+"TAF5",
+"TAF6",
+"TAF7",
+"TBP"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "SRm160/300 complex [CORUM 1261]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": 0.410821657237297,
+"shift_other": -0.12622552907821857,
+"specific": 0.5370471863155156,
+"p": 0.09845077461269365,
+"members_perturbed": [
+"SNRNP70",
+"SNRPA1",
+"SRRM1",
+"SRRM2",
+"TRA2B"
+],
+"q": 0.26909878394136266,
+"independent": false
+},
+{
+"complex": "BRCA1-core RNA polymerase II complex [CORUM 2686]",
+"n_pert": 12,
+"n_meas": 13,
+"shift": 0.40950614318583517,
+"shift_other": -0.12845119357683576,
+"specific": 0.5379573367626709,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"BRCA1",
+"POLR2A",
+"POLR2B",
+"POLR2C",
+"POLR2D",
+"POLR2E",
+"POLR2F",
+"POLR2G",
+"POLR2H",
+"POLR2I",
+"POLR2K",
+"POLR2L"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "Paf complex [CORUM 1167]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 0.44611989005599006,
+"shift_other": -0.09225774753208595,
+"specific": 0.538377637588076,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"CDC73",
+"CTR9",
+"PAF1",
+"WDR61"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "17S U2 snRNP [CORUM 2755]",
+"n_pert": 29,
+"n_meas": 32,
+"shift": 0.2340383901334228,
+"shift_other": -0.31095143938089465,
+"specific": 0.5449898295143174,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"CHERP",
+"DDX46",
+"DHX15",
+"DNAJC8",
+"HSPD1",
+"PHF5A",
+"PUF60",
+"RBM17",
+"SF3A1",
+"SF3A2",
+"SF3A3",
+"SF3B1",
+"SF3B2",
+"SF3B3",
+"SF3B4",
+"SF3B5",
+"SMNDC1",
+"SNRPA1",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG",
+"SRSF1",
+"U2AF1",
+"U2AF2",
+"U2SURP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "DNA synthesome core complex [CORUM 1107]",
+"n_pert": 13,
+"n_meas": 14,
+"shift": 0.5100507789248307,
+"shift_other": -0.03778767542481914,
+"specific": 0.5478384543496498,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PCNA",
+"POLA1",
+"POLA2",
+"POLD1",
+"POLD2",
+"POLD3",
+"PRIM1",
+"PRIM2",
+"RFC1",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "PPIE-AQR-XAB2-ISY1-ZNF830 complex [CORUM 8239]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": 0.732955312381414,
+"shift_other": 0.18216019670055342,
+"specific": 0.5507951156808606,
+"p": 0.001999000499750125,
+"members_perturbed": [
+"AQR",
+"ISY1",
+"PPIE",
+"XAB2",
+"ZNF830"
+],
+"q": 0.012232689625336584,
+"independent": true
+},
+{
+"complex": "EIF3 complex (EIF3A, EIF3B, EIF3G, EIF3I, EIF3C) [CORUM 4392]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.022134988162218483,
+"shift_other": -0.5310433692251344,
+"specific": 0.5531783573873529,
+"p": 0.049475262368815595,
+"members_perturbed": [
+"EIF3A",
+"EIF3B",
+"EIF3G",
+"EIF3I"
+],
+"q": 0.17190557263741013,
+"independent": false
+},
+{
+"complex": "DNA synthesome complex, breast cancer cells [CORUM 1108]",
+"n_pert": 15,
+"n_meas": 20,
+"shift": 0.47526866054753125,
+"shift_other": -0.08722472547735913,
+"specific": 0.5624933860248904,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PCNA",
+"POLA1",
+"POLA2",
+"POLD1",
+"POLD2",
+"POLD3",
+"POLE",
+"POLE2",
+"PRIM1",
+"PRIM2",
+"RFC1",
+"RFC2",
+"RFC3",
+"RFC4",
+"RFC5"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "SF3b complex [CORUM 1737]",
+"n_pert": 7,
+"n_meas": 8,
+"shift": 0.5039956088623395,
+"shift_other": -0.07320246091378246,
+"specific": 0.577198069776122,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"DDX42",
+"PHF5A",
+"SF3B1",
+"SF3B2",
+"SF3B3",
+"SF3B4",
+"SF3B5"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "18S U11/U12 snRNP [CORUM 430]",
+"n_pert": 23,
+"n_meas": 23,
+"shift": 0.3070375819396898,
+"shift_other": -0.2804467232691949,
+"specific": 0.5874843052088847,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"DHX15",
+"PDCD7",
+"PRPF8",
+"RNPC3",
+"SF3B1",
+"SF3B2",
+"SF3B3",
+"SF3B4",
+"SF3B5",
+"SNRNP25",
+"SNRNP35",
+"SNRNP48",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG",
+"YBX1",
+"ZCRB1",
+"ZMAT5",
+"ZRSR2"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "BIRC5-AURKB-INCENP-EVI5 complex [CORUM 1087]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.34208761030485163,
+"shift_other": -0.2519807437140328,
+"specific": 0.5940683540188845,
+"p": 0.06096951524237881,
+"members_perturbed": [
+"AURKB",
+"BIRC5",
+"INCENP"
+],
+"q": 0.1999800099950025,
+"independent": false
+},
+{
+"complex": "HOPS complex [CORUM 6389]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.39221729854618365,
+"shift_other": -0.20375432604679922,
+"specific": 0.5959716245929829,
+"p": 0.020989505247376312,
+"members_perturbed": [
+"VPS18",
+"VPS33A",
+"VPS41"
+],
+"q": 0.09154996969600306,
+"independent": false
+},
+{
+"complex": "ALYREF-NXF1-RBM8A-UPF3B complex [CORUM 7967]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.42142857327025496,
+"shift_other": -0.18893285273757074,
+"specific": 0.6103614260078257,
+"p": 0.03648175912043978,
+"members_perturbed": [
+"ALYREF",
+"NXF1",
+"RBM8A"
+],
+"q": 0.13849556703129917,
+"independent": false
+},
+{
+"complex": "Anti-SMN protein complex [CORUM 824]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.45718757781190505,
+"shift_other": -0.16216544821260853,
+"specific": 0.6193530260245136,
+"p": 0.01899050474762619,
+"members_perturbed": [
+"DDX20",
+"GEMIN4",
+"SNRPB"
+],
+"q": 0.08463159724485583,
+"independent": false
+},
+{
+"complex": "Ragulator-Rag complex [CORUM 8325]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": 0.6157663168732794,
+"shift_other": -0.00818559833632289,
+"specific": 0.6239519152096024,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"LAMTOR2",
+"LAMTOR3",
+"LAMTOR4"
+],
+"q": 0.006609598426593154,
+"independent": true
+},
+{
+"complex": "Spliceosome, B complex [CORUM 8371]",
+"n_pert": 38,
+"n_meas": 43,
+"shift": 0.38674183111008015,
+"shift_other": -0.25353426216346714,
+"specific": 0.6402760932735473,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"EFTUD2",
+"LSM2",
+"LSM3",
+"LSM4",
+"LSM5",
+"LSM6",
+"LSM7",
+"MFAP1",
+"PHF5A",
+"PPIH",
+"PRPF3",
+"PRPF31",
+"PRPF38A",
+"PRPF4",
+"PRPF6",
+"PRPF8",
+"SART1",
+"SF3A1",
+"SF3A2",
+"SF3A3",
+"SF3B1",
+"SF3B2",
+"SF3B3",
+"SF3B4",
+"SMU1",
+"SNRNP200",
+"SNRNP40",
+"SNRPA1",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG",
+"TXNL4A",
+"UBL5",
+"ZMAT2"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "Cytochrome c oxidase including assembly factors (COX, PET100, PET117, MR-1S) [CORUM 7305]",
+"n_pert": 7,
+"n_meas": 18,
+"shift": 0.7697686023636425,
+"shift_other": 0.12658281675931038,
+"specific": 0.6431857856043321,
+"p": 0.0024987506246876563,
+"members_perturbed": [
+"COX5A",
+"COX5B",
+"COX6C",
+"COX7B",
+"COX7C",
+"NDUFA4",
+"PET117"
+],
+"q": 0.014847648639448392,
+"independent": true
+},
+{
+"complex": "RNA polymerase II core complex [CORUM 104]",
+"n_pert": 11,
+"n_meas": 12,
+"shift": 0.4902028419137222,
+"shift_other": -0.1568491805286842,
+"specific": 0.6470520224424064,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"POLR2A",
+"POLR2B",
+"POLR2C",
+"POLR2D",
+"POLR2E",
+"POLR2F",
+"POLR2G",
+"POLR2H",
+"POLR2I",
+"POLR2K",
+"POLR2L"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "SMN complex (GEMIN2, GEMIN3, GEMIN4, GEMIN5, SMN) [CORUM 3284]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.4982401730616191,
+"shift_other": -0.1528673627643116,
+"specific": 0.6511075358259307,
+"p": 0.0069965017491254375,
+"members_perturbed": [
+"DDX20",
+"GEMIN4",
+"GEMIN5"
+],
+"q": 0.03631095844482822,
+"independent": true
+},
+{
+"complex": "6S methyltransferase and RG-containing Sm proteins complex [CORUM 835]",
+"n_pert": 8,
+"n_meas": 8,
+"shift": -0.0033172083698491533,
+"shift_other": -0.6673435807592394,
+"specific": 0.6640263723893902,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"CLNS1A",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG"
+],
+"q": 0.006609598426593154,
+"independent": false
+},
+{
+"complex": "Oligosaccharyltransferase complex (Stt3A variant) [CORUM 1199]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": 0.7550108034692483,
+"shift_other": 0.06838173379538755,
+"specific": 0.6866290696738607,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"DAD1",
+"DDOST",
+"RPN1",
+"RPN2"
+],
+"q": 0.006609598426593154,
+"independent": false
+},
+{
+"complex": "Spliceosome, pre-B complex [CORUM 8370]",
+"n_pert": 34,
+"n_meas": 38,
+"shift": 0.40775897704238007,
+"shift_other": -0.2860988594467514,
+"specific": 0.6938578364891315,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"DDX23",
+"EFTUD2",
+"LSM2",
+"LSM3",
+"LSM4",
+"LSM5",
+"LSM6",
+"LSM7",
+"PHF5A",
+"PRPF3",
+"PRPF31",
+"PRPF4",
+"PRPF6",
+"PRPF8",
+"SF3A1",
+"SF3A2",
+"SF3A3",
+"SF3B1",
+"SF3B2",
+"SF3B3",
+"SF3B4",
+"SF3B5",
+"SNRNP200",
+"SNRNP40",
+"SNRPA1",
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE",
+"SNRPF",
+"SNRPG",
+"TXNL4A",
+"USP39"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "Multisynthetase complex [CORUM 3040]",
+"n_pert": 8,
+"n_meas": 11,
+"shift": 0.5186401628193386,
+"shift_other": -0.19554631000921377,
+"specific": 0.7141864728285523,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"DARS",
+"EPRS",
+"IARS",
+"KARS",
+"LARS",
+"MARS",
+"QARS",
+"RARS"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "EIF3 complex (EIF3A, EIF3B, EIF3G, EIF3I, EIF3J) [CORUM 4403]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": 0.2970033248645917,
+"shift_other": -0.4205301043042449,
+"specific": 0.7175334291688367,
+"p": 0.00399800099950025,
+"members_perturbed": [
+"EIF3A",
+"EIF3B",
+"EIF3G",
+"EIF3I",
+"EIF3J"
+],
+"q": 0.022454526161576744,
+"independent": true
+},
+{
+"complex": "Oligosaccharyltransferase complex (Stt3B variant) [CORUM 1200]",
+"n_pert": 4,
+"n_meas": 7,
+"shift": 0.7741765235305782,
+"shift_other": 0.040010276844162716,
+"specific": 0.7341662466864155,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"DAD1",
+"DDOST",
+"RPN1",
+"RPN2"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "c-MYC-ATPase-helicase complex [CORUM 1171]",
+"n_pert": 5,
+"n_meas": 5,
+"shift": 0.28160743519922526,
+"shift_other": -0.4761838170179384,
+"specific": 0.7577912522171637,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"ACTL6A",
+"MYC",
+"RUVBL1",
+"RUVBL2",
+"TRRAP"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "Ubiquilin-proteasome complex [CORUM 5209]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": 0.6870570769399502,
+"shift_other": -0.088438460568526,
+"specific": 0.7754955375084762,
+"p": 0.005497251374312844,
+"members_perturbed": [
+"PSMA1",
+"PSMA2",
+"PSMA6"
+],
+"q": 0.029656224519319287,
+"independent": true
+},
+{
+"complex": "m(6)A methyltransferase complex [CORUM 7809]",
+"n_pert": 4,
+"n_meas": 6,
+"shift": 0.7750845606289042,
+"shift_other": -0.005828602821233955,
+"specific": 0.7809131634501382,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"CBLL1",
+"METTL14",
+"METTL3",
+"WTAP"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "BAF complex [CORUM 189]",
+"n_pert": 4,
+"n_meas": 12,
+"shift": 0.7891798308271758,
+"shift_other": -0.09832127834357471,
+"specific": 0.8875011091707505,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"ACTB",
+"ACTL6A",
+"SMARCB1",
+"SMARCE1"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "SMN complex (GEMIN2, SMN1, SNRPB, SNRPDs) [CORUM 3118]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": 0.4855229898936549,
+"shift_other": -0.49660435614917636,
+"specific": 0.9821273460428313,
+"p": 0.0014992503748125937,
+"members_perturbed": [
+"SNRPB",
+"SNRPD1",
+"SNRPD2",
+"SNRPD3",
+"SNRPE"
+],
+"q": 0.009456810056510206,
+"independent": true
+},
+{
+"complex": "Rnase/Mrp complex [CORUM 123]",
+"n_pert": 9,
+"n_meas": 9,
+"shift": 0.8640190218169258,
+"shift_other": -0.12292659648984046,
+"specific": 0.9869456183067663,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"POP1",
+"POP4",
+"POP5",
+"POP7",
+"RPP14",
+"RPP21",
+"RPP30",
+"RPP38",
+"RPP40"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "H/ACA ribonucleoprotein complex [CORUM 7874]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.7725922641717486,
+"shift_other": -0.2673898826443459,
+"specific": 1.0399821468160946,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"DKC1",
+"GAR1",
+"NHP2",
+"NOP10"
+],
+"q": 0.006609598426593154,
+"independent": true
+},
+{
+"complex": "Cohesin-SA1 complex [CORUM 164]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.9891669975637157,
+"shift_other": -0.10238911135706973,
+"specific": 1.0915561089207855,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"RAD21",
+"SMC1A",
+"SMC3"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "MITRAC complex, mitochondrial [CORUM 8569]",
+"n_pert": 3,
+"n_meas": 13,
+"shift": 1.1906322865567291,
+"shift_other": 0.03050539979956061,
+"specific": 1.1601268867571686,
+"p": 0.01899050474762619,
+"members_perturbed": [
+"COX15",
+"COX5A",
+"COX6C"
+],
+"q": 0.08463159724485583,
+"independent": false
+},
+{
+"complex": "DNA polymerase delta [CORUM 8982]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 1.036543301202244,
+"shift_other": -0.15055222680211555,
+"specific": 1.1870955280043596,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"POLD1",
+"POLD2",
+"POLD3"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "MYC-MAX-KAT2A-TRRAP complex [CORUM 2653]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 1.5272949198266412,
+"shift_other": -0.07290259231534334,
+"specific": 1.6001975121419845,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"MAX",
+"MYC",
+"TRRAP"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "PA28-20S proteasome [CORUM 192]",
+"n_pert": 16,
+"n_meas": 16,
+"shift": 1.519229570105251,
+"shift_other": -0.19540630669014666,
+"specific": 1.7146358767953975,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PSMA1",
+"PSMA2",
+"PSMA3",
+"PSMA4",
+"PSMA5",
+"PSMA6",
+"PSMA7",
+"PSMB1",
+"PSMB2",
+"PSMB3",
+"PSMB4",
+"PSMB5",
+"PSMB6",
+"PSMB7",
+"PSME1",
+"PSME2"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "HRD1 complex [CORUM 6859]",
+"n_pert": 4,
+"n_meas": 13,
+"shift": 2.217485766227971,
+"shift_other": 0.1976291767115141,
+"specific": 2.019856589516457,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"DERL2",
+"FAF2",
+"HSP90B1",
+"HSPA5"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "PA700-20S-PA28 complex [CORUM 193]",
+"n_pert": 34,
+"n_meas": 36,
+"shift": 1.8208104703215822,
+"shift_other": -0.24677919056680128,
+"specific": 2.0675896608883835,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PSMA1",
+"PSMA2",
+"PSMA3",
+"PSMA4",
+"PSMA5",
+"PSMA6",
+"PSMA7",
+"PSMB1",
+"PSMB2",
+"PSMB3",
+"PSMB4",
+"PSMB5",
+"PSMB6",
+"PSMB7",
+"PSMC1",
+"PSMC2",
+"PSMC3",
+"PSMC4",
+"PSMC5",
+"PSMC6",
+"PSMD1",
+"PSMD11",
+"PSMD12",
+"PSMD13",
+"PSMD14",
+"PSMD2",
+"PSMD3",
+"PSMD4",
+"PSMD6",
+"PSMD7",
+"PSMD8",
+"PSMD9",
+"PSME1",
+"PSME2"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "PA28gamma-20S proteasome [CORUM 194]",
+"n_pert": 14,
+"n_meas": 15,
+"shift": 1.7925392022365767,
+"shift_other": -0.29398291503487406,
+"specific": 2.0865221172714508,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PSMA1",
+"PSMA2",
+"PSMA3",
+"PSMA4",
+"PSMA5",
+"PSMA6",
+"PSMA7",
+"PSMB1",
+"PSMB2",
+"PSMB3",
+"PSMB4",
+"PSMB5",
+"PSMB6",
+"PSMB7"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "PA700 complex [CORUM 32]",
+"n_pert": 18,
+"n_meas": 20,
+"shift": 1.962857291209274,
+"shift_other": -0.21740945682145454,
+"specific": 2.1802667480307285,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PSMC1",
+"PSMC2",
+"PSMC3",
+"PSMC4",
+"PSMC5",
+"PSMC6",
+"PSMD1",
+"PSMD11",
+"PSMD12",
+"PSMD13",
+"PSMD14",
+"PSMD2",
+"PSMD3",
+"PSMD4",
+"PSMD6",
+"PSMD7",
+"PSMD8",
+"PSMD9"
+],
+"q": 0.003940337523545919,
+"independent": true
+},
+{
+"complex": "20S proteasome [CORUM 8850]",
+"n_pert": 14,
+"n_meas": 14,
+"shift": 1.9768611399298277,
+"shift_other": -0.27257509314960304,
+"specific": 2.2494362330794306,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PSMA1",
+"PSMA2",
+"PSMA3",
+"PSMA4",
+"PSMA5",
+"PSMA6",
+"PSMA7",
+"PSMB1",
+"PSMB2",
+"PSMB3",
+"PSMB4",
+"PSMB5",
+"PSMB6",
+"PSMB7"
+],
+"q": 0.003940337523545919,
+"independent": false
+},
+{
+"complex": "26S proteasome [CORUM 181]",
+"n_pert": 22,
+"n_meas": 22,
+"shift": 2.2890366029465326,
+"shift_other": -0.32381061841423775,
+"specific": 2.61284722136077,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PSMA1",
+"PSMA2",
+"PSMA3",
+"PSMA4",
+"PSMA5",
+"PSMA6",
+"PSMA7",
+"PSMB1",
+"PSMB2",
+"PSMB3",
+"PSMB4",
+"PSMB5",
+"PSMB6",
+"PSMB7",
+"PSMC1",
+"PSMC2",
+"PSMC3",
+"PSMC4",
+"PSMC5",
+"PSMC6",
+"PSMD13",
+"PSMD4"
+],
+"q": 0.003940337523545919,
+"independent": true
+}
+]

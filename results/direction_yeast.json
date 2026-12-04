@@ -1,0 +1,10250 @@
+[
+{
+"g": "STE5",
+"id": "YDR103W",
+"module_shift": -4.633424399836501,
+"module_mean_sim": 0.36569644037718135,
+"n_strong": 150
+},
+{
+"g": "STE12",
+"id": "YHR084W",
+"module_shift": -4.026919827404082,
+"module_mean_sim": 0.5053727575763829,
+"n_strong": 80
+},
+{
+"g": "FMP48",
+"id": "YGR052W",
+"module_shift": -3.3284299426931567,
+"module_mean_sim": 0.6278186185250749,
+"n_strong": 292
+},
+{
+"g": "NCE102",
+"id": "YPR149W",
+"module_shift": -3.2711902626592675,
+"module_mean_sim": 0.63448092109473,
+"n_strong": 209
+},
+{
+"g": "GRX2",
+"id": "YDR513W",
+"module_shift": -3.0840973677664234,
+"module_mean_sim": 0.7199670641336813,
+"n_strong": 298
+},
+{
+"g": "MSN2",
+"id": "YMR037C",
+"module_shift": -2.746963382122938,
+"module_mean_sim": 0.5439295197434915,
+"n_strong": 194
+},
+{
+"g": "TEC1",
+"id": "YBR083W",
+"module_shift": -2.494182111210765,
+"module_mean_sim": 0.5165289444422696,
+"n_strong": 154
+},
+{
+"g": "MSN4",
+"id": "YKL062W",
+"module_shift": -2.4234839484762523,
+"module_mean_sim": 0.6736686857168115,
+"n_strong": 309
+},
+{
+"g": "GPG1",
+"id": "YGL121C",
+"module_shift": -2.373583032467866,
+"module_mean_sim": 0.7958260119394852,
+"n_strong": 290
+},
+{
+"g": "STE14",
+"id": "YDR410C",
+"module_shift": -2.2713654202299853,
+"module_mean_sim": 0.42052077763160567,
+"n_strong": 203
+},
+{
+"g": "SAE2",
+"id": "YGL175C",
+"module_shift": -2.2286604441181725,
+"module_mean_sim": 0.6162881871421585,
+"n_strong": 312
+},
+{
+"g": "RIM11",
+"id": "YMR139W",
+"module_shift": -2.18653004731288,
+"module_mean_sim": 0.6003280560519033,
+"n_strong": 337
+},
+{
+"g": "KNS1",
+"id": "YLL019C",
+"module_shift": -2.160064891042436,
+"module_mean_sim": 0.7164602275112172,
+"n_strong": 297
+},
+{
+"g": "TRX2",
+"id": "YGR209C",
+"module_shift": -2.1133229639146154,
+"module_mean_sim": 0.521699679272311,
+"n_strong": 291
+},
+{
+"g": "YML082W",
+"id": "YML082W",
+"module_shift": -2.1123515635972914,
+"module_mean_sim": 0.711505858043092,
+"n_strong": 344
+},
+{
+"g": "PSH1",
+"id": "YOL054W",
+"module_shift": -2.06580537084895,
+"module_mean_sim": 0.5067393364403394,
+"n_strong": 345
+},
+{
+"g": "RSF2",
+"id": "YJR127C",
+"module_shift": -2.0108353159969936,
+"module_mean_sim": 0.5834591245632165,
+"n_strong": 301
+},
+{
+"g": "CLB1",
+"id": "YGR108W",
+"module_shift": -2.0075635161462704,
+"module_mean_sim": 0.42889093922461996,
+"n_strong": 261
+},
+{
+"g": "SLT2",
+"id": "YHR030C",
+"module_shift": -1.9263523441604848,
+"module_mean_sim": 0.6591026597918481,
+"n_strong": 275
+},
+{
+"g": "TPK2",
+"id": "YPL203W",
+"module_shift": -1.9188988555303492,
+"module_mean_sim": 0.7024968096598871,
+"n_strong": 243
+},
+{
+"g": "CIN5",
+"id": "YOR028C",
+"module_shift": -1.9169504345972668,
+"module_mean_sim": 0.5259606018663757,
+"n_strong": 262
+},
+{
+"g": "BCY1",
+"id": "YIL033C",
+"module_shift": -1.913173748397686,
+"module_mean_sim": 0.6129067738945823,
+"n_strong": 320
+},
+{
+"g": "JJJ1",
+"id": "YNL227C",
+"module_shift": -1.898369906508148,
+"module_mean_sim": 0.6878956087993972,
+"n_strong": 335
+},
+{
+"g": "PUF6",
+"id": "YDR496C",
+"module_shift": -1.8963478921738106,
+"module_mean_sim": 0.7959877133460008,
+"n_strong": 320
+},
+{
+"g": "YAK1",
+"id": "YJL141C",
+"module_shift": -1.8683623347912695,
+"module_mean_sim": 0.7526915558102406,
+"n_strong": 311
+},
+{
+"g": "YKL091C",
+"id": "YKL091C",
+"module_shift": -1.867608584304291,
+"module_mean_sim": 0.7788662185063064,
+"n_strong": 317
+},
+{
+"g": "HAB1",
+"id": "YBR285W",
+"module_shift": -1.8474203093930448,
+"module_mean_sim": 0.7241063870986618,
+"n_strong": 282
+},
+{
+"g": "RSA3",
+"id": "YLR221C",
+"module_shift": -1.8402474569423481,
+"module_mean_sim": 0.7288919710864228,
+"n_strong": 331
+},
+{
+"g": "SIS2",
+"id": "YKR072C",
+"module_shift": -1.8219054908642087,
+"module_mean_sim": 0.6144486724315791,
+"n_strong": 352
+},
+{
+"g": "IKS1",
+"id": "YJL057C",
+"module_shift": -1.8043301772576343,
+"module_mean_sim": 0.7025855033472433,
+"n_strong": 338
+},
+{
+"g": "VID28",
+"id": "YIL017C",
+"module_shift": -1.7857145593198476,
+"module_mean_sim": 0.7726275641065876,
+"n_strong": 276
+},
+{
+"g": "NTH2",
+"id": "YBR001C",
+"module_shift": -1.7621112664515945,
+"module_mean_sim": 0.7054098355048474,
+"n_strong": 231
+},
+{
+"g": "DDR48",
+"id": "YMR173W",
+"module_shift": -1.7281759037469304,
+"module_mean_sim": 0.49205578124693666,
+"n_strong": 217
+},
+{
+"g": "OPI1",
+"id": "YHL020C",
+"module_shift": -1.7263118670688926,
+"module_mean_sim": 0.4284939408779615,
+"n_strong": 273
+},
+{
+"g": "UGA1",
+"id": "YGR019W",
+"module_shift": -1.696452630892025,
+"module_mean_sim": 0.7142806069931376,
+"n_strong": 324
+},
+{
+"g": "NEW1",
+"id": "YPL226W",
+"module_shift": -1.6914125515844822,
+"module_mean_sim": 0.6580219280337719,
+"n_strong": 265
+},
+{
+"g": "BMH2",
+"id": "YDR099W",
+"module_shift": -1.6881820224809334,
+"module_mean_sim": 0.6831827742306822,
+"n_strong": 319
+},
+{
+"g": "PCL8",
+"id": "YPL219W",
+"module_shift": -1.6272587451684806,
+"module_mean_sim": 0.46686352532270775,
+"n_strong": 258
+},
+{
+"g": "ATG19",
+"id": "YOL082W",
+"module_shift": -1.6194258249649542,
+"module_mean_sim": 0.8024647958846559,
+"n_strong": 296
+},
+{
+"g": "AFT1",
+"id": "YGL071W",
+"module_shift": -1.6108421069320864,
+"module_mean_sim": 0.40243631874917646,
+"n_strong": 200
+},
+{
+"g": "PDR3",
+"id": "YBL005W",
+"module_shift": -1.5723960270095054,
+"module_mean_sim": 0.4587738270278232,
+"n_strong": 243
+},
+{
+"g": "USA1",
+"id": "YML029W",
+"module_shift": -1.5508646868563116,
+"module_mean_sim": 0.43744635388531816,
+"n_strong": 270
+},
+{
+"g": "INO2",
+"id": "YDR123C",
+"module_shift": -1.526117366257959,
+"module_mean_sim": 0.5464583986052407,
+"n_strong": 275
+},
+{
+"g": "VAM3",
+"id": "YOR106W",
+"module_shift": -1.523399348799204,
+"module_mean_sim": 0.6060079903080777,
+"n_strong": 245
+},
+{
+"g": "GIS1",
+"id": "YDR096W",
+"module_shift": -1.5121224984624642,
+"module_mean_sim": 0.6456850914627253,
+"n_strong": 339
+},
+{
+"g": "CMP2",
+"id": "YML057W",
+"module_shift": -1.4734309782167194,
+"module_mean_sim": 0.6721837802467072,
+"n_strong": 308
+},
+{
+"g": "XBP1",
+"id": "YIL101C",
+"module_shift": -1.4573165174566134,
+"module_mean_sim": 0.828899677166142,
+"n_strong": 320
+},
+{
+"g": "DBP3",
+"id": "YGL078C",
+"module_shift": -1.423633065380951,
+"module_mean_sim": 0.8238375039231847,
+"n_strong": 280
+},
+{
+"g": "RCK2",
+"id": "YLR248W",
+"module_shift": -1.404746829654128,
+"module_mean_sim": 0.6055902722316139,
+"n_strong": 281
+},
+{
+"g": "CGR1",
+"id": "YGL029W",
+"module_shift": -1.389366386926827,
+"module_mean_sim": 0.7772056288396516,
+"n_strong": 253
+},
+{
+"g": "PYC1",
+"id": "YGL062W",
+"module_shift": -1.388396976539322,
+"module_mean_sim": 0.5420407300296965,
+"n_strong": 279
+},
+{
+"g": "ALK1",
+"id": "YGL021W",
+"module_shift": -1.3861130989392276,
+"module_mean_sim": 0.4328374562476174,
+"n_strong": 330
+},
+{
+"g": "SKS1",
+"id": "YPL026C",
+"module_shift": -1.380618706632208,
+"module_mean_sim": 0.5604887849261992,
+"n_strong": 251
+},
+{
+"g": "FRK1",
+"id": "YPL141C",
+"module_shift": -1.377155258246998,
+"module_mean_sim": 0.3911204936576676,
+"n_strong": 321
+},
+{
+"g": "ARX1",
+"id": "YDR101C",
+"module_shift": -1.3529142174775608,
+"module_mean_sim": 0.8296281924988773,
+"n_strong": 283
+},
+{
+"g": "SIP2",
+"id": "YGL208W",
+"module_shift": -1.3450132373770085,
+"module_mean_sim": 0.5843570215361378,
+"n_strong": 348
+},
+{
+"g": "SKM1",
+"id": "YOL113W",
+"module_shift": -1.3448778826853192,
+"module_mean_sim": 0.5608287662388587,
+"n_strong": 286
+},
+{
+"g": "GLG1",
+"id": "YKR058W",
+"module_shift": -1.3271275130941034,
+"module_mean_sim": 0.6707108159804256,
+"n_strong": 290
+},
+{
+"g": "RIM15",
+"id": "YFL033C",
+"module_shift": -1.3257297448607226,
+"module_mean_sim": 0.4505602032715382,
+"n_strong": 277
+},
+{
+"g": "MSH6",
+"id": "YDR097C",
+"module_shift": -1.324644137447535,
+"module_mean_sim": 0.4402592383286292,
+"n_strong": 322
+},
+{
+"g": "URN1",
+"id": "YPR152C",
+"module_shift": -1.3227439627777486,
+"module_mean_sim": 0.3778725570279298,
+"n_strong": 311
+},
+{
+"g": "YMR315W",
+"id": "YMR315W",
+"module_shift": -1.3209304850440937,
+"module_mean_sim": 0.6561024697962681,
+"n_strong": 299
+},
+{
+"g": "HAP4",
+"id": "YKL109W",
+"module_shift": -1.297372285990314,
+"module_mean_sim": 0.5954501340506921,
+"n_strong": 289
+},
+{
+"g": "MSH3",
+"id": "YCR092C",
+"module_shift": -1.288035531886626,
+"module_mean_sim": 0.4730049702823473,
+"n_strong": 255
+},
+{
+"g": "ECM1",
+"id": "YAL059W",
+"module_shift": -1.278664485626872,
+"module_mean_sim": 0.829486083444948,
+"n_strong": 312
+},
+{
+"g": "RRG9",
+"id": "YNL213C",
+"module_shift": -1.274131522827262,
+"module_mean_sim": 0.5250451863253485,
+"n_strong": 276
+},
+{
+"g": "TOS3",
+"id": "YGL179C",
+"module_shift": -1.2625638281349285,
+"module_mean_sim": 0.4348775313629827,
+"n_strong": 308
+},
+{
+"g": "MLP2",
+"id": "YIL149C",
+"module_shift": -1.24821345936794,
+"module_mean_sim": 0.46461797891718526,
+"n_strong": 285
+},
+{
+"g": "EGD1",
+"id": "YPL037C",
+"module_shift": -1.2427530066901484,
+"module_mean_sim": 0.3218733117305737,
+"n_strong": 303
+},
+{
+"g": "PTR2",
+"id": "YKR093W",
+"module_shift": -1.2418013642160555,
+"module_mean_sim": 0.4732707611027178,
+"n_strong": 238
+},
+{
+"g": "ARP6",
+"id": "YLR085C",
+"module_shift": -1.2060524555637593,
+"module_mean_sim": 0.32621914152894405,
+"n_strong": 276
+},
+{
+"g": "SIP3",
+"id": "YNL257C",
+"module_shift": -1.203676591211955,
+"module_mean_sim": 0.4072171193724423,
+"n_strong": 314
+},
+{
+"g": "YMR209C",
+"id": "YMR209C",
+"module_shift": -1.203227770616596,
+"module_mean_sim": 0.6100621103210929,
+"n_strong": 299
+},
+{
+"g": "NPR1",
+"id": "YNL183C",
+"module_shift": -1.1982348382390846,
+"module_mean_sim": 0.508209432675917,
+"n_strong": 299
+},
+{
+"g": "TCD2",
+"id": "YKL027W",
+"module_shift": -1.1949569184350088,
+"module_mean_sim": 0.5620380521963344,
+"n_strong": 321
+},
+{
+"g": "WTM1",
+"id": "YOR230W",
+"module_shift": -1.1892264027537685,
+"module_mean_sim": 0.6278733627553647,
+"n_strong": 317
+},
+{
+"g": "PBS2",
+"id": "YJL128C",
+"module_shift": -1.1880202294837034,
+"module_mean_sim": 0.43727614348854993,
+"n_strong": 233
+},
+{
+"g": "SNT2",
+"id": "YGL131C",
+"module_shift": -1.1873428672085102,
+"module_mean_sim": 0.49993028787363863,
+"n_strong": 348
+},
+{
+"g": "DEG1",
+"id": "YFL001W",
+"module_shift": -1.1763420175482175,
+"module_mean_sim": 0.5991830055260959,
+"n_strong": 275
+},
+{
+"g": "KCC4",
+"id": "YCL024W",
+"module_shift": -1.1595296462912579,
+"module_mean_sim": 0.3894883871914109,
+"n_strong": 300
+},
+{
+"g": "SIZ1",
+"id": "YDR409W",
+"module_shift": -1.1498234169874346,
+"module_mean_sim": 0.4445462469475586,
+"n_strong": 315
+},
+{
+"g": "KKQ8",
+"id": "YKL168C",
+"module_shift": -1.1408980620915194,
+"module_mean_sim": 0.5920937733715523,
+"n_strong": 289
+},
+{
+"g": "MMS1",
+"id": "YPR164W",
+"module_shift": -1.1396613466460113,
+"module_mean_sim": 0.5130569264146222,
+"n_strong": 276
+},
+{
+"g": "HOG1",
+"id": "YLR113W",
+"module_shift": -1.1380110318636145,
+"module_mean_sim": 0.4038233663233977,
+"n_strong": 243
+},
+{
+"g": "RPI1",
+"id": "YIL119C",
+"module_shift": -1.1343536434032382,
+"module_mean_sim": 0.4045559146218972,
+"n_strong": 291
+},
+{
+"g": "KAP122",
+"id": "YGL016W",
+"module_shift": -1.133390123146379,
+"module_mean_sim": 0.5452508249591441,
+"n_strong": 302
+},
+{
+"g": "NOP6",
+"id": "YDL213C",
+"module_shift": -1.1101948746003596,
+"module_mean_sim": 0.6671565628775005,
+"n_strong": 295
+},
+{
+"g": "AIM7",
+"id": "YDR063W",
+"module_shift": -1.0974278649598943,
+"module_mean_sim": 0.5007050705547764,
+"n_strong": 281
+},
+{
+"g": "UBC8",
+"id": "YEL012W",
+"module_shift": -1.0971027686101205,
+"module_mean_sim": 0.6497616673843098,
+"n_strong": 314
+},
+{
+"g": "MKK2",
+"id": "YPL140C",
+"module_shift": -1.09090781289208,
+"module_mean_sim": 0.33745802858291646,
+"n_strong": 299
+},
+{
+"g": "CIN4",
+"id": "YMR138W",
+"module_shift": -1.0862316659153957,
+"module_mean_sim": 0.49239213390748965,
+"n_strong": 302
+},
+{
+"g": "SSF1",
+"id": "YHR066W",
+"module_shift": -1.0800343165634712,
+"module_mean_sim": 0.8274122941802048,
+"n_strong": 305
+},
+{
+"g": "UBP12",
+"id": "YJL197W",
+"module_shift": -1.0713176307226888,
+"module_mean_sim": 0.5411297092444128,
+"n_strong": 288
+},
+{
+"g": "VID30",
+"id": "YGL227W",
+"module_shift": -1.066751422727495,
+"module_mean_sim": 0.7540993879351905,
+"n_strong": 281
+},
+{
+"g": "MGA2",
+"id": "YIR033W",
+"module_shift": -1.06333570723915,
+"module_mean_sim": 0.3745896687779042,
+"n_strong": 279
+},
+{
+"g": "PUT1",
+"id": "YLR142W",
+"module_shift": -1.0587376323094628,
+"module_mean_sim": 0.631539855098802,
+"n_strong": 306
+},
+{
+"g": "SWC7",
+"id": "YLR385C",
+"module_shift": -1.0541231348709723,
+"module_mean_sim": 0.6748971443046066,
+"n_strong": 278
+},
+{
+"g": "YAP7",
+"id": "YOL028C",
+"module_shift": -1.052807059505478,
+"module_mean_sim": 0.4778641063879091,
+"n_strong": 276
+},
+{
+"g": "UBP8",
+"id": "YMR223W",
+"module_shift": -1.0517718308290915,
+"module_mean_sim": 0.4400261458848573,
+"n_strong": 310
+},
+{
+"g": "NUP2",
+"id": "YLR335W",
+"module_shift": -1.0480547032014753,
+"module_mean_sim": 0.538345244597979,
+"n_strong": 299
+},
+{
+"g": "YKL107W",
+"id": "YKL107W",
+"module_shift": -1.039036844785031,
+"module_mean_sim": 0.7226957590818698,
+"n_strong": 293
+},
+{
+"g": "YBR225W",
+"id": "YBR225W",
+"module_shift": -1.0376401846562837,
+"module_mean_sim": 0.49428112498555477,
+"n_strong": 328
+},
+{
+"g": "PKH3",
+"id": "YDR466W",
+"module_shift": -1.037064252722357,
+"module_mean_sim": 0.3746124274380954,
+"n_strong": 302
+},
+{
+"g": "PEP4",
+"id": "YPL154C",
+"module_shift": -1.0266261171565312,
+"module_mean_sim": 0.7803907254858659,
+"n_strong": 267
+},
+{
+"g": "MAD3",
+"id": "YJL013C",
+"module_shift": -1.013109253568194,
+"module_mean_sim": 0.4109629696340152,
+"n_strong": 288
+},
+{
+"g": "CKA2",
+"id": "YOR061W",
+"module_shift": -1.0025542408170887,
+"module_mean_sim": 0.3771335368313995,
+"n_strong": 270
+},
+{
+"g": "TSR2",
+"id": "YLR435W",
+"module_shift": -0.9967223413089061,
+"module_mean_sim": 0.753245866450602,
+"n_strong": 311
+},
+{
+"g": "YLR419W",
+"id": "YLR419W",
+"module_shift": -0.9853437783558376,
+"module_mean_sim": 0.6646475442479258,
+"n_strong": 300
+},
+{
+"g": "HUR1",
+"id": "YGL168W",
+"module_shift": -0.9770606622443153,
+"module_mean_sim": 0.5645727567809474,
+"n_strong": 290
+},
+{
+"g": "MAE1",
+"id": "YKL029C",
+"module_shift": -0.9698855419543059,
+"module_mean_sim": 0.5460085348286197,
+"n_strong": 324
+},
+{
+"g": "DBF20",
+"id": "YPR111W",
+"module_shift": -0.9688947111055005,
+"module_mean_sim": 0.3789265329031628,
+"n_strong": 296
+},
+{
+"g": "UBR1",
+"id": "YGR184C",
+"module_shift": -0.9683503713605981,
+"module_mean_sim": 0.5191395235405512,
+"n_strong": 296
+},
+{
+"g": "PIL1",
+"id": "YGR086C",
+"module_shift": -0.9668102840488421,
+"module_mean_sim": 0.5592481185744247,
+"n_strong": 290
+},
+{
+"g": "RAD16",
+"id": "YBR114W",
+"module_shift": -0.9660054729593197,
+"module_mean_sim": 0.45362176719003366,
+"n_strong": 323
+},
+{
+"g": "TPK1",
+"id": "YJL164C",
+"module_shift": -0.958678911524073,
+"module_mean_sim": 0.8043606889479961,
+"n_strong": 272
+},
+{
+"g": "GCR2",
+"id": "YNL199C",
+"module_shift": -0.9548950466425442,
+"module_mean_sim": 0.5220373741158886,
+"n_strong": 291
+},
+{
+"g": "STB4",
+"id": "YMR019W",
+"module_shift": -0.9501550312467739,
+"module_mean_sim": 0.3947938936719508,
+"n_strong": 213
+},
+{
+"g": "STB5",
+"id": "YHR178W",
+"module_shift": -0.9483016277666274,
+"module_mean_sim": 0.6223110287159695,
+"n_strong": 280
+},
+{
+"g": "PIF1",
+"id": "YML061C",
+"module_shift": -0.941834086853804,
+"module_mean_sim": 0.4255809837893558,
+"n_strong": 303
+},
+{
+"g": "TOR1",
+"id": "YJR066W",
+"module_shift": -0.9377749555229095,
+"module_mean_sim": 0.46505675218998394,
+"n_strong": 260
+},
+{
+"g": "VMS1",
+"id": "YDR049W",
+"module_shift": -0.9347849363769354,
+"module_mean_sim": 0.3568546727597377,
+"n_strong": 314
+},
+{
+"g": "RAM1",
+"id": "YDL090C",
+"module_shift": -0.9237196497904967,
+"module_mean_sim": 0.30344957506220904,
+"n_strong": 278
+},
+{
+"g": "YLR296W",
+"id": "YLR296W",
+"module_shift": -0.923172188538912,
+"module_mean_sim": 0.6021005287105525,
+"n_strong": 297
+},
+{
+"g": "CPD1",
+"id": "YGR247W",
+"module_shift": -0.921644622852951,
+"module_mean_sim": 0.35559369837936017,
+"n_strong": 316
+},
+{
+"g": "ELM1",
+"id": "YKL048C",
+"module_shift": -0.908478795767022,
+"module_mean_sim": 0.4334807857987829,
+"n_strong": 263
+},
+{
+"g": "SGF29",
+"id": "YCL010C",
+"module_shift": -0.9029357804067882,
+"module_mean_sim": 0.6373030874446282,
+"n_strong": 269
+},
+{
+"g": "ERC1",
+"id": "YHR032W",
+"module_shift": -0.8985772542679872,
+"module_mean_sim": 0.5560032299812216,
+"n_strong": 272
+},
+{
+"g": "CAT8",
+"id": "YMR280C",
+"module_shift": -0.8962733814050879,
+"module_mean_sim": 0.6714155937362508,
+"n_strong": 312
+},
+{
+"g": "STB2",
+"id": "YMR053C",
+"module_shift": -0.8949103342597384,
+"module_mean_sim": 0.7241343522248009,
+"n_strong": 295
+},
+{
+"g": "HEH2",
+"id": "YDR458C",
+"module_shift": -0.8839304336131717,
+"module_mean_sim": 0.4040913140226111,
+"n_strong": 222
+},
+{
+"g": "UGA3",
+"id": "YDL170W",
+"module_shift": -0.8721044154702468,
+"module_mean_sim": 0.44875173732206647,
+"n_strong": 333
+},
+{
+"g": "YRM1",
+"id": "YOR172W",
+"module_shift": -0.871290622133083,
+"module_mean_sim": 0.4691477339500132,
+"n_strong": 296
+},
+{
+"g": "ADR1",
+"id": "YDR216W",
+"module_shift": -0.8703009966188278,
+"module_mean_sim": 0.5502943046685401,
+"n_strong": 270
+},
+{
+"g": "MTH1",
+"id": "YDR277C",
+"module_shift": -0.8657300581134995,
+"module_mean_sim": 0.5566322673298926,
+"n_strong": 289
+},
+{
+"g": "GAL83",
+"id": "YER027C",
+"module_shift": -0.853726813924101,
+"module_mean_sim": 0.3875089584122841,
+"n_strong": 308
+},
+{
+"g": "ELA1",
+"id": "YNL230C",
+"module_shift": -0.8529492386558032,
+"module_mean_sim": 0.45028231627584303,
+"n_strong": 290
+},
+{
+"g": "RGT1",
+"id": "YKL038W",
+"module_shift": -0.8499099808016556,
+"module_mean_sim": 0.40502087610630805,
+"n_strong": 283
+},
+{
+"g": "DMC1",
+"id": "YER179W",
+"module_shift": -0.8494046003753148,
+"module_mean_sim": 0.5541419169989588,
+"n_strong": 308
+},
+{
+"g": "NUR1",
+"id": "YDL089W",
+"module_shift": -0.8383296961774203,
+"module_mean_sim": 0.3667682685050164,
+"n_strong": 274
+},
+{
+"g": "RTT109",
+"id": "YLL002W",
+"module_shift": -0.8336706483695084,
+"module_mean_sim": 0.4304320108155927,
+"n_strong": 297
+},
+{
+"g": "SRS2",
+"id": "YJL092W",
+"module_shift": -0.8243669837051615,
+"module_mean_sim": 0.4661769625434081,
+"n_strong": 283
+},
+{
+"g": "DAL81",
+"id": "YIR023W",
+"module_shift": -0.8203013646877525,
+"module_mean_sim": 0.44297306049066615,
+"n_strong": 326
+},
+{
+"g": "UBP7",
+"id": "YIL156W",
+"module_shift": -0.8194621102700584,
+"module_mean_sim": 0.4521265274266179,
+"n_strong": 272
+},
+{
+"g": "SHE2",
+"id": "YKL130C",
+"module_shift": -0.81305970098389,
+"module_mean_sim": 0.38682445894955314,
+"n_strong": 209
+},
+{
+"g": "ASC1",
+"id": "YMR116C",
+"module_shift": -0.8116518533541179,
+"module_mean_sim": 0.4968788161798365,
+"n_strong": 292
+},
+{
+"g": "NOT3",
+"id": "YIL038C",
+"module_shift": -0.8051912919104423,
+"module_mean_sim": 0.3817930618029105,
+"n_strong": 316
+},
+{
+"g": "SDP1",
+"id": "YIL113W",
+"module_shift": -0.801599105056878,
+"module_mean_sim": 0.4046269947772329,
+"n_strong": 304
+},
+{
+"g": "JHD1",
+"id": "YER051W",
+"module_shift": -0.8014573418299397,
+"module_mean_sim": 0.39297167142514083,
+"n_strong": 329
+},
+{
+"g": "NUP120",
+"id": "YKL057C",
+"module_shift": -0.8011669585939282,
+"module_mean_sim": 0.5014358657285439,
+"n_strong": 287
+},
+{
+"g": "CYC8",
+"id": "YBR112C",
+"module_shift": -0.7967974570072965,
+"module_mean_sim": 0.40649265082632646,
+"n_strong": 377
+},
+{
+"g": "NUP133",
+"id": "YKR082W",
+"module_shift": -0.7949744120533264,
+"module_mean_sim": 0.5489690264377242,
+"n_strong": 279
+},
+{
+"g": "PDR5",
+"id": "YOR153W",
+"module_shift": -0.7915372518111102,
+"module_mean_sim": 0.4957952565470967,
+"n_strong": 292
+},
+{
+"g": "BNA5",
+"id": "YLR231C",
+"module_shift": -0.7897904416110261,
+"module_mean_sim": 0.47104906216978676,
+"n_strong": 310
+},
+{
+"g": "CLB2",
+"id": "YPR119W",
+"module_shift": -0.7872457797101623,
+"module_mean_sim": 0.4923949965229045,
+"n_strong": 301
+},
+{
+"g": "YHR033W",
+"id": "YHR033W",
+"module_shift": -0.7861253430270411,
+"module_mean_sim": 0.6233995179040455,
+"n_strong": 112
+},
+{
+"g": "CKI1",
+"id": "YLR133W",
+"module_shift": -0.7767372428074667,
+"module_mean_sim": 0.39034483377294654,
+"n_strong": 295
+},
+{
+"g": "SWI6",
+"id": "YLR182W",
+"module_shift": -0.7756098587465533,
+"module_mean_sim": 0.4836262817516371,
+"n_strong": 299
+},
+{
+"g": "RDI1",
+"id": "YDL135C",
+"module_shift": -0.7723041686637889,
+"module_mean_sim": 0.3477375618904931,
+"n_strong": 267
+},
+{
+"g": "ATG29",
+"id": "YPL166W",
+"module_shift": -0.7643562016567225,
+"module_mean_sim": 0.6448813606251569,
+"n_strong": 307
+},
+{
+"g": "KIN82",
+"id": "YCR091W",
+"module_shift": -0.7627409417921172,
+"module_mean_sim": 0.7103562141905173,
+"n_strong": 282
+},
+{
+"g": "PPR1",
+"id": "YLR014C",
+"module_shift": -0.7573681209786663,
+"module_mean_sim": 0.6482838824516435,
+"n_strong": 141
+},
+{
+"g": "CDC26",
+"id": "YFR036W",
+"module_shift": -0.7559365421464506,
+"module_mean_sim": 0.4217596322889593,
+"n_strong": 271
+},
+{
+"g": "PTC1",
+"id": "YDL006W",
+"module_shift": -0.7537072336234352,
+"module_mean_sim": 0.42302873424641513,
+"n_strong": 305
+},
+{
+"g": "VPS9",
+"id": "YML097C",
+"module_shift": -0.7508421062017084,
+"module_mean_sim": 0.3729652853858235,
+"n_strong": 207
+},
+{
+"g": "SLX9",
+"id": "YGR081C",
+"module_shift": -0.7495264329456774,
+"module_mean_sim": 0.7010086051905473,
+"n_strong": 255
+},
+{
+"g": "RGT2",
+"id": "YDL138W",
+"module_shift": -0.7477368733730128,
+"module_mean_sim": 0.32553625383141793,
+"n_strong": 242
+},
+{
+"g": "MF(ALPHA)2",
+"id": "YGL089C",
+"module_shift": -0.7468440294469724,
+"module_mean_sim": 0.484558701855699,
+"n_strong": 296
+},
+{
+"g": "YPT31",
+"id": "YER031C",
+"module_shift": -0.7444695432095098,
+"module_mean_sim": 0.4175514672839543,
+"n_strong": 276
+},
+{
+"g": "HPA3",
+"id": "YEL066W",
+"module_shift": -0.7415499645074016,
+"module_mean_sim": 0.4550646846302017,
+"n_strong": 262
+},
+{
+"g": "PEX22",
+"id": "YAL055W",
+"module_shift": -0.7343841104754127,
+"module_mean_sim": 0.4538323467867872,
+"n_strong": 211
+},
+{
+"g": "UFO1",
+"id": "YML088W",
+"module_shift": -0.7303040793888185,
+"module_mean_sim": 0.3836858867850718,
+"n_strong": 248
+},
+{
+"g": "RAD9",
+"id": "YDR217C",
+"module_shift": -0.7280136270861145,
+"module_mean_sim": 0.5016920780632241,
+"n_strong": 260
+},
+{
+"g": "ACE2",
+"id": "YLR131C",
+"module_shift": -0.727158666585005,
+"module_mean_sim": 0.35163233386314025,
+"n_strong": 186
+},
+{
+"g": "TUB3",
+"id": "YML124C",
+"module_shift": -0.7246826583387418,
+"module_mean_sim": 0.4495836797215893,
+"n_strong": 264
+},
+{
+"g": "NPL6",
+"id": "YMR091C",
+"module_shift": -0.7211328332503891,
+"module_mean_sim": 0.4981251858482424,
+"n_strong": 324
+},
+{
+"g": "NGR1",
+"id": "YBR212W",
+"module_shift": -0.7205793975131195,
+"module_mean_sim": 0.5552606513892061,
+"n_strong": 277
+},
+{
+"g": "PEP5",
+"id": "YMR231W",
+"module_shift": -0.7205788871947966,
+"module_mean_sim": 0.4632038830274094,
+"n_strong": 253
+},
+{
+"g": "TAX4",
+"id": "YJL083W",
+"module_shift": -0.7176240637133329,
+"module_mean_sim": 0.48492757130189545,
+"n_strong": 256
+},
+{
+"g": "ETP1",
+"id": "YHL010C",
+"module_shift": -0.7106759795878467,
+"module_mean_sim": 0.5272781653329145,
+"n_strong": 294
+},
+{
+"g": "RAD4",
+"id": "YER162C",
+"module_shift": -0.7085289522901336,
+"module_mean_sim": 0.564740387214521,
+"n_strong": 274
+},
+{
+"g": "LAA2",
+"id": "YBL010C",
+"module_shift": -0.7048588522592927,
+"module_mean_sim": 0.31268017248630264,
+"n_strong": 317
+},
+{
+"g": "RIE1",
+"id": "YGR250C",
+"module_shift": -0.7028297912067822,
+"module_mean_sim": 0.5661318970349929,
+"n_strong": 329
+},
+{
+"g": "MLP1",
+"id": "YKR095W",
+"module_shift": -0.6999240942908099,
+"module_mean_sim": 0.46069322021714554,
+"n_strong": 322
+},
+{
+"g": "RTT106",
+"id": "YNL206C",
+"module_shift": -0.6965558572850944,
+"module_mean_sim": 0.33521775488994815,
+"n_strong": 278
+},
+{
+"g": "PFK2",
+"id": "YMR205C",
+"module_shift": -0.6961214114275842,
+"module_mean_sim": 0.4763742194123711,
+"n_strong": 297
+},
+{
+"g": "CHL1",
+"id": "YPL008W",
+"module_shift": -0.6944816716893764,
+"module_mean_sim": 0.37738921868840547,
+"n_strong": 279
+},
+{
+"g": "MVB12",
+"id": "YGR206W",
+"module_shift": -0.6928154348888053,
+"module_mean_sim": 0.44139414410498085,
+"n_strong": 294
+},
+{
+"g": "RPB9",
+"id": "YGL070C",
+"module_shift": -0.6889004567732192,
+"module_mean_sim": 0.4933533613112529,
+"n_strong": 322
+},
+{
+"g": "STP2",
+"id": "YHR006W",
+"module_shift": -0.6888977693824956,
+"module_mean_sim": 0.4802091375145993,
+"n_strong": 248
+},
+{
+"g": "NPL3",
+"id": "YDR432W",
+"module_shift": -0.6878952821315772,
+"module_mean_sim": 0.47473264141418814,
+"n_strong": 306
+},
+{
+"g": "SRL3",
+"id": "YKR091W",
+"module_shift": -0.6870236301166975,
+"module_mean_sim": 0.6768945485638734,
+"n_strong": 268
+},
+{
+"g": "ISW1",
+"id": "YBR245C",
+"module_shift": -0.6857250204303074,
+"module_mean_sim": 0.5464551784819475,
+"n_strong": 262
+},
+{
+"g": "PTP1",
+"id": "YDL230W",
+"module_shift": -0.6796791243614868,
+"module_mean_sim": 0.5760300901831149,
+"n_strong": 324
+},
+{
+"g": "STB3",
+"id": "YDR169C",
+"module_shift": -0.6749747201729541,
+"module_mean_sim": 0.4938573889595221,
+"n_strong": 256
+},
+{
+"g": "LCL3",
+"id": "YGL085W",
+"module_shift": -0.6742194659772216,
+"module_mean_sim": 0.41566308094607024,
+"n_strong": 261
+},
+{
+"g": "UBP5",
+"id": "YER144C",
+"module_shift": -0.671736192523568,
+"module_mean_sim": 0.5302181419820521,
+"n_strong": 283
+},
+{
+"g": "ASH1",
+"id": "YKL185W",
+"module_shift": -0.6710998162958528,
+"module_mean_sim": 0.4617679168249311,
+"n_strong": 267
+},
+{
+"g": "YNG1",
+"id": "YOR064C",
+"module_shift": -0.6705074657918312,
+"module_mean_sim": 0.39960102499125855,
+"n_strong": 274
+},
+{
+"g": "CTI6",
+"id": "YPL181W",
+"module_shift": -0.6692452796443472,
+"module_mean_sim": 0.36810081846833825,
+"n_strong": 292
+},
+{
+"g": "HAT1",
+"id": "YPL001W",
+"module_shift": -0.6644746476406035,
+"module_mean_sim": 0.3295624099291088,
+"n_strong": 299
+},
+{
+"g": "UPF3",
+"id": "YGR072W",
+"module_shift": -0.6633758614078249,
+"module_mean_sim": 0.5933506889720951,
+"n_strong": 376
+},
+{
+"g": "MET28",
+"id": "YIR017C",
+"module_shift": -0.6606873984777782,
+"module_mean_sim": 0.5201766460899007,
+"n_strong": 258
+},
+{
+"g": "DOT1",
+"id": "YDR440W",
+"module_shift": -0.660603417579031,
+"module_mean_sim": 0.5709674104001021,
+"n_strong": 231
+},
+{
+"g": "UCC1",
+"id": "YLR224W",
+"module_shift": -0.6583030342723535,
+"module_mean_sim": 0.4121698589424963,
+"n_strong": 290
+},
+{
+"g": "CTF19",
+"id": "YPL018W",
+"module_shift": -0.6557774008858324,
+"module_mean_sim": 0.3976956114373059,
+"n_strong": 194
+},
+{
+"g": "HAL9",
+"id": "YOL089C",
+"module_shift": -0.6527773546910273,
+"module_mean_sim": 0.3765958699273039,
+"n_strong": 269
+},
+{
+"g": "OCA1",
+"id": "YNL099C",
+"module_shift": -0.6520136797404211,
+"module_mean_sim": 0.42531409782316126,
+"n_strong": 273
+},
+{
+"g": "PAP2",
+"id": "YOL115W",
+"module_shift": -0.651790800901536,
+"module_mean_sim": 0.658646580389201,
+"n_strong": 321
+},
+{
+"g": "AZF1",
+"id": "YOR113W",
+"module_shift": -0.6494770775303659,
+"module_mean_sim": 0.5624635091159592,
+"n_strong": 296
+},
+{
+"g": "UBX3",
+"id": "YDL091C",
+"module_shift": -0.6489754467856916,
+"module_mean_sim": 0.5981916587113234,
+"n_strong": 282
+},
+{
+"g": "MDY2",
+"id": "YOL111C",
+"module_shift": -0.6481466078999165,
+"module_mean_sim": 0.3798276130398473,
+"n_strong": 278
+},
+{
+"g": "ELP2",
+"id": "YGR200C",
+"module_shift": -0.6443676237282325,
+"module_mean_sim": 0.7366702747020615,
+"n_strong": 286
+},
+{
+"g": "TRF5",
+"id": "YNL299W",
+"module_shift": -0.6438534465501059,
+"module_mean_sim": 0.7387292245255295,
+"n_strong": 113
+},
+{
+"g": "SFP1",
+"id": "YLR403W",
+"module_shift": -0.6434912069896068,
+"module_mean_sim": 0.5477754615942232,
+"n_strong": 343
+},
+{
+"g": "MET32",
+"id": "YDR253C",
+"module_shift": -0.6413182264524305,
+"module_mean_sim": 0.3993358178995555,
+"n_strong": 299
+},
+{
+"g": "RPS0B",
+"id": "YLR048W",
+"module_shift": -0.640952813105084,
+"module_mean_sim": 0.35990637898383787,
+"n_strong": 312
+},
+{
+"g": "PKP2",
+"id": "YGL059W",
+"module_shift": -0.636247628394751,
+"module_mean_sim": 0.6272809540812508,
+"n_strong": 292
+},
+{
+"g": "GRX3",
+"id": "YDR098C",
+"module_shift": -0.6342761333961099,
+"module_mean_sim": 0.3689840436682008,
+"n_strong": 250
+},
+{
+"g": "ULS1",
+"id": "YOR191W",
+"module_shift": -0.6311557950648247,
+"module_mean_sim": 0.3998234190272975,
+"n_strong": 267
+},
+{
+"g": "KIN3",
+"id": "YAR018C",
+"module_shift": -0.6297124333699886,
+"module_mean_sim": 0.3763751505060384,
+"n_strong": 241
+},
+{
+"g": "PRM3",
+"id": "YPL192C",
+"module_shift": -0.6296447144959694,
+"module_mean_sim": 0.5333853413067945,
+"n_strong": 264
+},
+{
+"g": "PSO2",
+"id": "YMR137C",
+"module_shift": -0.6279400017301278,
+"module_mean_sim": 0.4078734249946492,
+"n_strong": 318
+},
+{
+"g": "RGP1",
+"id": "YDR137W",
+"module_shift": -0.6250856375658665,
+"module_mean_sim": 0.3951236995713206,
+"n_strong": 294
+},
+{
+"g": "NAB6",
+"id": "YML117W",
+"module_shift": -0.6229712822958973,
+"module_mean_sim": 0.6299928269806913,
+"n_strong": 267
+},
+{
+"g": "HMS1",
+"id": "YOR032C",
+"module_shift": -0.6224637004554407,
+"module_mean_sim": 0.5470558362830925,
+"n_strong": 309
+},
+{
+"g": "XRN1",
+"id": "YGL173C",
+"module_shift": -0.6169930016980407,
+"module_mean_sim": 0.3624504008843434,
+"n_strong": 315
+},
+{
+"g": "SAP4",
+"id": "YGL229C",
+"module_shift": -0.6154138439081435,
+"module_mean_sim": 0.3711877485289161,
+"n_strong": 282
+},
+{
+"g": "HHF2",
+"id": "YNL030W",
+"module_shift": -0.6140089322542294,
+"module_mean_sim": 0.4022231647271915,
+"n_strong": 246
+},
+{
+"g": "YCK3",
+"id": "YER123W",
+"module_shift": -0.6139477072353255,
+"module_mean_sim": 0.5167070165759463,
+"n_strong": 193
+},
+{
+"g": "GIS3",
+"id": "YLR094C",
+"module_shift": -0.612520092033805,
+"module_mean_sim": 0.38072583051720016,
+"n_strong": 278
+},
+{
+"g": "ARO80",
+"id": "YDR421W",
+"module_shift": -0.607882414635551,
+"module_mean_sim": 0.5205424015117653,
+"n_strong": 295
+},
+{
+"g": "MF(ALPHA)1",
+"id": "YPL187W",
+"module_shift": -0.6029750999864134,
+"module_mean_sim": 0.4529945660141874,
+"n_strong": 272
+},
+{
+"g": "HRK1",
+"id": "YOR267C",
+"module_shift": -0.5972282143055223,
+"module_mean_sim": 0.41997888925755406,
+"n_strong": 303
+},
+{
+"g": "EFG1",
+"id": "YGR271C-A",
+"module_shift": -0.5971700168769354,
+"module_mean_sim": 0.7839092399485501,
+"n_strong": 280
+},
+{
+"g": "HRD3",
+"id": "YLR207W",
+"module_shift": -0.5959367456553207,
+"module_mean_sim": 0.39835238740364004,
+"n_strong": 295
+},
+{
+"g": "YBP2",
+"id": "YGL060W",
+"module_shift": -0.5958936704839599,
+"module_mean_sim": 0.40449252039944694,
+"n_strong": 302
+},
+{
+"g": "SER2",
+"id": "YGR208W",
+"module_shift": -0.5884540439056117,
+"module_mean_sim": 0.563691878716345,
+"n_strong": 223
+},
+{
+"g": "COS111",
+"id": "YBR203W",
+"module_shift": -0.5876331880533927,
+"module_mean_sim": 0.6389877171684328,
+"n_strong": 324
+},
+{
+"g": "YME2",
+"id": "YMR302C",
+"module_shift": -0.5875788774880172,
+"module_mean_sim": 0.6809746724675718,
+"n_strong": 311
+},
+{
+"g": "RGL1",
+"id": "YPL066W",
+"module_shift": -0.5862911536200199,
+"module_mean_sim": 0.4129887307965738,
+"n_strong": 271
+},
+{
+"g": "STM1",
+"id": "YLR150W",
+"module_shift": -0.5859855640022608,
+"module_mean_sim": 0.34019701758789905,
+"n_strong": 310
+},
+{
+"g": "RTK1",
+"id": "YDL025C",
+"module_shift": -0.5845425905683489,
+"module_mean_sim": 0.7250362119151048,
+"n_strong": 317
+},
+{
+"g": "PDE2",
+"id": "YOR360C",
+"module_shift": -0.5798546602433494,
+"module_mean_sim": 0.33801128906104433,
+"n_strong": 270
+},
+{
+"g": "TCB3",
+"id": "YML072C",
+"module_shift": -0.5787057071087274,
+"module_mean_sim": 0.44619849907600573,
+"n_strong": 269
+},
+{
+"g": "SAS2",
+"id": "YMR127C",
+"module_shift": -0.5759193916468905,
+"module_mean_sim": 0.6581962450247913,
+"n_strong": 136
+},
+{
+"g": "ELC1",
+"id": "YPL046C",
+"module_shift": -0.5748726220639133,
+"module_mean_sim": 0.5789814180254906,
+"n_strong": 253
+},
+{
+"g": "YGR122W",
+"id": "YGR122W",
+"module_shift": -0.5738460393224921,
+"module_mean_sim": 0.37327824025852846,
+"n_strong": 155
+},
+{
+"g": "BLM10",
+"id": "YFL007W",
+"module_shift": -0.5704063018449058,
+"module_mean_sim": 0.4291402368077085,
+"n_strong": 300
+},
+{
+"g": "PIH1",
+"id": "YHR034C",
+"module_shift": -0.5697608669547399,
+"module_mean_sim": 0.33966443511751715,
+"n_strong": 313
+},
+{
+"g": "CHK1",
+"id": "YBR274W",
+"module_shift": -0.5689098580250269,
+"module_mean_sim": 0.35572597073630213,
+"n_strong": 343
+},
+{
+"g": "RSC1",
+"id": "YGR056W",
+"module_shift": -0.5684723214613009,
+"module_mean_sim": 0.5281888069819713,
+"n_strong": 306
+},
+{
+"g": "CWC27",
+"id": "YPL064C",
+"module_shift": -0.5661435668210928,
+"module_mean_sim": 0.5203423200695607,
+"n_strong": 303
+},
+{
+"g": "UBP15",
+"id": "YMR304W",
+"module_shift": -0.5658932229752321,
+"module_mean_sim": 0.6520600594927924,
+"n_strong": 188
+},
+{
+"g": "SRB8",
+"id": "YCR081W",
+"module_shift": -0.5657500508436621,
+"module_mean_sim": 0.48732587280816103,
+"n_strong": 251
+},
+{
+"g": "CHA4",
+"id": "YLR098C",
+"module_shift": -0.562458299717497,
+"module_mean_sim": 0.40899015462410576,
+"n_strong": 109
+},
+{
+"g": "SSN3",
+"id": "YPL042C",
+"module_shift": -0.5623398314688732,
+"module_mean_sim": 0.48371977157445756,
+"n_strong": 247
+},
+{
+"g": "POM152",
+"id": "YMR129W",
+"module_shift": -0.5620114032994915,
+"module_mean_sim": 0.5537220604774267,
+"n_strong": 288
+},
+{
+"g": "TUL1",
+"id": "YKL034W",
+"module_shift": -0.560942819014553,
+"module_mean_sim": 0.639316634067164,
+"n_strong": 291
+},
+{
+"g": "HIR2",
+"id": "YOR038C",
+"module_shift": -0.5604519377241891,
+"module_mean_sim": 0.6532601956668437,
+"n_strong": 249
+},
+{
+"g": "LAP3",
+"id": "YNL239W",
+"module_shift": -0.5578896625607327,
+"module_mean_sim": 0.5496981857633201,
+"n_strong": 278
+},
+{
+"g": "PAT1",
+"id": "YCR077C",
+"module_shift": -0.5574402172381168,
+"module_mean_sim": 0.4590281835430902,
+"n_strong": 288
+},
+{
+"g": "BRE1",
+"id": "YDL074C",
+"module_shift": -0.556117058387066,
+"module_mean_sim": 0.4652299959923632,
+"n_strong": 294
+},
+{
+"g": "USV1",
+"id": "YPL230W",
+"module_shift": -0.5541002179140652,
+"module_mean_sim": 0.8127845220125196,
+"n_strong": 328
+},
+{
+"g": "RAD24",
+"id": "YER173W",
+"module_shift": -0.5510250515266337,
+"module_mean_sim": 0.40496972988477864,
+"n_strong": 285
+},
+{
+"g": "IME2",
+"id": "YJL106W",
+"module_shift": -0.5490011115377001,
+"module_mean_sim": 0.5728332425251507,
+"n_strong": 290
+},
+{
+"g": "KAP120",
+"id": "YPL125W",
+"module_shift": -0.5470821242389194,
+"module_mean_sim": 0.4787466244586536,
+"n_strong": 296
+},
+{
+"g": "SLI1",
+"id": "YGR212W",
+"module_shift": -0.5466440721645263,
+"module_mean_sim": 0.42644210251051684,
+"n_strong": 307
+},
+{
+"g": "TMA64",
+"id": "YDR117C",
+"module_shift": -0.5450911373573105,
+"module_mean_sim": 0.39787629805717123,
+"n_strong": 293
+},
+{
+"g": "GAL80",
+"id": "YML051W",
+"module_shift": -0.5446381590609116,
+"module_mean_sim": 0.3433563442632001,
+"n_strong": 93
+},
+{
+"g": "PHO2",
+"id": "YDL106C",
+"module_shift": -0.5438165335775323,
+"module_mean_sim": 0.4553855941030664,
+"n_strong": 257
+},
+{
+"g": "KDX1",
+"id": "YKL161C",
+"module_shift": -0.5436384898943825,
+"module_mean_sim": 0.6342627998056866,
+"n_strong": 274
+},
+{
+"g": "YPT6",
+"id": "YLR262C",
+"module_shift": -0.5397155606346382,
+"module_mean_sim": 0.4200564695266897,
+"n_strong": 294
+},
+{
+"g": "NGL2",
+"id": "YMR285C",
+"module_shift": -0.5393196296559548,
+"module_mean_sim": 0.48599009037178853,
+"n_strong": 273
+},
+{
+"g": "SSM4",
+"id": "YIL030C",
+"module_shift": -0.5385600517756227,
+"module_mean_sim": 0.4376893553996572,
+"n_strong": 215
+},
+{
+"g": "RIM4",
+"id": "YHL024W",
+"module_shift": -0.5378993512443249,
+"module_mean_sim": 0.6159647132214796,
+"n_strong": 328
+},
+{
+"g": "OCA5",
+"id": "YHL029C",
+"module_shift": -0.5350151065521824,
+"module_mean_sim": 0.4805776198654699,
+"n_strong": 300
+},
+{
+"g": "NDT80",
+"id": "YHR124W",
+"module_shift": -0.5340643498493148,
+"module_mean_sim": 0.49486621983023155,
+"n_strong": 292
+},
+{
+"g": "CRN1",
+"id": "YLR429W",
+"module_shift": -0.5307053779337958,
+"module_mean_sim": 0.48795659610975944,
+"n_strong": 301
+},
+{
+"g": "LCB4",
+"id": "YOR171C",
+"module_shift": -0.5292420020574107,
+"module_mean_sim": 0.4549931869568315,
+"n_strong": 290
+},
+{
+"g": "RNH1",
+"id": "YMR234W",
+"module_shift": -0.5289569460459727,
+"module_mean_sim": 0.49674642042637907,
+"n_strong": 284
+},
+{
+"g": "HAA1",
+"id": "YPR008W",
+"module_shift": -0.5259175166092206,
+"module_mean_sim": 0.42630334772415013,
+"n_strong": 259
+},
+{
+"g": "YPL247C",
+"id": "YPL247C",
+"module_shift": -0.5239934376370341,
+"module_mean_sim": 0.7237429974917372,
+"n_strong": 245
+},
+{
+"g": "ATG20",
+"id": "YDL113C",
+"module_shift": -0.5234331941370383,
+"module_mean_sim": 0.6595396489583316,
+"n_strong": 271
+},
+{
+"g": "ECM30",
+"id": "YLR436C",
+"module_shift": -0.5173610202027666,
+"module_mean_sim": 0.5564641104229654,
+"n_strong": 193
+},
+{
+"g": "RAD52",
+"id": "YML032C",
+"module_shift": -0.516445768386571,
+"module_mean_sim": 0.38978022255818345,
+"n_strong": 291
+},
+{
+"g": "UBP13",
+"id": "YBL067C",
+"module_shift": -0.5137338700619073,
+"module_mean_sim": 0.4621107815093204,
+"n_strong": 182
+},
+{
+"g": "KAR4",
+"id": "YCL055W",
+"module_shift": -0.5127351551545675,
+"module_mean_sim": 0.5167038432461158,
+"n_strong": 308
+},
+{
+"g": "CAF40",
+"id": "YNL288W",
+"module_shift": -0.512162900279637,
+"module_mean_sim": 0.6055903057258497,
+"n_strong": 316
+},
+{
+"g": "NNK1",
+"id": "YKL171W",
+"module_shift": -0.5119863161497362,
+"module_mean_sim": 0.4258832745980377,
+"n_strong": 311
+},
+{
+"g": "CUE2",
+"id": "YKL090W",
+"module_shift": -0.506398470602053,
+"module_mean_sim": 0.5426634269097614,
+"n_strong": 315
+},
+{
+"g": "RAD14",
+"id": "YMR201C",
+"module_shift": -0.5035323261359987,
+"module_mean_sim": 0.39659944959819626,
+"n_strong": 238
+},
+{
+"g": "KIP1",
+"id": "YBL063W",
+"module_shift": -0.5017122934248552,
+"module_mean_sim": 0.27759845601210326,
+"n_strong": 326
+},
+{
+"g": "AIF1",
+"id": "YNR074C",
+"module_shift": -0.500125374491966,
+"module_mean_sim": 0.4253537965912787,
+"n_strong": 287
+},
+{
+"g": "SET2",
+"id": "YJL168C",
+"module_shift": -0.498875709147872,
+"module_mean_sim": 0.6134106452073129,
+"n_strong": 305
+},
+{
+"g": "UBP3",
+"id": "YER151C",
+"module_shift": -0.4947675614100326,
+"module_mean_sim": 0.35153695202785346,
+"n_strong": 291
+},
+{
+"g": "GAL11",
+"id": "YOL051W",
+"module_shift": -0.49392731489831015,
+"module_mean_sim": 0.4474572474821947,
+"n_strong": 314
+},
+{
+"g": "NOP12",
+"id": "YOL041C",
+"module_shift": -0.4916890443919671,
+"module_mean_sim": 0.7943425854500447,
+"n_strong": 279
+},
+{
+"g": "BTT1",
+"id": "YDR252W",
+"module_shift": -0.49124995797795634,
+"module_mean_sim": 0.417288427303936,
+"n_strong": 318
+},
+{
+"g": "MRE11",
+"id": "YMR224C",
+"module_shift": -0.4858315464074521,
+"module_mean_sim": 0.38955448035612306,
+"n_strong": 282
+},
+{
+"g": "SKI3",
+"id": "YPR189W",
+"module_shift": -0.48290843435425757,
+"module_mean_sim": 0.41416643013709215,
+"n_strong": 288
+},
+{
+"g": "PRK1",
+"id": "YIL095W",
+"module_shift": -0.481532508418365,
+"module_mean_sim": 0.3760542082669137,
+"n_strong": 298
+},
+{
+"g": "SSK1",
+"id": "YLR006C",
+"module_shift": -0.4809519524669316,
+"module_mean_sim": 0.4804859402007083,
+"n_strong": 233
+},
+{
+"g": "PEX5",
+"id": "YDR244W",
+"module_shift": -0.4803997498065572,
+"module_mean_sim": 0.4032588278131874,
+"n_strong": 294
+},
+{
+"g": "UBC7",
+"id": "YMR022W",
+"module_shift": -0.4801537867562587,
+"module_mean_sim": 0.5513431877222403,
+"n_strong": 212
+},
+{
+"g": "IOC2",
+"id": "YLR095C",
+"module_shift": -0.4792265085449273,
+"module_mean_sim": 0.4689723229646021,
+"n_strong": 266
+},
+{
+"g": "THR1",
+"id": "YHR025W",
+"module_shift": -0.476425204867701,
+"module_mean_sim": 0.5409992755669535,
+"n_strong": 210
+},
+{
+"g": "TWF1",
+"id": "YGR080W",
+"module_shift": -0.4756477624604286,
+"module_mean_sim": 0.6362715180469969,
+"n_strong": 285
+},
+{
+"g": "YBL055C",
+"id": "YBL055C",
+"module_shift": -0.47521978064173537,
+"module_mean_sim": 0.47647455904106223,
+"n_strong": 297
+},
+{
+"g": "ISW2",
+"id": "YOR304W",
+"module_shift": -0.47418806935429536,
+"module_mean_sim": 0.3906689444794084,
+"n_strong": 198
+},
+{
+"g": "RSC2",
+"id": "YLR357W",
+"module_shift": -0.47415033039235976,
+"module_mean_sim": 0.5267631692277284,
+"n_strong": 277
+},
+{
+"g": "CLA4",
+"id": "YNL298W",
+"module_shift": -0.47320918763809444,
+"module_mean_sim": 0.33869482358168745,
+"n_strong": 250
+},
+{
+"g": "CHD1",
+"id": "YER164W",
+"module_shift": -0.47306539948046655,
+"module_mean_sim": 0.4229192718683904,
+"n_strong": 327
+},
+{
+"g": "IRE1",
+"id": "YHR079C",
+"module_shift": -0.47208512411615633,
+"module_mean_sim": 0.5169167339184835,
+"n_strong": 315
+},
+{
+"g": "SWP82",
+"id": "YFL049W",
+"module_shift": -0.4661719047534821,
+"module_mean_sim": 0.4000841532607652,
+"n_strong": 248
+},
+{
+"g": "PDR1",
+"id": "YGL013C",
+"module_shift": -0.46418591500808154,
+"module_mean_sim": 0.3771981288227323,
+"n_strong": 287
+},
+{
+"g": "TDP1",
+"id": "YBR223C",
+"module_shift": -0.4638792188593809,
+"module_mean_sim": 0.46722548279935194,
+"n_strong": 303
+},
+{
+"g": "PGM2",
+"id": "YMR105C",
+"module_shift": -0.46101645076523584,
+"module_mean_sim": 0.8445524318927013,
+"n_strong": 319
+},
+{
+"g": "ECM32",
+"id": "YER176W",
+"module_shift": -0.45765314349197095,
+"module_mean_sim": 0.4831366341138203,
+"n_strong": 292
+},
+{
+"g": "CNB1",
+"id": "YKL190W",
+"module_shift": -0.45698860042659034,
+"module_mean_sim": 0.5309675156218249,
+"n_strong": 309
+},
+{
+"g": "PYC2",
+"id": "YBR218C",
+"module_shift": -0.4518375216830034,
+"module_mean_sim": 0.3474244508157813,
+"n_strong": 268
+},
+{
+"g": "CHL4",
+"id": "YDR254W",
+"module_shift": -0.4506101500102977,
+"module_mean_sim": 0.3921920051904714,
+"n_strong": 250
+},
+{
+"g": "EST3",
+"id": "YIL009C-A",
+"module_shift": -0.44998425501688105,
+"module_mean_sim": 0.4803994769600509,
+"n_strong": 252
+},
+{
+"g": "MSC3",
+"id": "YLR219W",
+"module_shift": -0.4496003839448941,
+"module_mean_sim": 0.6147860874549351,
+"n_strong": 287
+},
+{
+"g": "HDA2",
+"id": "YDR295C",
+"module_shift": -0.4483358541923639,
+"module_mean_sim": 0.3854145410935702,
+"n_strong": 258
+},
+{
+"g": "DPC29",
+"id": "YGR021W",
+"module_shift": -0.4465201955520792,
+"module_mean_sim": 0.572734598903171,
+"n_strong": 253
+},
+{
+"g": "PPZ2",
+"id": "YDR436W",
+"module_shift": -0.4452936785750871,
+"module_mean_sim": 0.6493428796492833,
+"n_strong": 325
+},
+{
+"g": "RKR1",
+"id": "YMR247C",
+"module_shift": -0.4423270430134933,
+"module_mean_sim": 0.506949733234796,
+"n_strong": 288
+},
+{
+"g": "MRC1",
+"id": "YCL061C",
+"module_shift": -0.44128154478376963,
+"module_mean_sim": 0.44109131013727626,
+"n_strong": 292
+},
+{
+"g": "PHD1",
+"id": "YKL043W",
+"module_shift": -0.4394658086515174,
+"module_mean_sim": 0.31315565533305034,
+"n_strong": 279
+},
+{
+"g": "ACK1",
+"id": "YDL203C",
+"module_shift": -0.43612601539347623,
+"module_mean_sim": 0.3243795060024384,
+"n_strong": 268
+},
+{
+"g": "MPT5",
+"id": "YGL178W",
+"module_shift": -0.43527927182678,
+"module_mean_sim": 0.4588341475729581,
+"n_strong": 264
+},
+{
+"g": "HEL2",
+"id": "YDR266C",
+"module_shift": -0.43478719699683244,
+"module_mean_sim": 0.4808288296385136,
+"n_strong": 361
+},
+{
+"g": "EST2",
+"id": "YLR318W",
+"module_shift": -0.4332693632853693,
+"module_mean_sim": 0.5273331673873082,
+"n_strong": 315
+},
+{
+"g": "KIN1",
+"id": "YDR122W",
+"module_shift": -0.42881925412867383,
+"module_mean_sim": 0.7161916996286437,
+"n_strong": 303
+},
+{
+"g": "CLB3",
+"id": "YDL155W",
+"module_shift": -0.4274338649812001,
+"module_mean_sim": 0.5607710356399439,
+"n_strong": 311
+},
+{
+"g": "CRZ1",
+"id": "YNL027W",
+"module_shift": -0.4273773558288461,
+"module_mean_sim": 0.3308010817943672,
+"n_strong": 312
+},
+{
+"g": "DOT6",
+"id": "YER088C",
+"module_shift": -0.427325551775084,
+"module_mean_sim": 0.3786488982173461,
+"n_strong": 277
+},
+{
+"g": "KSP1",
+"id": "YHR082C",
+"module_shift": -0.4272742955053246,
+"module_mean_sim": 0.5561532263802035,
+"n_strong": 280
+},
+{
+"g": "PCL2",
+"id": "YDL127W",
+"module_shift": -0.42533210879187616,
+"module_mean_sim": 0.33074439190394755,
+"n_strong": 234
+},
+{
+"g": "DOC1",
+"id": "YGL240W",
+"module_shift": -0.42440327045119813,
+"module_mean_sim": 0.4084849229442438,
+"n_strong": 279
+},
+{
+"g": "HFI1",
+"id": "YPL254W",
+"module_shift": -0.42386723892330647,
+"module_mean_sim": 0.541790006104575,
+"n_strong": 325
+},
+{
+"g": "FKS3",
+"id": "YMR306W",
+"module_shift": -0.42223248490607423,
+"module_mean_sim": 0.3308824289429977,
+"n_strong": 307
+},
+{
+"g": "NFI1",
+"id": "YOR156C",
+"module_shift": -0.4220210630968235,
+"module_mean_sim": 0.515821211429885,
+"n_strong": 290
+},
+{
+"g": "TUP1",
+"id": "YCR084C",
+"module_shift": -0.41973401920004494,
+"module_mean_sim": 0.47664885128355067,
+"n_strong": 333
+},
+{
+"g": "UBP14",
+"id": "YBR058C",
+"module_shift": -0.41784073879530115,
+"module_mean_sim": 0.4742589178889013,
+"n_strong": 257
+},
+{
+"g": "EGD2",
+"id": "YHR193C",
+"module_shift": -0.417270393491616,
+"module_mean_sim": 0.42758848977290964,
+"n_strong": 267
+},
+{
+"g": "HDA1",
+"id": "YNL021W",
+"module_shift": -0.4164783642836582,
+"module_mean_sim": 0.5556103278846852,
+"n_strong": 263
+},
+{
+"g": "YNK1",
+"id": "YKL067W",
+"module_shift": -0.41614824521995625,
+"module_mean_sim": 0.6327642885870436,
+"n_strong": 289
+},
+{
+"g": "CGI121",
+"id": "YML036W",
+"module_shift": -0.41303666286089463,
+"module_mean_sim": 0.4285863870888235,
+"n_strong": 293
+},
+{
+"g": "RAI1",
+"id": "YGL246C",
+"module_shift": -0.4125174424068566,
+"module_mean_sim": 0.6687710372733341,
+"n_strong": 300
+},
+{
+"g": "YPK2",
+"id": "YMR104C",
+"module_shift": -0.4122808474802234,
+"module_mean_sim": 0.6584474892341596,
+"n_strong": 320
+},
+{
+"g": "RPL16A",
+"id": "YIL133C",
+"module_shift": -0.4122194873681027,
+"module_mean_sim": 0.5864828531675123,
+"n_strong": 350
+},
+{
+"g": "LCB5",
+"id": "YLR260W",
+"module_shift": -0.41003848852074587,
+"module_mean_sim": 0.5319702249832088,
+"n_strong": 284
+},
+{
+"g": "REX2",
+"id": "YLR059C",
+"module_shift": -0.40628463548894894,
+"module_mean_sim": 0.3856362884939874,
+"n_strong": 322
+},
+{
+"g": "MET10",
+"id": "YFR030W",
+"module_shift": -0.4062583505966801,
+"module_mean_sim": 0.47157555375571986,
+"n_strong": 307
+},
+{
+"g": "SIN4",
+"id": "YNL236W",
+"module_shift": -0.40416626917420867,
+"module_mean_sim": 0.4133697025982414,
+"n_strong": 258
+},
+{
+"g": "DNL4",
+"id": "YOR005C",
+"module_shift": -0.40205069154781137,
+"module_mean_sim": 0.5287280432295414,
+"n_strong": 301
+},
+{
+"g": "JNM1",
+"id": "YMR294W",
+"module_shift": -0.40154569221022796,
+"module_mean_sim": 0.47137128541721696,
+"n_strong": 280
+},
+{
+"g": "YIL014C-A",
+"id": "YIL014C-A",
+"module_shift": -0.4008563571394259,
+"module_mean_sim": 0.47657241508258663,
+"n_strong": 234
+},
+{
+"g": "LIN1",
+"id": "YHR156C",
+"module_shift": -0.3968066445553404,
+"module_mean_sim": 0.4248609249200085,
+"n_strong": 263
+},
+{
+"g": "BCK2",
+"id": "YER167W",
+"module_shift": -0.3961393527049656,
+"module_mean_sim": 0.3373024985897133,
+"n_strong": 298
+},
+{
+"g": "DCS2",
+"id": "YOR173W",
+"module_shift": -0.39138057442757884,
+"module_mean_sim": 0.8689136476365071,
+"n_strong": 274
+},
+{
+"g": "PUF2",
+"id": "YPR042C",
+"module_shift": -0.39100187474502707,
+"module_mean_sim": 0.416689101679956,
+"n_strong": 254
+},
+{
+"g": "BUL1",
+"id": "YMR275C",
+"module_shift": -0.3872569984000601,
+"module_mean_sim": 0.5218578990890792,
+"n_strong": 151
+},
+{
+"g": "CTF18",
+"id": "YMR078C",
+"module_shift": -0.385239443224838,
+"module_mean_sim": 0.4037694177049461,
+"n_strong": 303
+},
+{
+"g": "SGF11",
+"id": "YPL047W",
+"module_shift": -0.38513375241478964,
+"module_mean_sim": 0.45940725928638193,
+"n_strong": 311
+},
+{
+"g": "IES6",
+"id": "YEL044W",
+"module_shift": -0.38294718025632646,
+"module_mean_sim": 0.3392632454843444,
+"n_strong": 309
+},
+{
+"g": "OPY2",
+"id": "YPR075C",
+"module_shift": -0.37936302953949874,
+"module_mean_sim": 0.3835569184327687,
+"n_strong": 267
+},
+{
+"g": "PES4",
+"id": "YFR023W",
+"module_shift": -0.37911923967454586,
+"module_mean_sim": 0.6884563567016012,
+"n_strong": 306
+},
+{
+"g": "MED1",
+"id": "YPR070W",
+"module_shift": -0.3783835933294501,
+"module_mean_sim": 0.5118096617994694,
+"n_strong": 265
+},
+{
+"g": "HNT3",
+"id": "YOR258W",
+"module_shift": -0.37827938463610966,
+"module_mean_sim": 0.4302524096027803,
+"n_strong": 277
+},
+{
+"g": "NRG1",
+"id": "YDR043C",
+"module_shift": -0.3777644538346886,
+"module_mean_sim": 0.6103767395442296,
+"n_strong": 301
+},
+{
+"g": "MEI4",
+"id": "YER044C-A",
+"module_shift": -0.37459969759066986,
+"module_mean_sim": 0.3878654888112727,
+"n_strong": 271
+},
+{
+"g": "LOS1",
+"id": "YKL205W",
+"module_shift": -0.37457482198341857,
+"module_mean_sim": 0.6184999844730481,
+"n_strong": 251
+},
+{
+"g": "MEK1",
+"id": "YOR351C",
+"module_shift": -0.3726058639580507,
+"module_mean_sim": 0.24971890074189462,
+"n_strong": 282
+},
+{
+"g": "NUP170",
+"id": "YBL079W",
+"module_shift": -0.3697493933799777,
+"module_mean_sim": 0.5704444097130974,
+"n_strong": 216
+},
+{
+"g": "SKI2",
+"id": "YLR398C",
+"module_shift": -0.3685063368726449,
+"module_mean_sim": 0.45784621679729215,
+"n_strong": 313
+},
+{
+"g": "NUP60",
+"id": "YAR002W",
+"module_shift": -0.3676450698074072,
+"module_mean_sim": 0.32133936043093764,
+"n_strong": 291
+},
+{
+"g": "TOF2",
+"id": "YKR010C",
+"module_shift": -0.36725477230662823,
+"module_mean_sim": 0.3948205444028369,
+"n_strong": 297
+},
+{
+"g": "HDA3",
+"id": "YPR179C",
+"module_shift": -0.3662407604707992,
+"module_mean_sim": 0.39808590143647943,
+"n_strong": 269
+},
+{
+"g": "AIR1",
+"id": "YIL079C",
+"module_shift": -0.3634093873395239,
+"module_mean_sim": 0.7330407169366626,
+"n_strong": 285
+},
+{
+"g": "BFA1",
+"id": "YJR053W",
+"module_shift": -0.362074203298413,
+"module_mean_sim": 0.5447816722142135,
+"n_strong": 280
+},
+{
+"g": "FAA4",
+"id": "YMR246W",
+"module_shift": -0.3614324735838814,
+"module_mean_sim": 0.5304061422411391,
+"n_strong": 269
+},
+{
+"g": "SPG5",
+"id": "YMR191W",
+"module_shift": -0.3594975654001148,
+"module_mean_sim": 0.5978050239144488,
+"n_strong": 275
+},
+{
+"g": "CHM7",
+"id": "YJL049W",
+"module_shift": -0.35811430277562567,
+"module_mean_sim": 0.4219174146881578,
+"n_strong": 314
+},
+{
+"g": "CUP2",
+"id": "YGL166W",
+"module_shift": -0.357915480924939,
+"module_mean_sim": 0.547544551903195,
+"n_strong": 267
+},
+{
+"g": "MPP6",
+"id": "YNR024W",
+"module_shift": -0.35789492237106674,
+"module_mean_sim": 0.6876145302304434,
+"n_strong": 243
+},
+{
+"g": "UBC6",
+"id": "YER100W",
+"module_shift": -0.35692207892724304,
+"module_mean_sim": 0.4225411678130017,
+"n_strong": 240
+},
+{
+"g": "RAD28",
+"id": "YDR030C",
+"module_shift": -0.3546924252545771,
+"module_mean_sim": 0.34323110702458015,
+"n_strong": 296
+},
+{
+"g": "REC8",
+"id": "YPR007C",
+"module_shift": -0.35314842108113464,
+"module_mean_sim": 0.5899898051091776,
+"n_strong": 332
+},
+{
+"g": "PIB1",
+"id": "YDR313C",
+"module_shift": -0.3509680977086654,
+"module_mean_sim": 0.6753001666671669,
+"n_strong": 302
+},
+{
+"g": "TCO89",
+"id": "YPL180W",
+"module_shift": -0.3509400453858501,
+"module_mean_sim": 0.31697104855787134,
+"n_strong": 282
+},
+{
+"g": "RTG1",
+"id": "YOL067C",
+"module_shift": -0.3504413051545734,
+"module_mean_sim": 0.6673139220872534,
+"n_strong": 175
+},
+{
+"g": "CSS3",
+"id": "YOL159C",
+"module_shift": -0.34962778682083173,
+"module_mean_sim": 0.4431682553968367,
+"n_strong": 329
+},
+{
+"g": "IRA1",
+"id": "YBR140C",
+"module_shift": -0.3495917850678436,
+"module_mean_sim": 0.5263742275915494,
+"n_strong": 317
+},
+{
+"g": "SPT21",
+"id": "YMR179W",
+"module_shift": -0.34952323792220896,
+"module_mean_sim": 0.408295828831984,
+"n_strong": 284
+},
+{
+"g": "CTF4",
+"id": "YPR135W",
+"module_shift": -0.34922024025338827,
+"module_mean_sim": 0.35342110796494547,
+"n_strong": 319
+},
+{
+"g": "ESC8",
+"id": "YOL017W",
+"module_shift": -0.3471442136415206,
+"module_mean_sim": 0.3751175091863552,
+"n_strong": 259
+},
+{
+"g": "LIF1",
+"id": "YGL090W",
+"module_shift": -0.347062102606945,
+"module_mean_sim": 0.4735131782846236,
+"n_strong": 329
+},
+{
+"g": "COQ8",
+"id": "YGL119W",
+"module_shift": -0.3467679746566041,
+"module_mean_sim": 0.3943913887757031,
+"n_strong": 307
+},
+{
+"g": "REX4",
+"id": "YOL080C",
+"module_shift": -0.34203460659322243,
+"module_mean_sim": 0.826393420348652,
+"n_strong": 273
+},
+{
+"g": "IES3",
+"id": "YLR052W",
+"module_shift": -0.34079946059576516,
+"module_mean_sim": 0.41379589552825224,
+"n_strong": 281
+},
+{
+"g": "MUS81",
+"id": "YDR386W",
+"module_shift": -0.3350953099642424,
+"module_mean_sim": 0.41201389575360603,
+"n_strong": 176
+},
+{
+"g": "UBP10",
+"id": "YNL186W",
+"module_shift": -0.3348291172200309,
+"module_mean_sim": 0.6406297404151732,
+"n_strong": 327
+},
+{
+"g": "EAF7",
+"id": "YNL136W",
+"module_shift": -0.33453774252460844,
+"module_mean_sim": 0.3430297402365958,
+"n_strong": 257
+},
+{
+"g": "RCK1",
+"id": "YGL158W",
+"module_shift": -0.33247425067401304,
+"module_mean_sim": 0.5675468263554195,
+"n_strong": 295
+},
+{
+"g": "ALY1",
+"id": "YKR021W",
+"module_shift": -0.3298554787869898,
+"module_mean_sim": 0.37801188411113307,
+"n_strong": 297
+},
+{
+"g": "PKP1",
+"id": "YIL042C",
+"module_shift": -0.3279632331016817,
+"module_mean_sim": 0.5944108996322932,
+"n_strong": 289
+},
+{
+"g": "PEX2",
+"id": "YJL210W",
+"module_shift": -0.32577456765590224,
+"module_mean_sim": 0.3682577683030556,
+"n_strong": 186
+},
+{
+"g": "SNF11",
+"id": "YDR073W",
+"module_shift": -0.3255559203235082,
+"module_mean_sim": 0.3773323378012055,
+"n_strong": 252
+},
+{
+"g": "SIP4",
+"id": "YJL089W",
+"module_shift": -0.3243348270098685,
+"module_mean_sim": 0.5148962543610272,
+"n_strong": 260
+},
+{
+"g": "ETL1",
+"id": "YPL199C",
+"module_shift": -0.32137058842437494,
+"module_mean_sim": 0.38404124120515964,
+"n_strong": 311
+},
+{
+"g": "YKL222C",
+"id": "YKL222C",
+"module_shift": -0.32067869612911576,
+"module_mean_sim": 0.4634800919747439,
+"n_strong": 285
+},
+{
+"g": "MAL33",
+"id": "YBR297W",
+"module_shift": -0.31787264290684264,
+"module_mean_sim": 0.567645840822124,
+"n_strong": 337
+},
+{
+"g": "NKP2",
+"id": "YLR315W",
+"module_shift": -0.3164556064492231,
+"module_mean_sim": 0.37576125778135483,
+"n_strong": 304
+},
+{
+"g": "HMT1",
+"id": "YBR034C",
+"module_shift": -0.31556645881038653,
+"module_mean_sim": 0.6799377071958019,
+"n_strong": 292
+},
+{
+"g": "PTK1",
+"id": "YKL198C",
+"module_shift": -0.31511131723791963,
+"module_mean_sim": 0.47458668812849664,
+"n_strong": 292
+},
+{
+"g": "TOS4",
+"id": "YLR183C",
+"module_shift": -0.3144350878735971,
+"module_mean_sim": 0.4347267469155787,
+"n_strong": 296
+},
+{
+"g": "ULA1",
+"id": "YPL003W",
+"module_shift": -0.31344927224979324,
+"module_mean_sim": 0.6610146892521723,
+"n_strong": 300
+},
+{
+"g": "PMD1",
+"id": "YER132C",
+"module_shift": -0.31129096312874593,
+"module_mean_sim": 0.48856686837815905,
+"n_strong": 295
+},
+{
+"g": "CRF1",
+"id": "YDR223W",
+"module_shift": -0.31036723681495954,
+"module_mean_sim": 0.46848081023456234,
+"n_strong": 302
+},
+{
+"g": "SLX1",
+"id": "YBR228W",
+"module_shift": -0.30993359385403346,
+"module_mean_sim": 0.5117506286429908,
+"n_strong": 297
+},
+{
+"g": "ARP5",
+"id": "YNL059C",
+"module_shift": -0.3089944913292728,
+"module_mean_sim": 0.40934452759122,
+"n_strong": 290
+},
+{
+"g": "CLU1",
+"id": "YMR012W",
+"module_shift": -0.3080556945079823,
+"module_mean_sim": 0.44911526346445446,
+"n_strong": 272
+},
+{
+"g": "PTP3",
+"id": "YER075C",
+"module_shift": -0.30804166648911047,
+"module_mean_sim": 0.38675535934859967,
+"n_strong": 295
+},
+{
+"g": "FPR4",
+"id": "YLR449W",
+"module_shift": -0.3070517364022052,
+"module_mean_sim": 0.6729869658399613,
+"n_strong": 300
+},
+{
+"g": "KIP2",
+"id": "YPL155C",
+"module_shift": -0.30486787312844993,
+"module_mean_sim": 0.3753801057603632,
+"n_strong": 322
+},
+{
+"g": "EDS1",
+"id": "YBR033W",
+"module_shift": -0.30483843503236585,
+"module_mean_sim": 0.6928828420431781,
+"n_strong": 291
+},
+{
+"g": "ISR1",
+"id": "YPR106W",
+"module_shift": -0.3044303717643675,
+"module_mean_sim": 0.38844420011501346,
+"n_strong": 289
+},
+{
+"g": "CSM3",
+"id": "YMR048W",
+"module_shift": -0.30392037542541317,
+"module_mean_sim": 0.34598626841025765,
+"n_strong": 281
+},
+{
+"g": "TPK3",
+"id": "YKL166C",
+"module_shift": -0.3035313336765209,
+"module_mean_sim": 0.5607655228561002,
+"n_strong": 297
+},
+{
+"g": "YRA2",
+"id": "YKL214C",
+"module_shift": -0.30342433610636843,
+"module_mean_sim": 0.4901460940133736,
+"n_strong": 335
+},
+{
+"g": "SOH1",
+"id": "YGL127C",
+"module_shift": -0.30135253789528016,
+"module_mean_sim": 0.4064813908625177,
+"n_strong": 286
+},
+{
+"g": "GGA2",
+"id": "YHR108W",
+"module_shift": -0.3003928629137238,
+"module_mean_sim": 0.46872534076953315,
+"n_strong": 169
+},
+{
+"g": "ATG32",
+"id": "YIL146C",
+"module_shift": -0.2991704034952918,
+"module_mean_sim": 0.5033430311389517,
+"n_strong": 212
+},
+{
+"g": "HTL1",
+"id": "YCR020W-B",
+"module_shift": -0.2990044588826096,
+"module_mean_sim": 0.5142733984263343,
+"n_strong": 305
+},
+{
+"g": "RRP8",
+"id": "YDR083W",
+"module_shift": -0.2978510425308152,
+"module_mean_sim": 0.757558520891427,
+"n_strong": 275
+},
+{
+"g": "RCY1",
+"id": "YJL204C",
+"module_shift": -0.29704185288391677,
+"module_mean_sim": 0.42340407399821894,
+"n_strong": 290
+},
+{
+"g": "CMR3",
+"id": "YPR013C",
+"module_shift": -0.2970408224153067,
+"module_mean_sim": 0.482632826260064,
+"n_strong": 271
+},
+{
+"g": "PFK26",
+"id": "YIL107C",
+"module_shift": -0.2970069891248531,
+"module_mean_sim": 0.7419387527252682,
+"n_strong": 297
+},
+{
+"g": "SAC3",
+"id": "YDR159W",
+"module_shift": -0.29664087915749554,
+"module_mean_sim": 0.5022846969428381,
+"n_strong": 294
+},
+{
+"g": "PAN3",
+"id": "YKL025C",
+"module_shift": -0.29490769211560736,
+"module_mean_sim": 0.474405430990706,
+"n_strong": 290
+},
+{
+"g": "KSS1",
+"id": "YGR040W",
+"module_shift": -0.29471641254664643,
+"module_mean_sim": 0.43406714510278005,
+"n_strong": 367
+},
+{
+"g": "KIN2",
+"id": "YLR096W",
+"module_shift": -0.29202155062456997,
+"module_mean_sim": 0.413119666535294,
+"n_strong": 286
+},
+{
+"g": "PRM5",
+"id": "YIL117C",
+"module_shift": -0.29088192055108125,
+"module_mean_sim": 0.5840422602263987,
+"n_strong": 274
+},
+{
+"g": "SKY1",
+"id": "YMR216C",
+"module_shift": -0.2907442864117695,
+"module_mean_sim": 0.42965512554818924,
+"n_strong": 301
+},
+{
+"g": "IXR1",
+"id": "YKL032C",
+"module_shift": -0.2890610274697547,
+"module_mean_sim": 0.5007160876234361,
+"n_strong": 258
+},
+{
+"g": "NUP157",
+"id": "YER105C",
+"module_shift": -0.28753437090593725,
+"module_mean_sim": 0.5287497572542662,
+"n_strong": 192
+},
+{
+"g": "YLR278C",
+"id": "YLR278C",
+"module_shift": -0.28709104570694094,
+"module_mean_sim": 0.3296752893771473,
+"n_strong": 283
+},
+{
+"g": "MAF1",
+"id": "YDR005C",
+"module_shift": -0.286689669941811,
+"module_mean_sim": 0.41856809847232834,
+"n_strong": 328
+},
+{
+"g": "YBR062C",
+"id": "YBR062C",
+"module_shift": -0.2854099068523355,
+"module_mean_sim": 0.49389261239847093,
+"n_strong": 349
+},
+{
+"g": "MSL1",
+"id": "YIR009W",
+"module_shift": -0.2854092153221353,
+"module_mean_sim": 0.4457872065361728,
+"n_strong": 274
+},
+{
+"g": "BUD20",
+"id": "YLR074C",
+"module_shift": -0.2820976894350912,
+"module_mean_sim": 0.6859604950963704,
+"n_strong": 288
+},
+{
+"g": "TIP41",
+"id": "YPR040W",
+"module_shift": -0.28208315149366864,
+"module_mean_sim": 0.5076991241738933,
+"n_strong": 305
+},
+{
+"g": "REC107",
+"id": "YJR021C",
+"module_shift": -0.281430163466629,
+"module_mean_sim": 0.5333533695453022,
+"n_strong": 295
+},
+{
+"g": "MCM22",
+"id": "YJR135C",
+"module_shift": -0.28114379372390647,
+"module_mean_sim": 0.4596947357088893,
+"n_strong": 203
+},
+{
+"g": "ITC1",
+"id": "YGL133W",
+"module_shift": -0.27795090137378514,
+"module_mean_sim": 0.41702768449174477,
+"n_strong": 236
+},
+{
+"g": "YKU80",
+"id": "YMR106C",
+"module_shift": -0.2773984204965531,
+"module_mean_sim": 0.36582888272078334,
+"n_strong": 280
+},
+{
+"g": "RNP1",
+"id": "YLL046C",
+"module_shift": -0.27703856448584974,
+"module_mean_sim": 0.4656686286778588,
+"n_strong": 229
+},
+{
+"g": "INP52",
+"id": "YNL106C",
+"module_shift": -0.2760772788893463,
+"module_mean_sim": 0.27572087527835576,
+"n_strong": 286
+},
+{
+"g": "CSR2",
+"id": "YPR030W",
+"module_shift": -0.2739820734755476,
+"module_mean_sim": 0.6493776069046905,
+"n_strong": 312
+},
+{
+"g": "HOP1",
+"id": "YIL072W",
+"module_shift": -0.2713100204006837,
+"module_mean_sim": 0.5039179341756876,
+"n_strong": 316
+},
+{
+"g": "GZF3",
+"id": "YJL110C",
+"module_shift": -0.26892340260512737,
+"module_mean_sim": 0.473238245928366,
+"n_strong": 209
+},
+{
+"g": "JEM1",
+"id": "YJL073W",
+"module_shift": -0.26592820692913993,
+"module_mean_sim": 0.4065591800348849,
+"n_strong": 285
+},
+{
+"g": "TOP3",
+"id": "YLR234W",
+"module_shift": -0.2655683981949474,
+"module_mean_sim": 0.44951017240894614,
+"n_strong": 213
+},
+{
+"g": "SIW14",
+"id": "YNL032W",
+"module_shift": -0.2646889748665676,
+"module_mean_sim": 0.4109715886518751,
+"n_strong": 269
+},
+{
+"g": "MFB1",
+"id": "YDR219C",
+"module_shift": -0.26407003173420945,
+"module_mean_sim": 0.4400437475375064,
+"n_strong": 276
+},
+{
+"g": "POG1",
+"id": "YIL122W",
+"module_shift": -0.26373087883223795,
+"module_mean_sim": 0.4053231524919929,
+"n_strong": 192
+},
+{
+"g": "VAC8",
+"id": "YEL013W",
+"module_shift": -0.2618217792398646,
+"module_mean_sim": 0.5113020147645799,
+"n_strong": 267
+},
+{
+"g": "MMS22",
+"id": "YLR320W",
+"module_shift": -0.2614225788235935,
+"module_mean_sim": 0.3699303112816438,
+"n_strong": 315
+},
+{
+"g": "RAD30",
+"id": "YDR419W",
+"module_shift": -0.2601985196304551,
+"module_mean_sim": 0.4253176893519305,
+"n_strong": 281
+},
+{
+"g": "MAD1",
+"id": "YGL086W",
+"module_shift": -0.2599964993971709,
+"module_mean_sim": 0.41253082592368573,
+"n_strong": 297
+},
+{
+"g": "PEP3",
+"id": "YLR148W",
+"module_shift": -0.2596746568995208,
+"module_mean_sim": 0.37439777428495363,
+"n_strong": 266
+},
+{
+"g": "BRO1",
+"id": "YPL084W",
+"module_shift": -0.259189154540004,
+"module_mean_sim": 0.38488975184978863,
+"n_strong": 255
+},
+{
+"g": "REV3",
+"id": "YPL167C",
+"module_shift": -0.2591370814146365,
+"module_mean_sim": 0.4737081572302745,
+"n_strong": 220
+},
+{
+"g": "IRA2",
+"id": "YOL081W",
+"module_shift": -0.2567545274231086,
+"module_mean_sim": 0.48634732547135817,
+"n_strong": 364
+},
+{
+"g": "CSI1",
+"id": "YMR025W",
+"module_shift": -0.2560661765012101,
+"module_mean_sim": 0.45605305690458203,
+"n_strong": 305
+},
+{
+"g": "RAD6",
+"id": "YGL058W",
+"module_shift": -0.25563474054993557,
+"module_mean_sim": 0.4284589171617782,
+"n_strong": 295
+},
+{
+"g": "VPS75",
+"id": "YNL246W",
+"module_shift": -0.2542057096983342,
+"module_mean_sim": 0.46719530800606224,
+"n_strong": 310
+},
+{
+"g": "VPS25",
+"id": "YJR102C",
+"module_shift": -0.25323347992485196,
+"module_mean_sim": 0.3202088705709217,
+"n_strong": 214
+},
+{
+"g": "ADA2",
+"id": "YDR448W",
+"module_shift": -0.25184297314086096,
+"module_mean_sim": 0.3597616927079323,
+"n_strong": 303
+},
+{
+"g": "SMI1",
+"id": "YGR229C",
+"module_shift": -0.2507102129754092,
+"module_mean_sim": 0.33911450473594806,
+"n_strong": 242
+},
+{
+"g": "PPQ1",
+"id": "YPL179W",
+"module_shift": -0.2501826396779322,
+"module_mean_sim": 0.44126273372083824,
+"n_strong": 304
+},
+{
+"g": "ARO3",
+"id": "YDR035W",
+"module_shift": -0.24933215682257068,
+"module_mean_sim": 0.42915742984048516,
+"n_strong": 282
+},
+{
+"g": "WSS1",
+"id": "YHR134W",
+"module_shift": -0.24900608788458073,
+"module_mean_sim": 0.4988043244794872,
+"n_strong": 206
+},
+{
+"g": "OAF1",
+"id": "YAL051W",
+"module_shift": -0.24689789798704007,
+"module_mean_sim": 0.3686635861301301,
+"n_strong": 246
+},
+{
+"g": "CAF120",
+"id": "YNL278W",
+"module_shift": -0.24670570846052056,
+"module_mean_sim": 0.388261015946605,
+"n_strong": 311
+},
+{
+"g": "SWD1",
+"id": "YAR003W",
+"module_shift": -0.24660508151641458,
+"module_mean_sim": 0.46919352869129516,
+"n_strong": 298
+},
+{
+"g": "SAM4",
+"id": "YPL273W",
+"module_shift": -0.24537525087067263,
+"module_mean_sim": 0.5674969025882766,
+"n_strong": 249
+},
+{
+"g": "AIM39",
+"id": "YOL053W",
+"module_shift": -0.24503586877706304,
+"module_mean_sim": 0.49575528776847244,
+"n_strong": 281
+},
+{
+"g": "MUB1",
+"id": "YMR100W",
+"module_shift": -0.24481554494382238,
+"module_mean_sim": 0.3976074821217471,
+"n_strong": 290
+},
+{
+"g": "EAF5",
+"id": "YEL018W",
+"module_shift": -0.24480947334107075,
+"module_mean_sim": 0.5251299006673772,
+"n_strong": 298
+},
+{
+"g": "RAD1",
+"id": "YPL022W",
+"module_shift": -0.2443286303449196,
+"module_mean_sim": 0.44328718912201576,
+"n_strong": 277
+},
+{
+"g": "GAT2",
+"id": "YMR136W",
+"module_shift": -0.24427297510808343,
+"module_mean_sim": 0.5800795827480828,
+"n_strong": 248
+},
+{
+"g": "KAR3",
+"id": "YPR141C",
+"module_shift": -0.24223875220843535,
+"module_mean_sim": 0.43420869759137487,
+"n_strong": 195
+},
+{
+"g": "ERT1",
+"id": "YBR239C",
+"module_shift": -0.24168899392046603,
+"module_mean_sim": 0.4273729776136178,
+"n_strong": 251
+},
+{
+"g": "HTB2",
+"id": "YBL002W",
+"module_shift": -0.23841817862995926,
+"module_mean_sim": 0.4066762398454967,
+"n_strong": 291
+},
+{
+"g": "YPR015C",
+"id": "YPR015C",
+"module_shift": -0.23671255485556725,
+"module_mean_sim": 0.38752183630839965,
+"n_strong": 290
+},
+{
+"g": "GEP3",
+"id": "YOR205C",
+"module_shift": -0.23508088356184592,
+"module_mean_sim": 0.3667617037566657,
+"n_strong": 322
+},
+{
+"g": "GRX4",
+"id": "YER174C",
+"module_shift": -0.23485304387355224,
+"module_mean_sim": 0.3504988378988142,
+"n_strong": 300
+},
+{
+"g": "NMD2",
+"id": "YHR077C",
+"module_shift": -0.23331028739403975,
+"module_mean_sim": 0.3894076762388397,
+"n_strong": 398
+},
+{
+"g": "PUT3",
+"id": "YKL015W",
+"module_shift": -0.2326359432577235,
+"module_mean_sim": 0.391692000918426,
+"n_strong": 290
+},
+{
+"g": "TPA1",
+"id": "YER049W",
+"module_shift": -0.23220345858807964,
+"module_mean_sim": 0.74405711356682,
+"n_strong": 309
+},
+{
+"g": "MDM30",
+"id": "YLR368W",
+"module_shift": -0.2320953982307144,
+"module_mean_sim": 0.34077661299406165,
+"n_strong": 262
+},
+{
+"g": "ATG1",
+"id": "YGL180W",
+"module_shift": -0.23184798871748383,
+"module_mean_sim": 0.5575254668796026,
+"n_strong": 311
+},
+{
+"g": "UBP2",
+"id": "YOR124C",
+"module_shift": -0.23159399658405516,
+"module_mean_sim": 0.4589167400524602,
+"n_strong": 294
+},
+{
+"g": "SDD4",
+"id": "YPR022C",
+"module_shift": -0.2271905135161427,
+"module_mean_sim": 0.41144108437333243,
+"n_strong": 274
+},
+{
+"g": "ATG27",
+"id": "YJL178C",
+"module_shift": -0.22680376661829535,
+"module_mean_sim": 0.40536345261935475,
+"n_strong": 320
+},
+{
+"g": "PML39",
+"id": "YML107C",
+"module_shift": -0.2263748577967169,
+"module_mean_sim": 0.4450748268740754,
+"n_strong": 317
+},
+{
+"g": "FAR1",
+"id": "YJL157C",
+"module_shift": -0.2234935524239395,
+"module_mean_sim": 0.5217266196745709,
+"n_strong": 336
+},
+{
+"g": "LEE1",
+"id": "YPL054W",
+"module_shift": -0.22102563160387875,
+"module_mean_sim": 0.44650871299056355,
+"n_strong": 327
+},
+{
+"g": "SET5",
+"id": "YHR207C",
+"module_shift": -0.2190827208619681,
+"module_mean_sim": 0.3470860407390128,
+"n_strong": 239
+},
+{
+"g": "MRT4",
+"id": "YKL009W",
+"module_shift": -0.21538269495153578,
+"module_mean_sim": 0.8056436323899456,
+"n_strong": 269
+},
+{
+"g": "DAK1",
+"id": "YML070W",
+"module_shift": -0.21427264372099886,
+"module_mean_sim": 0.7142396503123523,
+"n_strong": 211
+},
+{
+"g": "MAD2",
+"id": "YJL030W",
+"module_shift": -0.21377503251615346,
+"module_mean_sim": 0.42685265376154624,
+"n_strong": 313
+},
+{
+"g": "BRE5",
+"id": "YNR051C",
+"module_shift": -0.2114250293417833,
+"module_mean_sim": 0.3366690927155532,
+"n_strong": 292
+},
+{
+"g": "NUP42",
+"id": "YDR192C",
+"module_shift": -0.21139468803183134,
+"module_mean_sim": 0.35512690048851275,
+"n_strong": 309
+},
+{
+"g": "GCN4",
+"id": "YEL009C",
+"module_shift": -0.2110193503554407,
+"module_mean_sim": 0.3872380278886547,
+"n_strong": 285
+},
+{
+"g": "GMC2",
+"id": "YLR445W",
+"module_shift": -0.20936846221862915,
+"module_mean_sim": 0.36739844457899884,
+"n_strong": 294
+},
+{
+"g": "SSN2",
+"id": "YDR443C",
+"module_shift": -0.20807972653753598,
+"module_mean_sim": 0.4215730518017823,
+"n_strong": 258
+},
+{
+"g": "STE7",
+"id": "YDL159W",
+"module_shift": -0.20741933413096655,
+"module_mean_sim": 0.35687021335942115,
+"n_strong": 124
+},
+{
+"g": "SRC1",
+"id": "YML034W",
+"module_shift": -0.2060731667381861,
+"module_mean_sim": 0.5222825912767155,
+"n_strong": 266
+},
+{
+"g": "RTG2",
+"id": "YGL252C",
+"module_shift": -0.2054781082068789,
+"module_mean_sim": 0.3478920938833941,
+"n_strong": 188
+},
+{
+"g": "HCS1",
+"id": "YKL017C",
+"module_shift": -0.20326358021648075,
+"module_mean_sim": 0.3594550375267649,
+"n_strong": 252
+},
+{
+"g": "PIG1",
+"id": "YLR273C",
+"module_shift": -0.20253775878408828,
+"module_mean_sim": 0.4050272522321686,
+"n_strong": 308
+},
+{
+"g": "UME1",
+"id": "YPL139C",
+"module_shift": -0.20201185774391778,
+"module_mean_sim": 0.4713119073645424,
+"n_strong": 268
+},
+{
+"g": "SWT21",
+"id": "YNL187W",
+"module_shift": -0.2019798356204478,
+"module_mean_sim": 0.4925711310333581,
+"n_strong": 294
+},
+{
+"g": "RLF2",
+"id": "YPR018W",
+"module_shift": -0.20151239159043213,
+"module_mean_sim": 0.40919655715384956,
+"n_strong": 262
+},
+{
+"g": "ECM5",
+"id": "YMR176W",
+"module_shift": -0.19889252299636073,
+"module_mean_sim": 0.367683333817912,
+"n_strong": 293
+},
+{
+"g": "ARK1",
+"id": "YNL020C",
+"module_shift": -0.19756522475263472,
+"module_mean_sim": 0.4480839106560217,
+"n_strong": 311
+},
+{
+"g": "NGL3",
+"id": "YML118W",
+"module_shift": -0.19556486007793147,
+"module_mean_sim": 0.584203939500219,
+"n_strong": 323
+},
+{
+"g": "MFT1",
+"id": "YML062C",
+"module_shift": -0.1953538438545814,
+"module_mean_sim": 0.4889957423516993,
+"n_strong": 286
+},
+{
+"g": "CTF3",
+"id": "YLR381W",
+"module_shift": -0.1953248619250304,
+"module_mean_sim": 0.4296081091109084,
+"n_strong": 244
+},
+{
+"g": "SWH1",
+"id": "YAR042W",
+"module_shift": -0.19445613125222425,
+"module_mean_sim": 0.33641933170550425,
+"n_strong": 304
+},
+{
+"g": "DST1",
+"id": "YGL043W",
+"module_shift": -0.1940521581752182,
+"module_mean_sim": 0.4117938838052941,
+"n_strong": 304
+},
+{
+"g": "NRP1",
+"id": "YDL167C",
+"module_shift": -0.19398858014792306,
+"module_mean_sim": 0.8117896110461558,
+"n_strong": 292
+},
+{
+"g": "YBL028C",
+"id": "YBL028C",
+"module_shift": -0.19394589851485142,
+"module_mean_sim": 0.6030491533763965,
+"n_strong": 238
+},
+{
+"g": "OSH2",
+"id": "YDL019C",
+"module_shift": -0.19372671125243923,
+"module_mean_sim": 0.4559176049392496,
+"n_strong": 323
+},
+{
+"g": "UPC2",
+"id": "YDR213W",
+"module_shift": -0.19274046292900343,
+"module_mean_sim": 0.32166941816312794,
+"n_strong": 312
+},
+{
+"g": "RPS21A",
+"id": "YKR057W",
+"module_shift": -0.19268736170553089,
+"module_mean_sim": 0.4652972129536142,
+"n_strong": 308
+},
+{
+"g": "KTI12",
+"id": "YKL110C",
+"module_shift": -0.19039346687418565,
+"module_mean_sim": 0.5634506189560232,
+"n_strong": 279
+},
+{
+"g": "TFB5",
+"id": "YDR079C-A",
+"module_shift": -0.18801722570775858,
+"module_mean_sim": 0.3739938488581065,
+"n_strong": 301
+},
+{
+"g": "RAD27",
+"id": "YKL113C",
+"module_shift": -0.18768971592479783,
+"module_mean_sim": 0.37862473353797027,
+"n_strong": 289
+},
+{
+"g": "IRC25",
+"id": "YLR021W",
+"module_shift": -0.1871573404967494,
+"module_mean_sim": 0.4820029909404969,
+"n_strong": 315
+},
+{
+"g": "YJL206C",
+"id": "YJL206C",
+"module_shift": -0.1870706424990241,
+"module_mean_sim": 0.40628112867886373,
+"n_strong": 210
+},
+{
+"g": "DEP1",
+"id": "YAL013W",
+"module_shift": -0.18689032920425608,
+"module_mean_sim": 0.4892093386924719,
+"n_strong": 292
+},
+{
+"g": "DIN7",
+"id": "YDR263C",
+"module_shift": -0.18605859032256397,
+"module_mean_sim": 0.27695819052031995,
+"n_strong": 298
+},
+{
+"g": "HHF1",
+"id": "YBR009C",
+"module_shift": -0.1860445805497285,
+"module_mean_sim": 0.4468215147757747,
+"n_strong": 239
+},
+{
+"g": "SEF1",
+"id": "YBL066C",
+"module_shift": -0.18461735446954478,
+"module_mean_sim": 0.2597189629305841,
+"n_strong": 223
+},
+{
+"g": "PET112",
+"id": "YBL080C",
+"module_shift": -0.18366170773728901,
+"module_mean_sim": 0.5679542292122175,
+"n_strong": 234
+},
+{
+"g": "VPS1",
+"id": "YKR001C",
+"module_shift": -0.18278161025169437,
+"module_mean_sim": 0.46446951754056676,
+"n_strong": 294
+},
+{
+"g": "DAL82",
+"id": "YNL314W",
+"module_shift": -0.18277595193515964,
+"module_mean_sim": 0.4064881740231228,
+"n_strong": 241
+},
+{
+"g": "TEA1",
+"id": "YOR337W",
+"module_shift": -0.18106176350215814,
+"module_mean_sim": 0.5704725022461408,
+"n_strong": 319
+},
+{
+"g": "IRS4",
+"id": "YKR019C",
+"module_shift": -0.1801684162886102,
+"module_mean_sim": 0.37391973180249866,
+"n_strong": 242
+},
+{
+"g": "HIR3",
+"id": "YJR140C",
+"module_shift": -0.1799171758674361,
+"module_mean_sim": 0.43418731987915243,
+"n_strong": 259
+},
+{
+"g": "HXK2",
+"id": "YGL253W",
+"module_shift": -0.1788729830643765,
+"module_mean_sim": 0.3791974461302331,
+"n_strong": 274
+},
+{
+"g": "HEL1",
+"id": "YKR017C",
+"module_shift": -0.17853306689533072,
+"module_mean_sim": 0.3186899466513759,
+"n_strong": 326
+},
+{
+"g": "SSK2",
+"id": "YNR031C",
+"module_shift": -0.1762055908887115,
+"module_mean_sim": 0.396426038616968,
+"n_strong": 249
+},
+{
+"g": "STE20",
+"id": "YHL007C",
+"module_shift": -0.1756972205862889,
+"module_mean_sim": 0.5385368500918923,
+"n_strong": 149
+},
+{
+"g": "STE11",
+"id": "YLR362W",
+"module_shift": -0.1721954272824453,
+"module_mean_sim": 0.36384439979154315,
+"n_strong": 128
+},
+{
+"g": "GBP2",
+"id": "YCL011C",
+"module_shift": -0.17094290435250614,
+"module_mean_sim": 0.4391721155553856,
+"n_strong": 290
+},
+{
+"g": "TDA1",
+"id": "YMR291W",
+"module_shift": -0.1702969889325044,
+"module_mean_sim": 0.5426538296854936,
+"n_strong": 288
+},
+{
+"g": "RTT107",
+"id": "YHR154W",
+"module_shift": -0.16891673199010973,
+"module_mean_sim": 0.44608825828216664,
+"n_strong": 281
+},
+{
+"g": "CTK1",
+"id": "YKL139W",
+"module_shift": -0.16848026649291806,
+"module_mean_sim": 0.4024263959643167,
+"n_strong": 337
+},
+{
+"g": "TGS1",
+"id": "YPL157W",
+"module_shift": -0.1659175293857972,
+"module_mean_sim": 0.5998260363285737,
+"n_strong": 321
+},
+{
+"g": "MMS4",
+"id": "YBR098W",
+"module_shift": -0.1657834069973025,
+"module_mean_sim": 0.4388820886004195,
+"n_strong": 214
+},
+{
+"g": "ELG1",
+"id": "YOR144C",
+"module_shift": -0.16222241239425528,
+"module_mean_sim": 0.4692911003111645,
+"n_strong": 236
+},
+{
+"g": "CTF8",
+"id": "YHR191C",
+"module_shift": -0.16117571314175808,
+"module_mean_sim": 0.4685245284273961,
+"n_strong": 261
+},
+{
+"g": "PUB1",
+"id": "YNL016W",
+"module_shift": -0.15942676569223155,
+"module_mean_sim": 0.5124293889215208,
+"n_strong": 283
+},
+{
+"g": "RAD57",
+"id": "YDR004W",
+"module_shift": -0.15679521986886752,
+"module_mean_sim": 0.47696699825985933,
+"n_strong": 294
+},
+{
+"g": "LSM12",
+"id": "YHR121W",
+"module_shift": -0.15669981633775032,
+"module_mean_sim": 0.40905292865054127,
+"n_strong": 198
+},
+{
+"g": "ACA1",
+"id": "YER045C",
+"module_shift": -0.15601841786873313,
+"module_mean_sim": 0.48925488231419645,
+"n_strong": 306
+},
+{
+"g": "NUP100",
+"id": "YKL068W",
+"module_shift": -0.15374374673193028,
+"module_mean_sim": 0.5255047732269711,
+"n_strong": 332
+},
+{
+"g": "MAM1",
+"id": "YER106W",
+"module_shift": -0.15374090639186005,
+"module_mean_sim": 0.7015633322459819,
+"n_strong": 311
+},
+{
+"g": "PHO81",
+"id": "YGR233C",
+"module_shift": -0.1536638750370941,
+"module_mean_sim": 0.38826895012447293,
+"n_strong": 317
+},
+{
+"g": "OCA4",
+"id": "YCR095C",
+"module_shift": -0.15333788011822747,
+"module_mean_sim": 0.34630069577716116,
+"n_strong": 301
+},
+{
+"g": "BOL2",
+"id": "YGL220W",
+"module_shift": -0.15304994008204076,
+"module_mean_sim": 0.5033786534408047,
+"n_strong": 141
+},
+{
+"g": "SIR4",
+"id": "YDR227W",
+"module_shift": -0.15120983504251934,
+"module_mean_sim": 0.36409143202934724,
+"n_strong": 121
+},
+{
+"g": "SIR3",
+"id": "YLR442C",
+"module_shift": -0.1510328294008162,
+"module_mean_sim": 0.35293226830553054,
+"n_strong": 128
+},
+{
+"g": "DBR1",
+"id": "YKL149C",
+"module_shift": -0.15017284930864816,
+"module_mean_sim": 0.45648895334149125,
+"n_strong": 295
+},
+{
+"g": "RXT2",
+"id": "YBR095C",
+"module_shift": -0.14989030256328637,
+"module_mean_sim": 0.39912960164087274,
+"n_strong": 303
+},
+{
+"g": "HST3",
+"id": "YOR025W",
+"module_shift": -0.14949008559445132,
+"module_mean_sim": 0.35671008652307384,
+"n_strong": 286
+},
+{
+"g": "VHR1",
+"id": "YIL056W",
+"module_shift": -0.14798061700488827,
+"module_mean_sim": 0.34388803884958263,
+"n_strong": 111
+},
+{
+"g": "TDA9",
+"id": "YML081W",
+"module_shift": -0.1459497341334675,
+"module_mean_sim": 0.4359330935447533,
+"n_strong": 287
+},
+{
+"g": "YAT1",
+"id": "YAR035W",
+"module_shift": -0.14237719992577252,
+"module_mean_sim": 0.3982968535795484,
+"n_strong": 308
+},
+{
+"g": "SKO1",
+"id": "YNL167C",
+"module_shift": -0.14155270896418437,
+"module_mean_sim": 0.5143394555900467,
+"n_strong": 263
+},
+{
+"g": "MOT3",
+"id": "YMR070W",
+"module_shift": -0.14044845428150143,
+"module_mean_sim": 0.42290542236005485,
+"n_strong": 206
+},
+{
+"g": "HAC1",
+"id": "YFL031W",
+"module_shift": -0.13964901063684368,
+"module_mean_sim": 0.48822610339123834,
+"n_strong": 304
+},
+{
+"g": "STE50",
+"id": "YCL032W",
+"module_shift": -0.13859737182168438,
+"module_mean_sim": 0.41493491420499146,
+"n_strong": 102
+},
+{
+"g": "FIR1",
+"id": "YER032W",
+"module_shift": -0.13835901125459332,
+"module_mean_sim": 0.4270990114025322,
+"n_strong": 300
+},
+{
+"g": "RPA49",
+"id": "YNL248C",
+"module_shift": -0.13830419975917707,
+"module_mean_sim": 0.8021026983668217,
+"n_strong": 311
+},
+{
+"g": "CAC2",
+"id": "YML102W",
+"module_shift": -0.13792378623417448,
+"module_mean_sim": 0.3638806710739448,
+"n_strong": 303
+},
+{
+"g": "SLF1",
+"id": "YDR515W",
+"module_shift": -0.13709966087957925,
+"module_mean_sim": 0.38991001807270353,
+"n_strong": 298
+},
+{
+"g": "DCC1",
+"id": "YCL016C",
+"module_shift": -0.13703271529997682,
+"module_mean_sim": 0.3740587757136487,
+"n_strong": 306
+},
+{
+"g": "PTC5",
+"id": "YOR090C",
+"module_shift": -0.1362161615123391,
+"module_mean_sim": 0.34449572586611915,
+"n_strong": 290
+},
+{
+"g": "INO4",
+"id": "YOL108C",
+"module_shift": -0.13571810431324471,
+"module_mean_sim": 0.3671014532937211,
+"n_strong": 282
+},
+{
+"g": "RRM3",
+"id": "YHR031C",
+"module_shift": -0.13542820137046643,
+"module_mean_sim": 0.4014353612378809,
+"n_strong": 252
+},
+{
+"g": "RAD59",
+"id": "YDL059C",
+"module_shift": -0.13389843387641356,
+"module_mean_sim": 0.37663169276596087,
+"n_strong": 307
+},
+{
+"g": "RPD3",
+"id": "YNL330C",
+"module_shift": -0.13333214755427966,
+"module_mean_sim": 0.39337226514956813,
+"n_strong": 292
+},
+{
+"g": "KIP3",
+"id": "YGL216W",
+"module_shift": -0.13268182047555052,
+"module_mean_sim": 0.481261863239854,
+"n_strong": 258
+},
+{
+"g": "MRH1",
+"id": "YDR033W",
+"module_shift": -0.12901959848036496,
+"module_mean_sim": 0.39583305799373386,
+"n_strong": 323
+},
+{
+"g": "PAC11",
+"id": "YDR488C",
+"module_shift": -0.1270347666097609,
+"module_mean_sim": 0.36442708771121507,
+"n_strong": 281
+},
+{
+"g": "OTU1",
+"id": "YFL044C",
+"module_shift": -0.12636385833272787,
+"module_mean_sim": 0.40080227623632736,
+"n_strong": 322
+},
+{
+"g": "ENV11",
+"id": "YGR071C",
+"module_shift": -0.12374219585997864,
+"module_mean_sim": 0.45016409734066776,
+"n_strong": 315
+},
+{
+"g": "GLN3",
+"id": "YER040W",
+"module_shift": -0.12348438576418513,
+"module_mean_sim": 0.43086860838179014,
+"n_strong": 247
+},
+{
+"g": "PHO23",
+"id": "YNL097C",
+"module_shift": -0.12264224082918851,
+"module_mean_sim": 0.32190875040733474,
+"n_strong": 294
+},
+{
+"g": "DSE2",
+"id": "YHR143W",
+"module_shift": -0.11912761371849112,
+"module_mean_sim": 0.43022019652912247,
+"n_strong": 307
+},
+{
+"g": "SMN1",
+"id": "YHR202W",
+"module_shift": -0.11910394342442912,
+"module_mean_sim": 0.43235925408945564,
+"n_strong": 289
+},
+{
+"g": "DOT5",
+"id": "YIL010W",
+"module_shift": -0.11776859647763437,
+"module_mean_sim": 0.5832941781786164,
+"n_strong": 274
+},
+{
+"g": "KAR5",
+"id": "YMR065W",
+"module_shift": -0.11770407785800337,
+"module_mean_sim": 0.44153793292563537,
+"n_strong": 284
+},
+{
+"g": "SET1",
+"id": "YHR119W",
+"module_shift": -0.11663411043199852,
+"module_mean_sim": 0.5355064579591411,
+"n_strong": 292
+},
+{
+"g": "ATG23",
+"id": "YLR431C",
+"module_shift": -0.11650234931589075,
+"module_mean_sim": 0.32905097504685893,
+"n_strong": 220
+},
+{
+"g": "FYV6",
+"id": "YNL133C",
+"module_shift": -0.11645076380937332,
+"module_mean_sim": 0.4177912414319112,
+"n_strong": 297
+},
+{
+"g": "EIS1",
+"id": "YMR031C",
+"module_shift": -0.11374104214801505,
+"module_mean_sim": 0.674377794069349,
+"n_strong": 338
+},
+{
+"g": "DOA1",
+"id": "YKL213C",
+"module_shift": -0.11343776085110865,
+"module_mean_sim": 0.5512033382790407,
+"n_strong": 263
+},
+{
+"g": "SAS5",
+"id": "YOR213C",
+"module_shift": -0.11186759518750933,
+"module_mean_sim": 0.4693105314921524,
+"n_strong": 126
+},
+{
+"g": "MCK1",
+"id": "YNL307C",
+"module_shift": -0.11176436036225937,
+"module_mean_sim": 0.47618648470655645,
+"n_strong": 325
+},
+{
+"g": "HOS3",
+"id": "YPL116W",
+"module_shift": -0.11050689121117667,
+"module_mean_sim": 0.43005687129860454,
+"n_strong": 264
+},
+{
+"g": "SPS18",
+"id": "YNL204C",
+"module_shift": -0.11006670469218545,
+"module_mean_sim": 0.38827582614482564,
+"n_strong": 291
+},
+{
+"g": "YCH1",
+"id": "YGR203W",
+"module_shift": -0.10955179112936286,
+"module_mean_sim": 0.3446963997551717,
+"n_strong": 306
+},
+{
+"g": "DSS1",
+"id": "YMR287C",
+"module_shift": -0.10857115822381372,
+"module_mean_sim": 0.4161138122639827,
+"n_strong": 232
+},
+{
+"g": "HCM1",
+"id": "YCR065W",
+"module_shift": -0.1079180735675291,
+"module_mean_sim": 0.43479672069575626,
+"n_strong": 312
+},
+{
+"g": "ATG5",
+"id": "YPL149W",
+"module_shift": -0.10698445759845836,
+"module_mean_sim": 0.44809935806170914,
+"n_strong": 315
+},
+{
+"g": "IRC20",
+"id": "YLR247C",
+"module_shift": -0.10650074768711108,
+"module_mean_sim": 0.4353536105163562,
+"n_strong": 295
+},
+{
+"g": "SKP2",
+"id": "YNL311C",
+"module_shift": -0.10638710656088655,
+"module_mean_sim": 0.34440756741934897,
+"n_strong": 322
+},
+{
+"g": "HSL1",
+"id": "YKL101W",
+"module_shift": -0.10561731138082403,
+"module_mean_sim": 0.48090065456235015,
+"n_strong": 303
+},
+{
+"g": "RRT5",
+"id": "YFR032C",
+"module_shift": -0.10519884379810907,
+"module_mean_sim": 0.6217943629457956,
+"n_strong": 340
+},
+{
+"g": "HAP5",
+"id": "YOR358W",
+"module_shift": -0.10482863184530757,
+"module_mean_sim": 0.40958968540541335,
+"n_strong": 162
+},
+{
+"g": "MUD2",
+"id": "YKL074C",
+"module_shift": -0.10465214093407521,
+"module_mean_sim": 0.44340564190631043,
+"n_strong": 291
+},
+{
+"g": "LEM3",
+"id": "YNL323W",
+"module_shift": -0.10349037228488275,
+"module_mean_sim": 0.3746991028838124,
+"n_strong": 242
+},
+{
+"g": "DPB4",
+"id": "YDR121W",
+"module_shift": -0.10311662748060833,
+"module_mean_sim": 0.6263942072398749,
+"n_strong": 265
+},
+{
+"g": "OCA6",
+"id": "YDR067C",
+"module_shift": -0.10263935480049392,
+"module_mean_sim": 0.348315152396648,
+"n_strong": 265
+},
+{
+"g": "PEX12",
+"id": "YMR026C",
+"module_shift": -0.10133896656830749,
+"module_mean_sim": 0.3486295720020932,
+"n_strong": 154
+},
+{
+"g": "LDB7",
+"id": "YBL006C",
+"module_shift": -0.0991831824036736,
+"module_mean_sim": 0.4211523362925781,
+"n_strong": 285
+},
+{
+"g": "SNL1",
+"id": "YIL016W",
+"module_shift": -0.09866538407442532,
+"module_mean_sim": 0.4790384570794952,
+"n_strong": 245
+},
+{
+"g": "SMP1",
+"id": "YBR182C",
+"module_shift": -0.09661554240543506,
+"module_mean_sim": 0.500956856290131,
+"n_strong": 314
+},
+{
+"g": "SRL4",
+"id": "YPL033C",
+"module_shift": -0.09536804466286768,
+"module_mean_sim": 0.6906696229331317,
+"n_strong": 332
+},
+{
+"g": "SWD3",
+"id": "YBR175W",
+"module_shift": -0.09514657146579045,
+"module_mean_sim": 0.4464026418156115,
+"n_strong": 296
+},
+{
+"g": "RNH201",
+"id": "YNL072W",
+"module_shift": -0.09236432382921177,
+"module_mean_sim": 0.5859696079789333,
+"n_strong": 332
+},
+{
+"g": "TOG1",
+"id": "YER184C",
+"module_shift": -0.09217440744601316,
+"module_mean_sim": 0.5259164446186549,
+"n_strong": 264
+},
+{
+"g": "PAC1",
+"id": "YOR269W",
+"module_shift": -0.0920256166956027,
+"module_mean_sim": 0.40908609664172735,
+"n_strong": 276
+},
+{
+"g": "HMG1",
+"id": "YML075C",
+"module_shift": -0.09133502257503283,
+"module_mean_sim": 0.43212618298366806,
+"n_strong": 131
+},
+{
+"g": "HOT1",
+"id": "YMR172W",
+"module_shift": -0.09114242545823492,
+"module_mean_sim": 0.27126071277224795,
+"n_strong": 292
+},
+{
+"g": "PAU11",
+"id": "YGL261C",
+"module_shift": -0.09090268239730946,
+"module_mean_sim": 0.7421240051980077,
+"n_strong": 275
+},
+{
+"g": "RSR1",
+"id": "YGR152C",
+"module_shift": -0.08983905814763732,
+"module_mean_sim": 0.3299719712764333,
+"n_strong": 303
+},
+{
+"g": "MSI1",
+"id": "YBR195C",
+"module_shift": -0.08983267164373993,
+"module_mean_sim": 0.4388041770720477,
+"n_strong": 269
+},
+{
+"g": "BUR2",
+"id": "YLR226W",
+"module_shift": -0.08948371474980742,
+"module_mean_sim": 0.490510772251574,
+"n_strong": 305
+},
+{
+"g": "CHZ1",
+"id": "YER030W",
+"module_shift": -0.08615176451512144,
+"module_mean_sim": 0.47010278000174455,
+"n_strong": 282
+},
+{
+"g": "SKI8",
+"id": "YGL213C",
+"module_shift": -0.08191919285369041,
+"module_mean_sim": 0.4711206577828546,
+"n_strong": 306
+},
+{
+"g": "UBX6",
+"id": "YJL048C",
+"module_shift": -0.08073468953318788,
+"module_mean_sim": 0.6489005810850051,
+"n_strong": 309
+},
+{
+"g": "CHO2",
+"id": "YGR157W",
+"module_shift": -0.08053938716216892,
+"module_mean_sim": 0.3348204688912344,
+"n_strong": 294
+},
+{
+"g": "RBG2",
+"id": "YGR173W",
+"module_shift": -0.07812780520953094,
+"module_mean_sim": 0.5731054558910568,
+"n_strong": 279
+},
+{
+"g": "NSI1",
+"id": "YDR026C",
+"module_shift": -0.07803183087905824,
+"module_mean_sim": 0.5066025806566159,
+"n_strong": 288
+},
+{
+"g": "YJR096W",
+"id": "YJR096W",
+"module_shift": -0.07768293593039755,
+"module_mean_sim": 0.8025660910555119,
+"n_strong": 298
+},
+{
+"g": "AMA1",
+"id": "YGR225W",
+"module_shift": -0.07226094060391319,
+"module_mean_sim": 0.5912568359995712,
+"n_strong": 331
+},
+{
+"g": "SPT23",
+"id": "YKL020C",
+"module_shift": -0.07120839672212959,
+"module_mean_sim": 0.4604954883832705,
+"n_strong": 244
+},
+{
+"g": "RAD50",
+"id": "YNL250W",
+"module_shift": -0.07108436494093415,
+"module_mean_sim": 0.4033051069283896,
+"n_strong": 272
+},
+{
+"g": "PUF4",
+"id": "YGL014W",
+"module_shift": -0.06973771853803068,
+"module_mean_sim": 0.5889988094298877,
+"n_strong": 269
+},
+{
+"g": "CPP3",
+"id": "YDR034W-B",
+"module_shift": -0.06679222900139278,
+"module_mean_sim": 0.7625507062759661,
+"n_strong": 283
+},
+{
+"g": "GLT1",
+"id": "YDL171C",
+"module_shift": -0.06540268625268877,
+"module_mean_sim": 0.3968171032203809,
+"n_strong": 287
+},
+{
+"g": "MLH3",
+"id": "YPL164C",
+"module_shift": -0.0650416088008631,
+"module_mean_sim": 0.4158638065549391,
+"n_strong": 268
+},
+{
+"g": "PTH2",
+"id": "YBL057C",
+"module_shift": -0.06218368366835872,
+"module_mean_sim": 0.48005380720635593,
+"n_strong": 256
+},
+{
+"g": "UBI4",
+"id": "YLL039C",
+"module_shift": -0.061743411802515226,
+"module_mean_sim": 0.5638079029209,
+"n_strong": 273
+},
+{
+"g": "SWI5",
+"id": "YDR146C",
+"module_shift": -0.06164121477342491,
+"module_mean_sim": 0.41779878729899367,
+"n_strong": 142
+},
+{
+"g": "MIG2",
+"id": "YGL209W",
+"module_shift": -0.059086874553790254,
+"module_mean_sim": 0.3861109256889694,
+"n_strong": 273
+},
+{
+"g": "CQD2",
+"id": "YLR253W",
+"module_shift": -0.05868256571084731,
+"module_mean_sim": 0.4389216481114698,
+"n_strong": 254
+},
+{
+"g": "NTO1",
+"id": "YPR031W",
+"module_shift": -0.05826469959804346,
+"module_mean_sim": 0.545999766157752,
+"n_strong": 299
+},
+{
+"g": "MOT2",
+"id": "YER068W",
+"module_shift": -0.056640965012885944,
+"module_mean_sim": 0.38325375320981164,
+"n_strong": 324
+},
+{
+"g": "VPS16",
+"id": "YPL045W",
+"module_shift": -0.05506924563133071,
+"module_mean_sim": 0.3931908637907786,
+"n_strong": 305
+},
+{
+"g": "MGA1",
+"id": "YGR249W",
+"module_shift": -0.05473290109835828,
+"module_mean_sim": 0.47763037295773303,
+"n_strong": 310
+},
+{
+"g": "YLL032C",
+"id": "YLL032C",
+"module_shift": -0.05463940700484767,
+"module_mean_sim": 0.511777466372735,
+"n_strong": 255
+},
+{
+"g": "CPR6",
+"id": "YLR216C",
+"module_shift": -0.05357826150863569,
+"module_mean_sim": 0.503861129315264,
+"n_strong": 275
+},
+{
+"g": "DBP1",
+"id": "YPL119C",
+"module_shift": -0.05318082301487116,
+"module_mean_sim": 0.5987924633420819,
+"n_strong": 234
+},
+{
+"g": "MIP6",
+"id": "YHR015W",
+"module_shift": -0.05126258925753474,
+"module_mean_sim": 0.5847988371023127,
+"n_strong": 336
+},
+{
+"g": "SSF2",
+"id": "YDR312W",
+"module_shift": -0.05044468305614195,
+"module_mean_sim": 0.6296680835385338,
+"n_strong": 288
+},
+{
+"g": "NAM7",
+"id": "YMR080C",
+"module_shift": -0.049793013714565834,
+"module_mean_sim": 0.5814595893664761,
+"n_strong": 403
+},
+{
+"g": "CCE1",
+"id": "YKL011C",
+"module_shift": -0.04564126677878122,
+"module_mean_sim": 0.3542592331689983,
+"n_strong": 307
+},
+{
+"g": "CMK2",
+"id": "YOL016C",
+"module_shift": -0.04537492576942444,
+"module_mean_sim": 0.7206909474803712,
+"n_strong": 260
+},
+{
+"g": "GAP1",
+"id": "YKR039W",
+"module_shift": -0.04479188173930765,
+"module_mean_sim": 0.5483020692142212,
+"n_strong": 304
+},
+{
+"g": "SWM1",
+"id": "YDR260C",
+"module_shift": -0.044727257937565656,
+"module_mean_sim": 0.39401666804264046,
+"n_strong": 269
+},
+{
+"g": "EXO1",
+"id": "YOR033C",
+"module_shift": -0.042457855801198915,
+"module_mean_sim": 0.34959289343046207,
+"n_strong": 187
+},
+{
+"g": "EFM2",
+"id": "YBR271W",
+"module_shift": -0.041992564259587264,
+"module_mean_sim": 0.8210033785154252,
+"n_strong": 290
+},
+{
+"g": "RAD55",
+"id": "YDR076W",
+"module_shift": -0.04102537668608432,
+"module_mean_sim": 0.3806898692758939,
+"n_strong": 270
+},
+{
+"g": "CAF16",
+"id": "YFL028C",
+"module_shift": -0.03898589697934586,
+"module_mean_sim": 0.4038660777550429,
+"n_strong": 309
+},
+{
+"g": "DYN1",
+"id": "YKR054C",
+"module_shift": -0.03876089956755124,
+"module_mean_sim": 0.4758706962826195,
+"n_strong": 297
+},
+{
+"g": "GPB2",
+"id": "YAL056W",
+"module_shift": -0.03801198190446285,
+"module_mean_sim": 0.36483879082765003,
+"n_strong": 305
+},
+{
+"g": "TPP1",
+"id": "YMR156C",
+"module_shift": -0.03652895116677645,
+"module_mean_sim": 0.3742572035228746,
+"n_strong": 316
+},
+{
+"g": "CBF1",
+"id": "YJR060W",
+"module_shift": -0.035341242085157175,
+"module_mean_sim": 0.3637395843005589,
+"n_strong": 270
+},
+{
+"g": "PTC7",
+"id": "YHR076W",
+"module_shift": -0.03518655964300896,
+"module_mean_sim": 0.37137723218397356,
+"n_strong": 315
+},
+{
+"g": "DMA1",
+"id": "YHR115C",
+"module_shift": -0.03381100793146544,
+"module_mean_sim": 0.37395589085054104,
+"n_strong": 300
+},
+{
+"g": "GAT1",
+"id": "YFL021W",
+"module_shift": -0.03295013680640196,
+"module_mean_sim": 0.4733342076291232,
+"n_strong": 273
+},
+{
+"g": "YPL150W",
+"id": "YPL150W",
+"module_shift": -0.03198742154326416,
+"module_mean_sim": 0.47783650726984317,
+"n_strong": 293
+},
+{
+"g": "YPS1",
+"id": "YLR120C",
+"module_shift": -0.031006537033722335,
+"module_mean_sim": 0.6971812976209105,
+"n_strong": 300
+},
+{
+"g": "RIM101",
+"id": "YHL027W",
+"module_shift": -0.030775445442615495,
+"module_mean_sim": 0.6520049788091753,
+"n_strong": 145
+},
+{
+"g": "URC2",
+"id": "YDR520C",
+"module_shift": -0.030217716450524543,
+"module_mean_sim": 0.3388604859449704,
+"n_strong": 297
+},
+{
+"g": "RTR2",
+"id": "YDR066C",
+"module_shift": -0.027049377421323895,
+"module_mean_sim": 0.371037105796508,
+"n_strong": 273
+},
+{
+"g": "SYC1",
+"id": "YOR179C",
+"module_shift": -0.025784414973479993,
+"module_mean_sim": 0.4339219244595569,
+"n_strong": 298
+},
+{
+"g": "TIS11",
+"id": "YLR136C",
+"module_shift": -0.025008471297635424,
+"module_mean_sim": 0.48299094730782133,
+"n_strong": 336
+},
+{
+"g": "MAY24",
+"id": "YPR153W",
+"module_shift": -0.024431289854222556,
+"module_mean_sim": 0.5059615176938733,
+"n_strong": 242
+},
+{
+"g": "SPT3",
+"id": "YDR392W",
+"module_shift": -0.023981003326019754,
+"module_mean_sim": 0.42683502017631375,
+"n_strong": 267
+},
+{
+"g": "RSF1",
+"id": "YMR030W",
+"module_shift": -0.023288013843653168,
+"module_mean_sim": 0.5121480771149316,
+"n_strong": 254
+},
+{
+"g": "PHO85",
+"id": "YPL031C",
+"module_shift": -0.022038809155037795,
+"module_mean_sim": 0.4191424468884872,
+"n_strong": 251
+},
+{
+"g": "DPB3",
+"id": "YBR278W",
+"module_shift": -0.021533111470188545,
+"module_mean_sim": 0.4081484558724202,
+"n_strong": 285
+},
+{
+"g": "SNF6",
+"id": "YHL025W",
+"module_shift": -0.02118448446474063,
+"module_mean_sim": 0.3617028218253867,
+"n_strong": 283
+},
+{
+"g": "VHS1",
+"id": "YDR247W",
+"module_shift": -0.020182694482179946,
+"module_mean_sim": 0.3866743741293609,
+"n_strong": 292
+},
+{
+"g": "YCK1",
+"id": "YHR135C",
+"module_shift": -0.019760843974933443,
+"module_mean_sim": 0.3622811624144696,
+"n_strong": 303
+},
+{
+"g": "SNF1",
+"id": "YDR477W",
+"module_shift": -0.0189451636245639,
+"module_mean_sim": 0.40780511230799804,
+"n_strong": 179
+},
+{
+"g": "SWE1",
+"id": "YJL187C",
+"module_shift": -0.01891113970269169,
+"module_mean_sim": 0.37322265210927424,
+"n_strong": 287
+},
+{
+"g": "SMK1",
+"id": "YPR054W",
+"module_shift": -0.013922320058583898,
+"module_mean_sim": 0.39531355977366045,
+"n_strong": 299
+},
+{
+"g": "SOK1",
+"id": "YDR006C",
+"module_shift": -0.012886193630485444,
+"module_mean_sim": 0.3917445838932167,
+"n_strong": 284
+},
+{
+"g": "DHH1",
+"id": "YDL160C",
+"module_shift": -0.012814481492012208,
+"module_mean_sim": 0.4529500360952803,
+"n_strong": 316
+},
+{
+"g": "MEI5",
+"id": "YPL121C",
+"module_shift": -0.011968591314639364,
+"module_mean_sim": 0.3775610852087962,
+"n_strong": 289
+},
+{
+"g": "PEP7",
+"id": "YDR323C",
+"module_shift": -0.011967517385142543,
+"module_mean_sim": 0.4251117680046098,
+"n_strong": 280
+},
+{
+"g": "GSM1",
+"id": "YJL103C",
+"module_shift": -0.011813957770768341,
+"module_mean_sim": 0.6976432794503075,
+"n_strong": 292
+},
+{
+"g": "ZIP1",
+"id": "YDR285W",
+"module_shift": -0.011595983966510794,
+"module_mean_sim": 0.39377589413777814,
+"n_strong": 287
+},
+{
+"g": "PAF1",
+"id": "YBR279W",
+"module_shift": -0.01062192678216543,
+"module_mean_sim": 0.47532107433572807,
+"n_strong": 303
+},
+{
+"g": "IDP2",
+"id": "YLR174W",
+"module_shift": -0.010302620017051848,
+"module_mean_sim": 0.6285883933424641,
+"n_strong": 278
+},
+{
+"g": "TOP1",
+"id": "YOL006C",
+"module_shift": -0.009337052109797647,
+"module_mean_sim": 0.34466162851263143,
+"n_strong": 300
+},
+{
+"g": "RGM1",
+"id": "YMR182C",
+"module_shift": -0.008834693942604553,
+"module_mean_sim": 0.38775998281538443,
+"n_strong": 283
+},
+{
+"g": "YJL043W",
+"id": "YJL043W",
+"module_shift": -0.007461497211679592,
+"module_mean_sim": 0.4967062965755833,
+"n_strong": 347
+},
+{
+"g": "HRQ1",
+"id": "YDR291W",
+"module_shift": -0.006429835229704159,
+"module_mean_sim": 0.4112710365651029,
+"n_strong": 275
+},
+{
+"g": "IDP3",
+"id": "YNL009W",
+"module_shift": -0.006365593716041115,
+"module_mean_sim": 0.4395908798704976,
+"n_strong": 294
+},
+{
+"g": "YAF9",
+"id": "YNL107W",
+"module_shift": -0.00389218908837981,
+"module_mean_sim": 0.3445563933806263,
+"n_strong": 302
+},
+{
+"g": "TUS1",
+"id": "YLR425W",
+"module_shift": -0.0026203797111460808,
+"module_mean_sim": 0.4690690316028763,
+"n_strong": 236
+},
+{
+"g": "PML1",
+"id": "YLR016C",
+"module_shift": 0.00018601777028837144,
+"module_mean_sim": 0.4333743499848445,
+"n_strong": 296
+},
+{
+"g": "REC114",
+"id": "YMR133W",
+"module_shift": 0.001468808853505212,
+"module_mean_sim": 0.3511580435158722,
+"n_strong": 296
+},
+{
+"g": "PTP2",
+"id": "YOR208W",
+"module_shift": 0.001841537118924692,
+"module_mean_sim": 0.5660294667063304,
+"n_strong": 296
+},
+{
+"g": "ASR1",
+"id": "YPR093C",
+"module_shift": 0.002237061008286871,
+"module_mean_sim": 0.3708651808116151,
+"n_strong": 309
+},
+{
+"g": "DLS1",
+"id": "YJL065C",
+"module_shift": 0.002515010208595863,
+"module_mean_sim": 0.4677396897079171,
+"n_strong": 260
+},
+{
+"g": "PDP3",
+"id": "YLR455W",
+"module_shift": 0.002692269213692922,
+"module_mean_sim": 0.4170144868315373,
+"n_strong": 274
+},
+{
+"g": "HST1",
+"id": "YOL068C",
+"module_shift": 0.003122077314462854,
+"module_mean_sim": 0.4830828970932723,
+"n_strong": 145
+},
+{
+"g": "RIC1",
+"id": "YLR039C",
+"module_shift": 0.0033219566341401072,
+"module_mean_sim": 0.15727132735878904,
+"n_strong": 250
+},
+{
+"g": "SPT4",
+"id": "YGR063C",
+"module_shift": 0.0037816060659191537,
+"module_mean_sim": 0.3950966151887355,
+"n_strong": 299
+},
+{
+"g": "SAP30",
+"id": "YMR263W",
+"module_shift": 0.005092977368812129,
+"module_mean_sim": 0.5035654484065593,
+"n_strong": 301
+},
+{
+"g": "CKB2",
+"id": "YOR039W",
+"module_shift": 0.0056868009570091764,
+"module_mean_sim": 0.4110473196467831,
+"n_strong": 233
+},
+{
+"g": "CCR4",
+"id": "YAL021C",
+"module_shift": 0.005891507133575502,
+"module_mean_sim": 0.5462401161446546,
+"n_strong": 382
+},
+{
+"g": "SNF4",
+"id": "YGL115W",
+"module_shift": 0.007277292179901425,
+"module_mean_sim": 0.4690045061111662,
+"n_strong": 273
+},
+{
+"g": "EDC1",
+"id": "YGL222C",
+"module_shift": 0.00870939725431137,
+"module_mean_sim": 0.3024904856529949,
+"n_strong": 227
+},
+{
+"g": "SMM1",
+"id": "YNR015W",
+"module_shift": 0.009905272306253298,
+"module_mean_sim": 0.5590689570581392,
+"n_strong": 292
+},
+{
+"g": "TRI1",
+"id": "YMR233W",
+"module_shift": 0.011277347210851097,
+"module_mean_sim": 0.5032291263111508,
+"n_strong": 311
+},
+{
+"g": "SLK19",
+"id": "YOR195W",
+"module_shift": 0.01207937990331971,
+"module_mean_sim": 0.46302671078792174,
+"n_strong": 245
+},
+{
+"g": "PIP2",
+"id": "YOR363C",
+"module_shift": 0.01271238003340418,
+"module_mean_sim": 0.39767668552158303,
+"n_strong": 297
+},
+{
+"g": "TOM1",
+"id": "YDR457W",
+"module_shift": 0.013990842998874542,
+"module_mean_sim": 0.5006051121532556,
+"n_strong": 281
+},
+{
+"g": "HMO1",
+"id": "YDR174W",
+"module_shift": 0.016068986779412844,
+"module_mean_sim": 0.35782410066897674,
+"n_strong": 283
+},
+{
+"g": "PBP2",
+"id": "YBR233W",
+"module_shift": 0.01652972182249814,
+"module_mean_sim": 0.43142448784697834,
+"n_strong": 270
+},
+{
+"g": "IOC3",
+"id": "YFR013W",
+"module_shift": 0.016766239365455893,
+"module_mean_sim": 0.35148231669571345,
+"n_strong": 241
+},
+{
+"g": "SGF73",
+"id": "YGL066W",
+"module_shift": 0.01746435663343228,
+"module_mean_sim": 0.4491139699494325,
+"n_strong": 305
+},
+{
+"g": "SET6",
+"id": "YPL165C",
+"module_shift": 0.018871745912800254,
+"module_mean_sim": 0.5300167416299162,
+"n_strong": 290
+},
+{
+"g": "HAP2",
+"id": "YGL237C",
+"module_shift": 0.01910602589842967,
+"module_mean_sim": 0.4746797274267555,
+"n_strong": 234
+},
+{
+"g": "DCR2",
+"id": "YLR361C",
+"module_shift": 0.019861025397208694,
+"module_mean_sim": 0.3161372251294862,
+"n_strong": 245
+},
+{
+"g": "PEX10",
+"id": "YDR265W",
+"module_shift": 0.022748171566935836,
+"module_mean_sim": 0.5713495830862938,
+"n_strong": 231
+},
+{
+"g": "SPT20",
+"id": "YOL148C",
+"module_shift": 0.02278294850043774,
+"module_mean_sim": 0.36224514050332424,
+"n_strong": 326
+},
+{
+"g": "UFD4",
+"id": "YKL010C",
+"module_shift": 0.023701822160851083,
+"module_mean_sim": 0.5281463292757703,
+"n_strong": 273
+},
+{
+"g": "NAP1",
+"id": "YKR048C",
+"module_shift": 0.023827217754509973,
+"module_mean_sim": 0.34085888229950045,
+"n_strong": 313
+},
+{
+"g": "MSH2",
+"id": "YOL090W",
+"module_shift": 0.024651641838611762,
+"module_mean_sim": 0.40048561336781086,
+"n_strong": 207
+},
+{
+"g": "SUM1",
+"id": "YDR310C",
+"module_shift": 0.02557293342686276,
+"module_mean_sim": 0.4177585433539776,
+"n_strong": 143
+},
+{
+"g": "NKP1",
+"id": "YDR383C",
+"module_shift": 0.02611972054787813,
+"module_mean_sim": 0.4522412446936038,
+"n_strong": 309
+},
+{
+"g": "SRB2",
+"id": "YHR041C",
+"module_shift": 0.026440775681141636,
+"module_mean_sim": 0.3710572610417857,
+"n_strong": 302
+},
+{
+"g": "SSN8",
+"id": "YNL025C",
+"module_shift": 0.02790639158240594,
+"module_mean_sim": 0.48728890870532376,
+"n_strong": 241
+},
+{
+"g": "IES4",
+"id": "YOR189W",
+"module_shift": 0.028399326932073563,
+"module_mean_sim": 0.48099159391910257,
+"n_strong": 322
+},
+{
+"g": "HRB1",
+"id": "YNL004W",
+"module_shift": 0.031017004561709412,
+"module_mean_sim": 0.2860481487845764,
+"n_strong": 248
+},
+{
+"g": "GCN2",
+"id": "YDR283C",
+"module_shift": 0.03319563734776025,
+"module_mean_sim": 0.44722388642762256,
+"n_strong": 306
+},
+{
+"g": "CUB1",
+"id": "YPL260W",
+"module_shift": 0.0338294403969604,
+"module_mean_sim": 0.5800751620294637,
+"n_strong": 265
+},
+{
+"g": "VPS28",
+"id": "YPL065W",
+"module_shift": 0.03475294341238637,
+"module_mean_sim": 0.35656919223717204,
+"n_strong": 201
+},
+{
+"g": "APC9",
+"id": "YLR102C",
+"module_shift": 0.035860195440641736,
+"module_mean_sim": 0.4742975953230221,
+"n_strong": 281
+},
+{
+"g": "RPL38",
+"id": "YLR325C",
+"module_shift": 0.03627735835851904,
+"module_mean_sim": 0.4103123274817145,
+"n_strong": 349
+},
+{
+"g": "SLX8",
+"id": "YER116C",
+"module_shift": 0.03634014193488932,
+"module_mean_sim": 0.4949609387844297,
+"n_strong": 239
+},
+{
+"g": "ASF2",
+"id": "YDL197C",
+"module_shift": 0.036738089179570915,
+"module_mean_sim": 0.4250116722481816,
+"n_strong": 282
+},
+{
+"g": "YAP1",
+"id": "YML007W",
+"module_shift": 0.0370616493850623,
+"module_mean_sim": 0.5150021055500752,
+"n_strong": 166
+},
+{
+"g": "POC4",
+"id": "YPL144W",
+"module_shift": 0.038059286832546814,
+"module_mean_sim": 0.3892228509156503,
+"n_strong": 304
+},
+{
+"g": "ENV7",
+"id": "YPL236C",
+"module_shift": 0.03884625478415012,
+"module_mean_sim": 0.5041579733212483,
+"n_strong": 307
+},
+{
+"g": "CIN8",
+"id": "YEL061C",
+"module_shift": 0.04075774817622528,
+"module_mean_sim": 0.3908614210233118,
+"n_strong": 302
+},
+{
+"g": "SIR1",
+"id": "YKR101W",
+"module_shift": 0.0411673882943662,
+"module_mean_sim": 0.45988925289823385,
+"n_strong": 115
+},
+{
+"g": "SAK1",
+"id": "YER129W",
+"module_shift": 0.04215224320208746,
+"module_mean_sim": 0.344078690313246,
+"n_strong": 306
+},
+{
+"g": "PIN4",
+"id": "YBL051C",
+"module_shift": 0.04260825525679458,
+"module_mean_sim": 0.4565427820534279,
+"n_strong": 286
+},
+{
+"g": "MAG1",
+"id": "YER142C",
+"module_shift": 0.04366147946989295,
+"module_mean_sim": 0.43684273490708186,
+"n_strong": 308
+},
+{
+"g": "CDH1",
+"id": "YGL003C",
+"module_shift": 0.045040934786128736,
+"module_mean_sim": 0.3769840832369835,
+"n_strong": 291
+},
+{
+"g": "CRP1",
+"id": "YHR146W",
+"module_shift": 0.0460771558042976,
+"module_mean_sim": 0.40499599065364444,
+"n_strong": 285
+},
+{
+"g": "CUS2",
+"id": "YNL286W",
+"module_shift": 0.04686052595873102,
+"module_mean_sim": 0.4290815859783643,
+"n_strong": 274
+},
+{
+"g": "MAC1",
+"id": "YMR021C",
+"module_shift": 0.04765273705649774,
+"module_mean_sim": 0.5137595903822656,
+"n_strong": 222
+},
+{
+"g": "MEC3",
+"id": "YLR288C",
+"module_shift": 0.0482474964362702,
+"module_mean_sim": 0.3574649781078251,
+"n_strong": 215
+},
+{
+"g": "ATG16",
+"id": "YMR159C",
+"module_shift": 0.04983024247736306,
+"module_mean_sim": 0.5559511455363337,
+"n_strong": 292
+},
+{
+"g": "RAD5",
+"id": "YLR032W",
+"module_shift": 0.05197640272882808,
+"module_mean_sim": 0.4077473219402384,
+"n_strong": 282
+},
+{
+"g": "TEL1",
+"id": "YBL088C",
+"module_shift": 0.052235759862858167,
+"module_mean_sim": 0.33623902142030765,
+"n_strong": 220
+},
+{
+"g": "SPO13",
+"id": "YHR014W",
+"module_shift": 0.05269945248635756,
+"module_mean_sim": 0.4492699854348982,
+"n_strong": 305
+},
+{
+"g": "HHT1",
+"id": "YBR010W",
+"module_shift": 0.053060147552233504,
+"module_mean_sim": 0.38552164689017,
+"n_strong": 233
+},
+{
+"g": "CSA1",
+"id": "YPR174C",
+"module_shift": 0.05390952906208856,
+"module_mean_sim": 0.3613704260780403,
+"n_strong": 279
+},
+{
+"g": "PRR1",
+"id": "YKL116C",
+"module_shift": 0.05404875899966708,
+"module_mean_sim": 0.4421776230421441,
+"n_strong": 297
+},
+{
+"g": "RRD1",
+"id": "YIL153W",
+"module_shift": 0.05406865958388896,
+"module_mean_sim": 0.30632819279887097,
+"n_strong": 292
+},
+{
+"g": "BUB2",
+"id": "YMR055C",
+"module_shift": 0.054316526444373875,
+"module_mean_sim": 0.3470188544111632,
+"n_strong": 268
+},
+{
+"g": "MKS1",
+"id": "YNL076W",
+"module_shift": 0.05605995364735047,
+"module_mean_sim": 0.34850134177843933,
+"n_strong": 192
+},
+{
+"g": "NHP10",
+"id": "YDL002C",
+"module_shift": 0.056166065662941494,
+"module_mean_sim": 0.36783103045772997,
+"n_strong": 290
+},
+{
+"g": "BIM1",
+"id": "YER016W",
+"module_shift": 0.056490643247334785,
+"module_mean_sim": 0.4387997040201512,
+"n_strong": 275
+},
+{
+"g": "APN2",
+"id": "YBL019W",
+"module_shift": 0.05698131268807885,
+"module_mean_sim": 0.4215536090687928,
+"n_strong": 204
+},
+{
+"g": "UBC5",
+"id": "YDR059C",
+"module_shift": 0.058955824052110375,
+"module_mean_sim": 0.7047703172018519,
+"n_strong": 301
+},
+{
+"g": "YBT1",
+"id": "YLL048C",
+"module_shift": 0.062078741895304344,
+"module_mean_sim": 0.45977207942395704,
+"n_strong": 291
+},
+{
+"g": "REC102",
+"id": "YLR329W",
+"module_shift": 0.06224477201780619,
+"module_mean_sim": 0.37149744663389883,
+"n_strong": 293
+},
+{
+"g": "FPR3",
+"id": "YML074C",
+"module_shift": 0.06378218624656821,
+"module_mean_sim": 0.396657491474676,
+"n_strong": 294
+},
+{
+"g": "RDR1",
+"id": "YOR380W",
+"module_shift": 0.06420554018416025,
+"module_mean_sim": 0.49883472324618006,
+"n_strong": 291
+},
+{
+"g": "PDR8",
+"id": "YLR266C",
+"module_shift": 0.06474675203777784,
+"module_mean_sim": 0.40310507731690054,
+"n_strong": 150
+},
+{
+"g": "NNF2",
+"id": "YGR089W",
+"module_shift": 0.06479650073782148,
+"module_mean_sim": 0.30649009672497346,
+"n_strong": 358
+},
+{
+"g": "SPO11",
+"id": "YHL022C",
+"module_shift": 0.06679042142547911,
+"module_mean_sim": 0.3513695857290673,
+"n_strong": 170
+},
+{
+"g": "ASF1",
+"id": "YJL115W",
+"module_shift": 0.0669592284819646,
+"module_mean_sim": 0.43454793633402383,
+"n_strong": 278
+},
+{
+"g": "HUL5",
+"id": "YGL141W",
+"module_shift": 0.06729932280192516,
+"module_mean_sim": 0.5039172708717385,
+"n_strong": 314
+},
+{
+"g": "GTR1",
+"id": "YML121W",
+"module_shift": 0.06815770217123791,
+"module_mean_sim": 0.4711125190382686,
+"n_strong": 230
+},
+{
+"g": "CUZ1",
+"id": "YNL155W",
+"module_shift": 0.07003475692615066,
+"module_mean_sim": 0.484476322282373,
+"n_strong": 325
+},
+{
+"g": "GIS2",
+"id": "YNL255C",
+"module_shift": 0.07204002889312773,
+"module_mean_sim": 0.540300573306449,
+"n_strong": 319
+},
+{
+"g": "NHP6B",
+"id": "YBR089C-A",
+"module_shift": 0.07362226278892561,
+"module_mean_sim": 0.4235568899491342,
+"n_strong": 237
+},
+{
+"g": "GAL3",
+"id": "YDR009W",
+"module_shift": 0.07397534891901372,
+"module_mean_sim": 0.5413395938095893,
+"n_strong": 319
+},
+{
+"g": "ECM22",
+"id": "YLR228C",
+"module_shift": 0.07399561027583536,
+"module_mean_sim": 0.4037397835982486,
+"n_strong": 257
+},
+{
+"g": "SET3",
+"id": "YKR029C",
+"module_shift": 0.07576206373200466,
+"module_mean_sim": 0.4311986184807745,
+"n_strong": 313
+},
+{
+"g": "MSH1",
+"id": "YHR120W",
+"module_shift": 0.07603347916911282,
+"module_mean_sim": 0.6501268220939975,
+"n_strong": 316
+},
+{
+"g": "GRR1",
+"id": "YJR090C",
+"module_shift": 0.07652662147812683,
+"module_mean_sim": 0.3948031172537592,
+"n_strong": 322
+},
+{
+"g": "DIA1",
+"id": "YMR316W",
+"module_shift": 0.07858831239069132,
+"module_mean_sim": 0.6271162642673521,
+"n_strong": 317
+},
+{
+"g": "PLM2",
+"id": "YDR501W",
+"module_shift": 0.07916317060173009,
+"module_mean_sim": 0.39157177045145486,
+"n_strong": 283
+},
+{
+"g": "SPP1",
+"id": "YPL138C",
+"module_shift": 0.08069585365195918,
+"module_mean_sim": 0.37430990914662937,
+"n_strong": 291
+},
+{
+"g": "SDS3",
+"id": "YIL084C",
+"module_shift": 0.08231767240789806,
+"module_mean_sim": 0.6187273485990409,
+"n_strong": 307
+},
+{
+"g": "STE23",
+"id": "YLR389C",
+"module_shift": 0.08288464715225712,
+"module_mean_sim": 0.42328249798429335,
+"n_strong": 339
+},
+{
+"g": "PCI8",
+"id": "YIL071C",
+"module_shift": 0.08417230099729801,
+"module_mean_sim": 0.36268117020163165,
+"n_strong": 302
+},
+{
+"g": "SKI7",
+"id": "YOR076C",
+"module_shift": 0.08426612578966271,
+"module_mean_sim": 0.4039964357892068,
+"n_strong": 331
+},
+{
+"g": "YPL216W",
+"id": "YPL216W",
+"module_shift": 0.08595684362979565,
+"module_mean_sim": 0.4205829040193036,
+"n_strong": 310
+},
+{
+"g": "PCL6",
+"id": "YER059W",
+"module_shift": 0.08621962429139136,
+"module_mean_sim": 0.35455639729577826,
+"n_strong": 209
+},
+{
+"g": "SRB5",
+"id": "YGR104C",
+"module_shift": 0.08859754500638006,
+"module_mean_sim": 0.3768079183094985,
+"n_strong": 277
+},
+{
+"g": "SAT4",
+"id": "YCR008W",
+"module_shift": 0.08914362584532079,
+"module_mean_sim": 0.47041605461448294,
+"n_strong": 265
+},
+{
+"g": "ACM1",
+"id": "YPL267W",
+"module_shift": 0.09050715103301912,
+"module_mean_sim": 0.39793838015380695,
+"n_strong": 293
+},
+{
+"g": "PPG1",
+"id": "YNR032W",
+"module_shift": 0.09310812939165967,
+"module_mean_sim": 0.373499039934952,
+"n_strong": 273
+},
+{
+"g": "YIM1",
+"id": "YMR152W",
+"module_shift": 0.09311242586550401,
+"module_mean_sim": 0.5138593186721945,
+"n_strong": 282
+},
+{
+"g": "NUP188",
+"id": "YML103C",
+"module_shift": 0.09416396570597878,
+"module_mean_sim": 0.39892937489584673,
+"n_strong": 232
+},
+{
+"g": "PGD1",
+"id": "YGL025C",
+"module_shift": 0.0945932843853655,
+"module_mean_sim": 0.302477128051761,
+"n_strong": 311
+},
+{
+"g": "SNF5",
+"id": "YBR289W",
+"module_shift": 0.09555244512700359,
+"module_mean_sim": 0.4647654451176148,
+"n_strong": 265
+},
+{
+"g": "NPR2",
+"id": "YEL062W",
+"module_shift": 0.0958355886817344,
+"module_mean_sim": 0.4599749284642295,
+"n_strong": 223
+},
+{
+"g": "VAM6",
+"id": "YDL077C",
+"module_shift": 0.09685702171151855,
+"module_mean_sim": 0.3399156841315675,
+"n_strong": 237
+},
+{
+"g": "HRT3",
+"id": "YLR097C",
+"module_shift": 0.09897190117913648,
+"module_mean_sim": 0.45656258009822415,
+"n_strong": 304
+},
+{
+"g": "DAL80",
+"id": "YKR034W",
+"module_shift": 0.09942153157447896,
+"module_mean_sim": 0.5340072281372713,
+"n_strong": 296
+},
+{
+"g": "TIF4631",
+"id": "YGR162W",
+"module_shift": 0.0997905976871,
+"module_mean_sim": 0.674897650656819,
+"n_strong": 260
+},
+{
+"g": "RKM4",
+"id": "YDR257C",
+"module_shift": 0.1025958802778695,
+"module_mean_sim": 0.4397373249958013,
+"n_strong": 290
+},
+{
+"g": "SIP1",
+"id": "YDR422C",
+"module_shift": 0.10275911385599897,
+"module_mean_sim": 0.5370746250913748,
+"n_strong": 368
+},
+{
+"g": "ZNF1",
+"id": "YFL052W",
+"module_shift": 0.10583433683568674,
+"module_mean_sim": 0.2853110676445103,
+"n_strong": 316
+},
+{
+"g": "BIK1",
+"id": "YCL029C",
+"module_shift": 0.1073488149675158,
+"module_mean_sim": 0.3536928860250701,
+"n_strong": 266
+},
+{
+"g": "SPO22",
+"id": "YIL073C",
+"module_shift": 0.10844890237359313,
+"module_mean_sim": 0.378797501754353,
+"n_strong": 288
+},
+{
+"g": "RTR1",
+"id": "YER139C",
+"module_shift": 0.10859218455281636,
+"module_mean_sim": 0.46913623702846324,
+"n_strong": 290
+},
+{
+"g": "HHT2",
+"id": "YNL031C",
+"module_shift": 0.10892691710248038,
+"module_mean_sim": 0.4312503204380166,
+"n_strong": 285
+},
+{
+"g": "TRX1",
+"id": "YLR043C",
+"module_shift": 0.11040976067120588,
+"module_mean_sim": 0.3817644838717746,
+"n_strong": 300
+},
+{
+"g": "YAP5",
+"id": "YIR018W",
+"module_shift": 0.11064837535120148,
+"module_mean_sim": 0.370059273371959,
+"n_strong": 281
+},
+{
+"g": "ATG2",
+"id": "YNL242W",
+"module_shift": 0.11065125319552953,
+"module_mean_sim": 0.5943668609307166,
+"n_strong": 251
+},
+{
+"g": "EAF3",
+"id": "YPR023C",
+"module_shift": 0.11328040378888421,
+"module_mean_sim": 0.39272208263536224,
+"n_strong": 303
+},
+{
+"g": "PIB2",
+"id": "YGL023C",
+"module_shift": 0.11366367847903858,
+"module_mean_sim": 0.4799403937682023,
+"n_strong": 241
+},
+{
+"g": "SNF8",
+"id": "YPL002C",
+"module_shift": 0.11462685673496285,
+"module_mean_sim": 0.36255714429155306,
+"n_strong": 215
+},
+{
+"g": "ZAP1",
+"id": "YJL056C",
+"module_shift": 0.11512378056839472,
+"module_mean_sim": 0.30871696945291377,
+"n_strong": 261
+},
+{
+"g": "TIF4632",
+"id": "YGL049C",
+"module_shift": 0.11524696352963029,
+"module_mean_sim": 0.43368976995074965,
+"n_strong": 308
+},
+{
+"g": "NCS6",
+"id": "YGL211W",
+"module_shift": 0.11635198732154156,
+"module_mean_sim": 0.5189461234580599,
+"n_strong": 306
+},
+{
+"g": "WAR1",
+"id": "YML076C",
+"module_shift": 0.11667281779134342,
+"module_mean_sim": 0.3347234051175938,
+"n_strong": 306
+},
+{
+"g": "MCM21",
+"id": "YDR318W",
+"module_shift": 0.11674703915677087,
+"module_mean_sim": 0.4635123473860679,
+"n_strong": 205
+},
+{
+"g": "LUG1",
+"id": "YLR352W",
+"module_shift": 0.11698702069129654,
+"module_mean_sim": 0.38874190185997015,
+"n_strong": 129
+},
+{
+"g": "UBP11",
+"id": "YKR098C",
+"module_shift": 0.11792615675280184,
+"module_mean_sim": 0.5195037115626322,
+"n_strong": 296
+},
+{
+"g": "IKI1",
+"id": "YHR187W",
+"module_shift": 0.11807362922196055,
+"module_mean_sim": 0.6161126546514881,
+"n_strong": 264
+},
+{
+"g": "SPT2",
+"id": "YER161C",
+"module_shift": 0.118108742008998,
+"module_mean_sim": 0.38117047977171753,
+"n_strong": 224
+},
+{
+"g": "SUT1",
+"id": "YGL162W",
+"module_shift": 0.12062307668817875,
+"module_mean_sim": 0.4318529359005566,
+"n_strong": 242
+},
+{
+"g": "MET18",
+"id": "YIL128W",
+"module_shift": 0.12121699592566566,
+"module_mean_sim": 0.467148815335485,
+"n_strong": 303
+},
+{
+"g": "SOK2",
+"id": "YMR016C",
+"module_shift": 0.12181642051701959,
+"module_mean_sim": 0.335079784344964,
+"n_strong": 271
+},
+{
+"g": "BUL2",
+"id": "YML111W",
+"module_shift": 0.1242145795095208,
+"module_mean_sim": 0.31749628645835487,
+"n_strong": 323
+},
+{
+"g": "MED2",
+"id": "YDL005C",
+"module_shift": 0.124407926957085,
+"module_mean_sim": 0.36658379297633353,
+"n_strong": 295
+},
+{
+"g": "ASI2",
+"id": "YNL159C",
+"module_shift": 0.12551631425383253,
+"module_mean_sim": 0.5996393196062306,
+"n_strong": 259
+},
+{
+"g": "BRR1",
+"id": "YPR057W",
+"module_shift": 0.12759131084013103,
+"module_mean_sim": 0.40874076979842466,
+"n_strong": 323
+},
+{
+"g": "AIM34",
+"id": "YMR003W",
+"module_shift": 0.12833048569633804,
+"module_mean_sim": 0.4118292538690386,
+"n_strong": 301
+},
+{
+"g": "CUL3",
+"id": "YGR003W",
+"module_shift": 0.130177861793501,
+"module_mean_sim": 0.5345604330844616,
+"n_strong": 268
+},
+{
+"g": "UBC11",
+"id": "YOR339C",
+"module_shift": 0.1317211997230999,
+"module_mean_sim": 0.44567651022789323,
+"n_strong": 314
+},
+{
+"g": "HOS4",
+"id": "YIL112W",
+"module_shift": 0.13324582141258043,
+"module_mean_sim": 0.41246043696010415,
+"n_strong": 265
+},
+{
+"g": "RDH54",
+"id": "YBR073W",
+"module_shift": 0.1344811020443189,
+"module_mean_sim": 0.34825210077699936,
+"n_strong": 326
+},
+{
+"g": "RFM1",
+"id": "YOR279C",
+"module_shift": 0.135558809759274,
+"module_mean_sim": 0.4091423791504931,
+"n_strong": 150
+},
+{
+"g": "SXM1",
+"id": "YDR395W",
+"module_shift": 0.13559367745253076,
+"module_mean_sim": 0.4752355066551401,
+"n_strong": 255
+},
+{
+"g": "INO1",
+"id": "YJL153C",
+"module_shift": 0.13661721465314988,
+"module_mean_sim": 0.48656669427514887,
+"n_strong": 293
+},
+{
+"g": "RAD17",
+"id": "YOR368W",
+"module_shift": 0.1368715646410558,
+"module_mean_sim": 0.3542834593789808,
+"n_strong": 235
+},
+{
+"g": "ARP8",
+"id": "YOR141C",
+"module_shift": 0.13819321953637947,
+"module_mean_sim": 0.436390282202874,
+"n_strong": 306
+},
+{
+"g": "IME1",
+"id": "YJR094C",
+"module_shift": 0.13947695541629768,
+"module_mean_sim": 0.42643062893773964,
+"n_strong": 339
+},
+{
+"g": "COM2",
+"id": "YER130C",
+"module_shift": 0.13990610155529604,
+"module_mean_sim": 0.3159610921637717,
+"n_strong": 268
+},
+{
+"g": "HSM3",
+"id": "YBR272C",
+"module_shift": 0.14043165826677548,
+"module_mean_sim": 0.3733521654171219,
+"n_strong": 296
+},
+{
+"g": "MLH1",
+"id": "YMR167W",
+"module_shift": 0.14093673288298064,
+"module_mean_sim": 0.45414882497188763,
+"n_strong": 209
+},
+{
+"g": "BIT61",
+"id": "YJL058C",
+"module_shift": 0.14145519829141348,
+"module_mean_sim": 0.42893739609543036,
+"n_strong": 345
+},
+{
+"g": "CKB1",
+"id": "YGL019W",
+"module_shift": 0.14167933456832546,
+"module_mean_sim": 0.37773063770649706,
+"n_strong": 219
+},
+{
+"g": "TRM1",
+"id": "YDR120C",
+"module_shift": 0.14200487460838865,
+"module_mean_sim": 0.7598059381533685,
+"n_strong": 150
+},
+{
+"g": "THI2",
+"id": "YBR240C",
+"module_shift": 0.14221553531505118,
+"module_mean_sim": 0.6375415406457673,
+"n_strong": 335
+},
+{
+"g": "JHD2",
+"id": "YJR119C",
+"module_shift": 0.14279069343601264,
+"module_mean_sim": 0.4901067160710014,
+"n_strong": 298
+},
+{
+"g": "YDR514C",
+"id": "YDR514C",
+"module_shift": 0.14626231770117257,
+"module_mean_sim": 0.6278046129219752,
+"n_strong": 335
+},
+{
+"g": "MBP1",
+"id": "YDL056W",
+"module_shift": 0.14751662875884788,
+"module_mean_sim": 0.43616550139763655,
+"n_strong": 263
+},
+{
+"g": "RPO41",
+"id": "YFL036W",
+"module_shift": 0.1479117940827181,
+"module_mean_sim": 0.49631721589057176,
+"n_strong": 259
+},
+{
+"g": "APQ12",
+"id": "YIL040W",
+"module_shift": 0.14837393925426154,
+"module_mean_sim": 0.4388120741786114,
+"n_strong": 276
+},
+{
+"g": "TCD1",
+"id": "YHR003C",
+"module_shift": 0.14859418204247193,
+"module_mean_sim": 0.5214760228515104,
+"n_strong": 327
+},
+{
+"g": "SLX5",
+"id": "YDL013W",
+"module_shift": 0.14865647881877267,
+"module_mean_sim": 0.287666626855361,
+"n_strong": 276
+},
+{
+"g": "PMS1",
+"id": "YNL082W",
+"module_shift": 0.14939162725724442,
+"module_mean_sim": 0.39854252548567454,
+"n_strong": 188
+},
+{
+"g": "SWR1",
+"id": "YDR334W",
+"module_shift": 0.15063425371660671,
+"module_mean_sim": 0.3784764133303742,
+"n_strong": 300
+},
+{
+"g": "RAS2",
+"id": "YNL098C",
+"module_shift": 0.1526123954893677,
+"module_mean_sim": 0.5304524386340167,
+"n_strong": 283
+},
+{
+"g": "ABF2",
+"id": "YMR072W",
+"module_shift": 0.15267916556003633,
+"module_mean_sim": 0.5287453365735545,
+"n_strong": 242
+},
+{
+"g": "NRG2",
+"id": "YBR066C",
+"module_shift": 0.15386580989404436,
+"module_mean_sim": 0.46826882884799276,
+"n_strong": 269
+},
+{
+"g": "TEP1",
+"id": "YNL128W",
+"module_shift": 0.15445967588795687,
+"module_mean_sim": 0.5548468079682144,
+"n_strong": 303
+},
+{
+"g": "GSP2",
+"id": "YOR185C",
+"module_shift": 0.15576210820595876,
+"module_mean_sim": 0.5692907021084079,
+"n_strong": 325
+},
+{
+"g": "SET4",
+"id": "YJL105W",
+"module_shift": 0.1558330179758155,
+"module_mean_sim": 0.6451025641049576,
+"n_strong": 293
+},
+{
+"g": "TOF1",
+"id": "YNL273W",
+"module_shift": 0.15600337081866975,
+"module_mean_sim": 0.45660009210813707,
+"n_strong": 261
+},
+{
+"g": "YMR1",
+"id": "YJR110W",
+"module_shift": 0.1563538820473693,
+"module_mean_sim": 0.48316723889470403,
+"n_strong": 320
+},
+{
+"g": "MRK1",
+"id": "YDL079C",
+"module_shift": 0.1576788095148888,
+"module_mean_sim": 0.5793209877757747,
+"n_strong": 310
+},
+{
+"g": "RTC1",
+"id": "YOL138C",
+"module_shift": 0.15889793621422726,
+"module_mean_sim": 0.4179719712990705,
+"n_strong": 217
+},
+{
+"g": "ATG17",
+"id": "YLR423C",
+"module_shift": 0.15996744376960556,
+"module_mean_sim": 0.583724696330794,
+"n_strong": 281
+},
+{
+"g": "YVH1",
+"id": "YIR026C",
+"module_shift": 0.16006892494868522,
+"module_mean_sim": 0.7874441068976183,
+"n_strong": 288
+},
+{
+"g": "HOS2",
+"id": "YGL194C",
+"module_shift": 0.16078054248960838,
+"module_mean_sim": 0.27848585690751215,
+"n_strong": 309
+},
+{
+"g": "NPT1",
+"id": "YOR209C",
+"module_shift": 0.16227525899971243,
+"module_mean_sim": 0.37982743979348726,
+"n_strong": 172
+},
+{
+"g": "FBP1",
+"id": "YLR377C",
+"module_shift": 0.16445852471394118,
+"module_mean_sim": 0.5323204715342205,
+"n_strong": 314
+},
+{
+"g": "SAP190",
+"id": "YKR028W",
+"module_shift": 0.16473472992516838,
+"module_mean_sim": 0.4212265978587405,
+"n_strong": 238
+},
+{
+"g": "SPT8",
+"id": "YLR055C",
+"module_shift": 0.1654540836678448,
+"module_mean_sim": 0.4648112858248639,
+"n_strong": 262
+},
+{
+"g": "SRN2",
+"id": "YLR119W",
+"module_shift": 0.16567453042679212,
+"module_mean_sim": 0.44930436917581984,
+"n_strong": 211
+},
+{
+"g": "HUB1",
+"id": "YNR032C-A",
+"module_shift": 0.1657099527407172,
+"module_mean_sim": 0.37555992661031795,
+"n_strong": 237
+},
+{
+"g": "CAD1",
+"id": "YDR423C",
+"module_shift": 0.16605550444303893,
+"module_mean_sim": 0.36215622948484344,
+"n_strong": 306
+},
+{
+"g": "SAS4",
+"id": "YDR181C",
+"module_shift": 0.1678473562493778,
+"module_mean_sim": 0.4259171158946031,
+"n_strong": 201
+},
+{
+"g": "PTC2",
+"id": "YER089C",
+"module_shift": 0.1694152315883834,
+"module_mean_sim": 0.4618284729198423,
+"n_strong": 268
+},
+{
+"g": "RNH203",
+"id": "YLR154C",
+"module_shift": 0.170154455833017,
+"module_mean_sim": 0.3882857768238048,
+"n_strong": 276
+},
+{
+"g": "SNF12",
+"id": "YNR023W",
+"module_shift": 0.17272272204093383,
+"module_mean_sim": 0.3416693147332955,
+"n_strong": 272
+},
+{
+"g": "PSK2",
+"id": "YOL045W",
+"module_shift": 0.17428203837526987,
+"module_mean_sim": 0.3423433180314594,
+"n_strong": 306
+},
+{
+"g": "MER1",
+"id": "YNL210W",
+"module_shift": 0.17594647489384552,
+"module_mean_sim": 0.4758993185305071,
+"n_strong": 276
+},
+{
+"g": "GAT4",
+"id": "YIR013C",
+"module_shift": 0.17623137902184424,
+"module_mean_sim": 0.6246889494342635,
+"n_strong": 274
+},
+{
+"g": "GPB1",
+"id": "YOR371C",
+"module_shift": 0.17704381719232742,
+"module_mean_sim": 0.3599665465976342,
+"n_strong": 302
+},
+{
+"g": "IES5",
+"id": "YER092W",
+"module_shift": 0.17969556877471882,
+"module_mean_sim": 0.41845321295221005,
+"n_strong": 305
+},
+{
+"g": "ACS1",
+"id": "YAL054C",
+"module_shift": 0.18041160557090685,
+"module_mean_sim": 0.5828821651788121,
+"n_strong": 278
+},
+{
+"g": "LNP1",
+"id": "YHR192W",
+"module_shift": 0.1811718258633673,
+"module_mean_sim": 0.39936983299026,
+"n_strong": 294
+},
+{
+"g": "IES1",
+"id": "YFL013C",
+"module_shift": 0.18167079908883005,
+"module_mean_sim": 0.3721369265712434,
+"n_strong": 291
+},
+{
+"g": "CLB5",
+"id": "YPR120C",
+"module_shift": 0.18249083971318442,
+"module_mean_sim": 0.33043338827845675,
+"n_strong": 303
+},
+{
+"g": "BCK1",
+"id": "YJL095W",
+"module_shift": 0.1825454295238495,
+"module_mean_sim": 0.4157228835240001,
+"n_strong": 284
+},
+{
+"g": "HAL5",
+"id": "YJL165C",
+"module_shift": 0.1827742452665022,
+"module_mean_sim": 0.6002157146054132,
+"n_strong": 235
+},
+{
+"g": "REH1",
+"id": "YLR387C",
+"module_shift": 0.18334535037182068,
+"module_mean_sim": 0.47873780219702844,
+"n_strong": 235
+},
+{
+"g": "GAL4",
+"id": "YPL248C",
+"module_shift": 0.18532217364788592,
+"module_mean_sim": 0.5000822708751389,
+"n_strong": 286
+},
+{
+"g": "MDS3",
+"id": "YGL197W",
+"module_shift": 0.18675890661929176,
+"module_mean_sim": 0.4840818173209134,
+"n_strong": 325
+},
+{
+"g": "MIP1",
+"id": "YOR330C",
+"module_shift": 0.18802982723337125,
+"module_mean_sim": 0.42017166091141106,
+"n_strong": 235
+},
+{
+"g": "FKH2",
+"id": "YNL068C",
+"module_shift": 0.18927086399397736,
+"module_mean_sim": 0.5385407528023278,
+"n_strong": 303
+},
+{
+"g": "YGR067C",
+"id": "YGR067C",
+"module_shift": 0.18937891573799887,
+"module_mean_sim": 0.5986447940355254,
+"n_strong": 304
+},
+{
+"g": "EDC3",
+"id": "YEL015W",
+"module_shift": 0.1905088396525604,
+"module_mean_sim": 0.3669172051573102,
+"n_strong": 280
+},
+{
+"g": "GAT3",
+"id": "YLR013W",
+"module_shift": 0.19170939627210315,
+"module_mean_sim": 0.34857119015080706,
+"n_strong": 318
+},
+{
+"g": "CUE4",
+"id": "YML101C",
+"module_shift": 0.19219982277294587,
+"module_mean_sim": 0.35865705332008796,
+"n_strong": 302
+},
+{
+"g": "LEO1",
+"id": "YOR123C",
+"module_shift": 0.19469864618813224,
+"module_mean_sim": 0.4856875289932313,
+"n_strong": 283
+},
+{
+"g": "FUN30",
+"id": "YAL019W",
+"module_shift": 0.1949629048999367,
+"module_mean_sim": 0.5453142742176476,
+"n_strong": 319
+},
+{
+"g": "ARG56",
+"id": "YER069W",
+"module_shift": 0.1973790798646281,
+"module_mean_sim": 0.3601282167398952,
+"n_strong": 294
+},
+{
+"g": "SOL1",
+"id": "YNR034W",
+"module_shift": 0.19800672721789336,
+"module_mean_sim": 0.4213887260878499,
+"n_strong": 270
+},
+{
+"g": "ESC1",
+"id": "YMR219W",
+"module_shift": 0.19831741790503146,
+"module_mean_sim": 0.44475303117279613,
+"n_strong": 293
+},
+{
+"g": "UFD2",
+"id": "YDL190C",
+"module_shift": 0.20007099825980973,
+"module_mean_sim": 0.5225796599860993,
+"n_strong": 272
+},
+{
+"g": "TMA46",
+"id": "YOR091W",
+"module_shift": 0.2013060150564403,
+"module_mean_sim": 0.7197923111702734,
+"n_strong": 308
+},
+{
+"g": "PRR2",
+"id": "YDL214C",
+"module_shift": 0.2020269263762989,
+"module_mean_sim": 0.6291038625948382,
+"n_strong": 244
+},
+{
+"g": "RAD23",
+"id": "YEL037C",
+"module_shift": 0.2020286229549931,
+"module_mean_sim": 0.3688904563159002,
+"n_strong": 247
+},
+{
+"g": "RRP6",
+"id": "YOR001W",
+"module_shift": 0.20305091261425628,
+"module_mean_sim": 0.7476875755364807,
+"n_strong": 244
+},
+{
+"g": "GGA1",
+"id": "YDR358W",
+"module_shift": 0.20380343860929026,
+"module_mean_sim": 0.7780405346807957,
+"n_strong": 284
+},
+{
+"g": "RME1",
+"id": "YGR044C",
+"module_shift": 0.20675715442089432,
+"module_mean_sim": 0.4602272383349162,
+"n_strong": 263
+},
+{
+"g": "HAM1",
+"id": "YJR069C",
+"module_shift": 0.2069088145262492,
+"module_mean_sim": 0.32862072382201,
+"n_strong": 239
+},
+{
+"g": "TMA20",
+"id": "YER007C-A",
+"module_shift": 0.21252702769650877,
+"module_mean_sim": 0.4680169242093682,
+"n_strong": 341
+},
+{
+"g": "NEJ1",
+"id": "YLR265C",
+"module_shift": 0.21286937123425587,
+"module_mean_sim": 0.35353082073481984,
+"n_strong": 297
+},
+{
+"g": "DEF1",
+"id": "YKL054C",
+"module_shift": 0.2152220779197378,
+"module_mean_sim": 0.387383120165554,
+"n_strong": 307
+},
+{
+"g": "SAN1",
+"id": "YDR143C",
+"module_shift": 0.21539798226159756,
+"module_mean_sim": 0.5391751915896387,
+"n_strong": 338
+},
+{
+"g": "FLO11",
+"id": "YIR019C",
+"module_shift": 0.21571223521973523,
+"module_mean_sim": 0.5631124995734343,
+"n_strong": 290
+},
+{
+"g": "PUS7",
+"id": "YOR243C",
+"module_shift": 0.216895683798673,
+"module_mean_sim": 0.7728393851874931,
+"n_strong": 285
+},
+{
+"g": "SWI3",
+"id": "YJL176C",
+"module_shift": 0.2170361967922974,
+"module_mean_sim": 0.5111450364017084,
+"n_strong": 273
+},
+{
+"g": "CEX1",
+"id": "YOR112W",
+"module_shift": 0.21861279511423545,
+"module_mean_sim": 0.4400983793679449,
+"n_strong": 271
+},
+{
+"g": "GIS4",
+"id": "YML006C",
+"module_shift": 0.21900741378822788,
+"module_mean_sim": 0.40956256720626427,
+"n_strong": 223
+},
+{
+"g": "SAM3",
+"id": "YPL274W",
+"module_shift": 0.22065264941103402,
+"module_mean_sim": 0.406693383122517,
+"n_strong": 317
+},
+{
+"g": "EUG1",
+"id": "YDR518W",
+"module_shift": 0.2208435597976088,
+"module_mean_sim": 0.4117250837699855,
+"n_strong": 245
+},
+{
+"g": "YPT7",
+"id": "YML001W",
+"module_shift": 0.22095363301476068,
+"module_mean_sim": 0.4191405488587174,
+"n_strong": 291
+},
+{
+"g": "HRD1",
+"id": "YOL013C",
+"module_shift": 0.22129694316310314,
+"module_mean_sim": 0.4149053198174195,
+"n_strong": 303
+},
+{
+"g": "TEX1",
+"id": "YNL253W",
+"module_shift": 0.22137055454919846,
+"module_mean_sim": 0.3545682028096989,
+"n_strong": 289
+},
+{
+"g": "MCM16",
+"id": "YPR046W",
+"module_shift": 0.22207686618053077,
+"module_mean_sim": 0.40359584164635215,
+"n_strong": 235
+},
+{
+"g": "SFB2",
+"id": "YNL049C",
+"module_shift": 0.22219145204801,
+"module_mean_sim": 0.4512764601036504,
+"n_strong": 289
+},
+{
+"g": "PHO13",
+"id": "YDL236W",
+"module_shift": 0.22236864066057505,
+"module_mean_sim": 0.3399043384949008,
+"n_strong": 113
+},
+{
+"g": "VPS30",
+"id": "YPL120W",
+"module_shift": 0.22330708878117578,
+"module_mean_sim": 0.38343185344511355,
+"n_strong": 266
+},
+{
+"g": "RAD10",
+"id": "YML095C",
+"module_shift": 0.2239569326024805,
+"module_mean_sim": 0.4341706177747762,
+"n_strong": 330
+},
+{
+"g": "HPC2",
+"id": "YBR215W",
+"module_shift": 0.22410298809097445,
+"module_mean_sim": 0.403493790840784,
+"n_strong": 281
+},
+{
+"g": "OCA2",
+"id": "YNL056W",
+"module_shift": 0.22491792599394816,
+"module_mean_sim": 0.3367157415864317,
+"n_strong": 301
+},
+{
+"g": "GCN5",
+"id": "YGR252W",
+"module_shift": 0.22529525199416567,
+"module_mean_sim": 0.3671854512470851,
+"n_strong": 290
+},
+{
+"g": "DSK2",
+"id": "YMR276W",
+"module_shift": 0.2260060802016315,
+"module_mean_sim": 0.46191159641075963,
+"n_strong": 306
+},
+{
+"g": "IRC5",
+"id": "YFR038W",
+"module_shift": 0.22612014153430263,
+"module_mean_sim": 0.5386919733535993,
+"n_strong": 299
+},
+{
+"g": "RED1",
+"id": "YLR263W",
+"module_shift": 0.22630923178287482,
+"module_mean_sim": 0.4657660880358982,
+"n_strong": 322
+},
+{
+"g": "PSY3",
+"id": "YLR376C",
+"module_shift": 0.2265007910789719,
+"module_mean_sim": 0.39817960717956014,
+"n_strong": 282
+},
+{
+"g": "HTA2",
+"id": "YBL003C",
+"module_shift": 0.22794481845565415,
+"module_mean_sim": 0.38608482267100164,
+"n_strong": 306
+},
+{
+"g": "UBX2",
+"id": "YML013W",
+"module_shift": 0.2285493487381523,
+"module_mean_sim": 0.48618875082354507,
+"n_strong": 244
+},
+{
+"g": "GTS1",
+"id": "YGL181W",
+"module_shift": 0.22963016968251435,
+"module_mean_sim": 0.4843082863189394,
+"n_strong": 310
+},
+{
+"g": "BAS1",
+"id": "YKR099W",
+"module_shift": 0.23078234095166378,
+"module_mean_sim": 0.6564098058971349,
+"n_strong": 189
+},
+{
+"g": "ATG7",
+"id": "YHR171W",
+"module_shift": 0.2311092634576653,
+"module_mean_sim": 0.6974255401178471,
+"n_strong": 276
+},
+{
+"g": "NTG1",
+"id": "YAL015C",
+"module_shift": 0.23240358193304095,
+"module_mean_sim": 0.4447270943461876,
+"n_strong": 245
+},
+{
+"g": "VPS72",
+"id": "YDR485C",
+"module_shift": 0.23740949115654963,
+"module_mean_sim": 0.3996184813326557,
+"n_strong": 281
+},
+{
+"g": "RBH2",
+"id": "YJR030C",
+"module_shift": 0.24017012770868815,
+"module_mean_sim": 0.4246808930791752,
+"n_strong": 304
+},
+{
+"g": "RKM3",
+"id": "YBR030W",
+"module_shift": 0.24969725938898557,
+"module_mean_sim": 0.5671245338738826,
+"n_strong": 305
+},
+{
+"g": "NDJ1",
+"id": "YOL104C",
+"module_shift": 0.24976449514450041,
+"module_mean_sim": 0.5413318136344616,
+"n_strong": 277
+},
+{
+"g": "CTH1",
+"id": "YDR151C",
+"module_shift": 0.25030627831906027,
+"module_mean_sim": 0.37871292668285955,
+"n_strong": 316
+},
+{
+"g": "SIR2",
+"id": "YDL042C",
+"module_shift": 0.2503602884644991,
+"module_mean_sim": 0.4844036065643018,
+"n_strong": 116
+},
+{
+"g": "VHR2",
+"id": "YER064C",
+"module_shift": 0.2521810230854022,
+"module_mean_sim": 0.3247620987843545,
+"n_strong": 197
+},
+{
+"g": "SAC1",
+"id": "YKL212W",
+"module_shift": 0.25362692174229723,
+"module_mean_sim": 0.3155076934971153,
+"n_strong": 280
+},
+{
+"g": "REC104",
+"id": "YHR157W",
+"module_shift": 0.2541086954844394,
+"module_mean_sim": 0.45758581067729365,
+"n_strong": 235
+},
+{
+"g": "RPA12",
+"id": "YJR063W",
+"module_shift": 0.2546307406758857,
+"module_mean_sim": 0.6849872429443765,
+"n_strong": 319
+},
+{
+"g": "RTT103",
+"id": "YDR289C",
+"module_shift": 0.2550493761274453,
+"module_mean_sim": 0.4157558561902945,
+"n_strong": 321
+},
+{
+"g": "HTZ1",
+"id": "YOL012C",
+"module_shift": 0.2570245735370216,
+"module_mean_sim": 0.42628260907246796,
+"n_strong": 284
+},
+{
+"g": "PKH1",
+"id": "YDR490C",
+"module_shift": 0.25725888712729816,
+"module_mean_sim": 0.45359680995854595,
+"n_strong": 269
+},
+{
+"g": "UBR2",
+"id": "YLR024C",
+"module_shift": 0.25870910351765725,
+"module_mean_sim": 0.43338149438693546,
+"n_strong": 336
+},
+{
+"g": "POM34",
+"id": "YLR018C",
+"module_shift": 0.2587322296864672,
+"module_mean_sim": 0.4696206791559041,
+"n_strong": 305
+},
+{
+"g": "HFM1",
+"id": "YGL251C",
+"module_shift": 0.2614772042593489,
+"module_mean_sim": 0.3320159687046018,
+"n_strong": 261
+},
+{
+"g": "ATG31",
+"id": "YDR022C",
+"module_shift": 0.26392496634013246,
+"module_mean_sim": 0.5348442396339902,
+"n_strong": 301
+},
+{
+"g": "SDC1",
+"id": "YDR469W",
+"module_shift": 0.2640896395137513,
+"module_mean_sim": 0.5220440307472013,
+"n_strong": 305
+},
+{
+"g": "NCL1",
+"id": "YBL024W",
+"module_shift": 0.2641920722320613,
+"module_mean_sim": 0.39113376362748187,
+"n_strong": 325
+},
+{
+"g": "SAW1",
+"id": "YAL027W",
+"module_shift": 0.26426239464633705,
+"module_mean_sim": 0.42901020802488377,
+"n_strong": 299
+},
+{
+"g": "CTL1",
+"id": "YMR180C",
+"module_shift": 0.26563079305232495,
+"module_mean_sim": 0.6040872519777634,
+"n_strong": 262
+},
+{
+"g": "OAF3",
+"id": "YKR064W",
+"module_shift": 0.2659926415641184,
+"module_mean_sim": 0.45442492270861534,
+"n_strong": 321
+},
+{
+"g": "THR4",
+"id": "YCR053W",
+"module_shift": 0.2662106404513926,
+"module_mean_sim": 0.3815945892749989,
+"n_strong": 235
+},
+{
+"g": "SIT4",
+"id": "YDL047W",
+"module_shift": 0.26717369893515597,
+"module_mean_sim": 0.4131281452271152,
+"n_strong": 286
+},
+{
+"g": "RNH202",
+"id": "YDR279W",
+"module_shift": 0.2676503105677049,
+"module_mean_sim": 0.4863340674595058,
+"n_strong": 310
+},
+{
+"g": "HIR1",
+"id": "YBL008W",
+"module_shift": 0.26776161855852104,
+"module_mean_sim": 0.39091193368504235,
+"n_strong": 274
+},
+{
+"g": "ESC2",
+"id": "YDR363W",
+"module_shift": 0.26887686201131195,
+"module_mean_sim": 0.4750606055307179,
+"n_strong": 193
+},
+{
+"g": "CSM1",
+"id": "YCR086W",
+"module_shift": 0.27027664248699035,
+"module_mean_sim": 0.4053564616695811,
+"n_strong": 169
+},
+{
+"g": "YPR078C",
+"id": "YPR078C",
+"module_shift": 0.27435150068644604,
+"module_mean_sim": 0.6366554220405652,
+"n_strong": 314
+},
+{
+"g": "CDC40",
+"id": "YDR364C",
+"module_shift": 0.2782077738827214,
+"module_mean_sim": 0.4086231898472877,
+"n_strong": 297
+},
+{
+"g": "RCE1",
+"id": "YMR274C",
+"module_shift": 0.27894526003002257,
+"module_mean_sim": 0.5469950652093629,
+"n_strong": 302
+},
+{
+"g": "ETT1",
+"id": "YOR051C",
+"module_shift": 0.27976387610294867,
+"module_mean_sim": 0.49339663701555636,
+"n_strong": 251
+},
+{
+"g": "SEH1",
+"id": "YGL100W",
+"module_shift": 0.28110831954052085,
+"module_mean_sim": 0.3228245539370365,
+"n_strong": 215
+},
+{
+"g": "SNF7",
+"id": "YLR025W",
+"module_shift": 0.28302853737914757,
+"module_mean_sim": 0.45035855252102036,
+"n_strong": 201
+},
+{
+"g": "CAF130",
+"id": "YGR134W",
+"module_shift": 0.2855002161842213,
+"module_mean_sim": 0.3764750549527086,
+"n_strong": 285
+},
+{
+"g": "UPA2",
+"id": "YMR310C",
+"module_shift": 0.2856894392480215,
+"module_mean_sim": 0.754233716214452,
+"n_strong": 303
+},
+{
+"g": "LTV1",
+"id": "YKL143W",
+"module_shift": 0.2895600061368749,
+"module_mean_sim": 0.81501936511496,
+"n_strong": 308
+},
+{
+"g": "URA7",
+"id": "YBL039C",
+"module_shift": 0.2905346900639454,
+"module_mean_sim": 0.3420433173211226,
+"n_strong": 235
+},
+{
+"g": "PPZ1",
+"id": "YML016C",
+"module_shift": 0.2912094956479508,
+"module_mean_sim": 0.49443558683944083,
+"n_strong": 277
+},
+{
+"g": "MPH1",
+"id": "YIR002C",
+"module_shift": 0.2914157479072704,
+"module_mean_sim": 0.3742338340583289,
+"n_strong": 254
+},
+{
+"g": "IRC3",
+"id": "YDR332W",
+"module_shift": 0.2914747909567829,
+"module_mean_sim": 0.48440307356502904,
+"n_strong": 313
+},
+{
+"g": "ZDS1",
+"id": "YMR273C",
+"module_shift": 0.29215991643837375,
+"module_mean_sim": 0.3785799108685373,
+"n_strong": 364
+},
+{
+"g": "ASI1",
+"id": "YMR119W",
+"module_shift": 0.2943343498198485,
+"module_mean_sim": 0.4634600198140197,
+"n_strong": 289
+},
+{
+"g": "DDC1",
+"id": "YPL194W",
+"module_shift": 0.2955591696572622,
+"module_mean_sim": 0.4475114216435672,
+"n_strong": 274
+},
+{
+"g": "VPS24",
+"id": "YKL041W",
+"module_shift": 0.29560334067974897,
+"module_mean_sim": 0.46783764258678995,
+"n_strong": 262
+},
+{
+"g": "PUF3",
+"id": "YLL013C",
+"module_shift": 0.29576861781345615,
+"module_mean_sim": 0.25789629351762283,
+"n_strong": 251
+},
+{
+"g": "THP1",
+"id": "YOL072W",
+"module_shift": 0.30011802279320093,
+"module_mean_sim": 0.3154222748773964,
+"n_strong": 302
+},
+{
+"g": "DXO1",
+"id": "YDR370C",
+"module_shift": 0.30118548559334263,
+"module_mean_sim": 0.4473987054817003,
+"n_strong": 317
+},
+{
+"g": "BCS1",
+"id": "YDR375C",
+"module_shift": 0.3056362106780264,
+"module_mean_sim": 0.5757371749888125,
+"n_strong": 280
+},
+{
+"g": "VPS15",
+"id": "YBR097W",
+"module_shift": 0.3061505669213595,
+"module_mean_sim": 0.4327365364011564,
+"n_strong": 309
+},
+{
+"g": "CUE3",
+"id": "YGL110C",
+"module_shift": 0.30647234465222617,
+"module_mean_sim": 0.40790901851054195,
+"n_strong": 286
+},
+{
+"g": "CWC15",
+"id": "YDR163W",
+"module_shift": 0.30679761777272063,
+"module_mean_sim": 0.4887952338021676,
+"n_strong": 235
+},
+{
+"g": "GFD1",
+"id": "YMR255W",
+"module_shift": 0.3099833025107948,
+"module_mean_sim": 0.4380141237388549,
+"n_strong": 288
+},
+{
+"g": "IMH1",
+"id": "YLR309C",
+"module_shift": 0.3113485235744605,
+"module_mean_sim": 0.3885869421700272,
+"n_strong": 294
+},
+{
+"g": "TMA23",
+"id": "YMR269W",
+"module_shift": 0.3114923638420906,
+"module_mean_sim": 0.7387673003285797,
+"n_strong": 292
+},
+{
+"g": "TMC1",
+"id": "YOR052C",
+"module_shift": 0.3121805165877274,
+"module_mean_sim": 0.6629936475894957,
+"n_strong": 333
+},
+{
+"g": "SWC3",
+"id": "YAL011W",
+"module_shift": 0.31284465934042777,
+"module_mean_sim": 0.28074017598215384,
+"n_strong": 275
+},
+{
+"g": "TAD1",
+"id": "YGL243W",
+"module_shift": 0.31307599039019596,
+"module_mean_sim": 0.49975917352324045,
+"n_strong": 307
+},
+{
+"g": "SAP155",
+"id": "YFR040W",
+"module_shift": 0.31532176849329235,
+"module_mean_sim": 0.38054013619423893,
+"n_strong": 291
+},
+{
+"g": "IME4",
+"id": "YGL192W",
+"module_shift": 0.3158144792503453,
+"module_mean_sim": 0.2853999946644802,
+"n_strong": 320
+},
+{
+"g": "SPS1",
+"id": "YDR523C",
+"module_shift": 0.3162168837536809,
+"module_mean_sim": 0.6304938679027137,
+"n_strong": 323
+},
+{
+"g": "ATG12",
+"id": "YBR217W",
+"module_shift": 0.31677637562050615,
+"module_mean_sim": 0.5133709093146822,
+"n_strong": 256
+},
+{
+"g": "MAK31",
+"id": "YCR020C-A",
+"module_shift": 0.3178144871143086,
+"module_mean_sim": 0.3568259788845834,
+"n_strong": 227
+},
+{
+"g": "KAP114",
+"id": "YGL241W",
+"module_shift": 0.31880714401366295,
+"module_mean_sim": 0.3323399673693357,
+"n_strong": 299
+},
+{
+"g": "YRR1",
+"id": "YOR162C",
+"module_shift": 0.3191703364322529,
+"module_mean_sim": 0.2979494366870838,
+"n_strong": 319
+},
+{
+"g": "THO1",
+"id": "YER063W",
+"module_shift": 0.3192895427660443,
+"module_mean_sim": 0.41508072381217204,
+"n_strong": 301
+},
+{
+"g": "FPK1",
+"id": "YNR047W",
+"module_shift": 0.31932152737101327,
+"module_mean_sim": 0.5412321638925597,
+"n_strong": 275
+},
+{
+"g": "MND2",
+"id": "YIR025W",
+"module_shift": 0.320547097366365,
+"module_mean_sim": 0.48576846179067457,
+"n_strong": 278
+},
+{
+"g": "RPN14",
+"id": "YGL004C",
+"module_shift": 0.3219836633383098,
+"module_mean_sim": 0.40774332427447296,
+"n_strong": 299
+},
+{
+"g": "RUB1",
+"id": "YDR139C",
+"module_shift": 0.3228247874143722,
+"module_mean_sim": 0.3946893601389434,
+"n_strong": 302
+},
+{
+"g": "RAD18",
+"id": "YCR066W",
+"module_shift": 0.3263721061720281,
+"module_mean_sim": 0.3961121347241566,
+"n_strong": 278
+},
+{
+"g": "RGS2",
+"id": "YOR107W",
+"module_shift": 0.3264378002713964,
+"module_mean_sim": 0.39443197696347915,
+"n_strong": 305
+},
+{
+"g": "MKK1",
+"id": "YOR231W",
+"module_shift": 0.3269566105923511,
+"module_mean_sim": 0.41526738165104826,
+"n_strong": 333
+},
+{
+"g": "EDC2",
+"id": "YER035W",
+"module_shift": 0.3280585985043318,
+"module_mean_sim": 0.7751841339077934,
+"n_strong": 305
+},
+{
+"g": "RDS2",
+"id": "YPL133C",
+"module_shift": 0.3284979319016487,
+"module_mean_sim": 0.32038284229742253,
+"n_strong": 249
+},
+{
+"g": "YDR131C",
+"id": "YDR131C",
+"module_shift": 0.3297693608160859,
+"module_mean_sim": 0.5237482402600405,
+"n_strong": 295
+},
+{
+"g": "HUG1",
+"id": "YML058W-A",
+"module_shift": 0.33109620723659366,
+"module_mean_sim": 0.48914520962896474,
+"n_strong": 299
+},
+{
+"g": "POL4",
+"id": "YCR014C",
+"module_shift": 0.33413331423654147,
+"module_mean_sim": 0.4216823201772526,
+"n_strong": 302
+},
+{
+"g": "SML1",
+"id": "YML058W",
+"module_shift": 0.33476328325943455,
+"module_mean_sim": 0.3603320899235726,
+"n_strong": 282
+},
+{
+"g": "NRM1",
+"id": "YNR009W",
+"module_shift": 0.33498767549387043,
+"module_mean_sim": 0.4235368898498591,
+"n_strong": 284
+},
+{
+"g": "ARG81",
+"id": "YML099C",
+"module_shift": 0.33508734179816224,
+"module_mean_sim": 0.4632091445282398,
+"n_strong": 65
+},
+{
+"g": "YIL001W",
+"id": "YIL001W",
+"module_shift": 0.3351746935940514,
+"module_mean_sim": 0.30130779017847703,
+"n_strong": 255
+},
+{
+"g": "UBS1",
+"id": "YBR165W",
+"module_shift": 0.3365952898612689,
+"module_mean_sim": 0.38057874786301704,
+"n_strong": 293
+},
+{
+"g": "CTR9",
+"id": "YOL145C",
+"module_shift": 0.3377239804099609,
+"module_mean_sim": 0.3603059840764282,
+"n_strong": 308
+},
+{
+"g": "THP2",
+"id": "YHR167W",
+"module_shift": 0.33980983294937256,
+"module_mean_sim": 0.455684837926984,
+"n_strong": 231
+},
+{
+"g": "MCA1",
+"id": "YOR197W",
+"module_shift": 0.34115194743946975,
+"module_mean_sim": 0.35398471652485447,
+"n_strong": 273
+},
+{
+"g": "RAD33",
+"id": "YML011C",
+"module_shift": 0.34231107623572915,
+"module_mean_sim": 0.3657642945518279,
+"n_strong": 353
+},
+{
+"g": "PHO80",
+"id": "YOL001W",
+"module_shift": 0.34243417798854264,
+"module_mean_sim": 0.40225455458774695,
+"n_strong": 257
+},
+{
+"g": "QRI7",
+"id": "YDL104C",
+"module_shift": 0.34362070816100815,
+"module_mean_sim": 0.3456979280146962,
+"n_strong": 273
+},
+{
+"g": "PEX4",
+"id": "YGR133W",
+"module_shift": 0.343671850006298,
+"module_mean_sim": 0.41954232977191125,
+"n_strong": 270
+},
+{
+"g": "CLB6",
+"id": "YGR109C",
+"module_shift": 0.34660321083384693,
+"module_mean_sim": 0.37796758165418665,
+"n_strong": 289
+},
+{
+"g": "HAP3",
+"id": "YBL021C",
+"module_shift": 0.3476818249737109,
+"module_mean_sim": 0.4312362338973038,
+"n_strong": 176
+},
+{
+"g": "CMK1",
+"id": "YFR014C",
+"module_shift": 0.3479135375826686,
+"module_mean_sim": 0.5608391125228016,
+"n_strong": 259
+},
+{
+"g": "YJR084W",
+"id": "YJR084W",
+"module_shift": 0.3486572859876216,
+"module_mean_sim": 0.4472079787085132,
+"n_strong": 306
+},
+{
+"g": "SDD2",
+"id": "YMR074C",
+"module_shift": 0.3510685773353459,
+"module_mean_sim": 0.40929047541869756,
+"n_strong": 289
+},
+{
+"g": "MGT1",
+"id": "YDL200C",
+"module_shift": 0.3521200798733558,
+"module_mean_sim": 0.555963693755643,
+"n_strong": 336
+},
+{
+"g": "JSN1",
+"id": "YJR091C",
+"module_shift": 0.3523068496805361,
+"module_mean_sim": 0.47208893691729625,
+"n_strong": 278
+},
+{
+"g": "LOC1",
+"id": "YFR001W",
+"module_shift": 0.35296520052323954,
+"module_mean_sim": 0.6998547873719723,
+"n_strong": 106
+},
+{
+"g": "MSG5",
+"id": "YNL053W",
+"module_shift": 0.35454583923066735,
+"module_mean_sim": 0.3253249307568716,
+"n_strong": 280
+},
+{
+"g": "RPN13",
+"id": "YLR421C",
+"module_shift": 0.3569294129843934,
+"module_mean_sim": 0.41403215707966157,
+"n_strong": 356
+},
+{
+"g": "FKH1",
+"id": "YIL131C",
+"module_shift": 0.357230694026629,
+"module_mean_sim": 0.5402150082923529,
+"n_strong": 213
+},
+{
+"g": "UBP16",
+"id": "YPL072W",
+"module_shift": 0.3626602736504624,
+"module_mean_sim": 0.4987586368914267,
+"n_strong": 335
+},
+{
+"g": "GCN20",
+"id": "YFR009W",
+"module_shift": 0.36272135929034005,
+"module_mean_sim": 0.47695167865255444,
+"n_strong": 294
+},
+{
+"g": "MSH5",
+"id": "YDL154W",
+"module_shift": 0.3630524134371653,
+"module_mean_sim": 0.4068548084121422,
+"n_strong": 301
+},
+{
+"g": "UBX7",
+"id": "YBR273C",
+"module_shift": 0.36312671406335906,
+"module_mean_sim": 0.3912793512432213,
+"n_strong": 344
+},
+{
+"g": "SPS4",
+"id": "YOR313C",
+"module_shift": 0.3689082664297851,
+"module_mean_sim": 0.34565634390487654,
+"n_strong": 287
+},
+{
+"g": "MEP2",
+"id": "YNL142W",
+"module_shift": 0.3692891560738946,
+"module_mean_sim": 0.3975039084390859,
+"n_strong": 304
+},
+{
+"g": "YPK3",
+"id": "YBR028C",
+"module_shift": 0.37213058968797574,
+"module_mean_sim": 0.47151436612407777,
+"n_strong": 321
+},
+{
+"g": "CRT10",
+"id": "YOL063C",
+"module_shift": 0.37215999429510105,
+"module_mean_sim": 0.39754760163262837,
+"n_strong": 249
+},
+{
+"g": "RTF1",
+"id": "YGL244W",
+"module_shift": 0.3726786667773724,
+"module_mean_sim": 0.3737769660527295,
+"n_strong": 272
+},
+{
+"g": "ITT1",
+"id": "YML068W",
+"module_shift": 0.3730837743971277,
+"module_mean_sim": 0.41202818703831356,
+"n_strong": 350
+},
+{
+"g": "BSP1",
+"id": "YPR171W",
+"module_shift": 0.3749246220977169,
+"module_mean_sim": 0.3847842955705623,
+"n_strong": 322
+},
+{
+"g": "RIM1",
+"id": "YCR028C-A",
+"module_shift": 0.37574286134473156,
+"module_mean_sim": 0.33573134376216934,
+"n_strong": 307
+},
+{
+"g": "ATG4",
+"id": "YNL223W",
+"module_shift": 0.3778040085148216,
+"module_mean_sim": 0.7003240751254785,
+"n_strong": 294
+},
+{
+"g": "HOP2",
+"id": "YGL033W",
+"module_shift": 0.3787123144425474,
+"module_mean_sim": 0.2506467525104397,
+"n_strong": 306
+},
+{
+"g": "CLG1",
+"id": "YGL215W",
+"module_shift": 0.3805433924764057,
+"module_mean_sim": 0.3568096243184232,
+"n_strong": 301
+},
+{
+"g": "PSY2",
+"id": "YNL201C",
+"module_shift": 0.38110709269723364,
+"module_mean_sim": 0.4283868312258021,
+"n_strong": 314
+},
+{
+"g": "HPA2",
+"id": "YPR193C",
+"module_shift": 0.38269827475695545,
+"module_mean_sim": 0.5857719998701818,
+"n_strong": 293
+},
+{
+"g": "LEU3",
+"id": "YLR451W",
+"module_shift": 0.38294255947655126,
+"module_mean_sim": 0.5696788131478361,
+"n_strong": 211
+},
+{
+"g": "SUT2",
+"id": "YPR009W",
+"module_shift": 0.3839517623281624,
+"module_mean_sim": 0.4766145784652896,
+"n_strong": 253
+},
+{
+"g": "SPO12",
+"id": "YHR152W",
+"module_shift": 0.3855200773561973,
+"module_mean_sim": 0.43139107023079626,
+"n_strong": 304
+},
+{
+"g": "PNC1",
+"id": "YGL037C",
+"module_shift": 0.385986927630081,
+"module_mean_sim": 0.8240848814947678,
+"n_strong": 307
+},
+{
+"g": "ASG1",
+"id": "YIL130W",
+"module_shift": 0.3861730279367959,
+"module_mean_sim": 0.423169824342956,
+"n_strong": 257
+},
+{
+"g": "CSE2",
+"id": "YNR010W",
+"module_shift": 0.38625785073815894,
+"module_mean_sim": 0.3998639748199952,
+"n_strong": 261
+},
+{
+"g": "SLX4",
+"id": "YLR135W",
+"module_shift": 0.3876610119338922,
+"module_mean_sim": 0.4016623246485517,
+"n_strong": 293
+},
+{
+"g": "LSM1",
+"id": "YJL124C",
+"module_shift": 0.3938876878355011,
+"module_mean_sim": 0.4907150897108128,
+"n_strong": 310
+},
+{
+"g": "LRP1",
+"id": "YHR081W",
+"module_shift": 0.3942416271186347,
+"module_mean_sim": 0.6447657490797897,
+"n_strong": 217
+},
+{
+"g": "TBS1",
+"id": "YBR150C",
+"module_shift": 0.39459655069959576,
+"module_mean_sim": 0.468280568442227,
+"n_strong": 295
+},
+{
+"g": "DCN1",
+"id": "YLR128W",
+"module_shift": 0.3978038088298436,
+"module_mean_sim": 0.42878517165455704,
+"n_strong": 305
+},
+{
+"g": "GCN1",
+"id": "YGL195W",
+"module_shift": 0.39787251994430917,
+"module_mean_sim": 0.4978509539653339,
+"n_strong": 288
+},
+{
+"g": "DIG2",
+"id": "YDR480W",
+"module_shift": 0.3987777239133139,
+"module_mean_sim": 0.37537567727528215,
+"n_strong": 217
+},
+{
+"g": "SRX1",
+"id": "YKL086W",
+"module_shift": 0.3999633850553182,
+"module_mean_sim": 0.6141558887799381,
+"n_strong": 307
+},
+{
+"g": "YUH1",
+"id": "YJR099W",
+"module_shift": 0.40048759799818345,
+"module_mean_sim": 0.35264362158746915,
+"n_strong": 311
+},
+{
+"g": "TYE7",
+"id": "YOR344C",
+"module_shift": 0.4031489468428124,
+"module_mean_sim": 0.33321693778661154,
+"n_strong": 275
+},
+{
+"g": "THI3",
+"id": "YDL080C",
+"module_shift": 0.4056291045643362,
+"module_mean_sim": 0.4006425795713275,
+"n_strong": 294
+},
+{
+"g": "SCS2",
+"id": "YER120W",
+"module_shift": 0.4080459916403819,
+"module_mean_sim": 0.427680850245249,
+"n_strong": 258
+},
+{
+"g": "STD1",
+"id": "YOR047C",
+"module_shift": 0.40871486924116485,
+"module_mean_sim": 0.40455818116553127,
+"n_strong": 275
+},
+{
+"g": "ELP3",
+"id": "YPL086C",
+"module_shift": 0.40902417947083325,
+"module_mean_sim": 0.7554790595845812,
+"n_strong": 254
+},
+{
+"g": "FIN1",
+"id": "YDR130C",
+"module_shift": 0.411290797946616,
+"module_mean_sim": 0.41538114361372946,
+"n_strong": 153
+},
+{
+"g": "POL32",
+"id": "YJR043C",
+"module_shift": 0.41165920933084493,
+"module_mean_sim": 0.5092524067184248,
+"n_strong": 287
+},
+{
+"g": "CPT1",
+"id": "YNL130C",
+"module_shift": 0.4121272663773679,
+"module_mean_sim": 0.39779729671548525,
+"n_strong": 318
+},
+{
+"g": "SGT2",
+"id": "YOR007C",
+"module_shift": 0.41264242277924645,
+"module_mean_sim": 0.3141674161567217,
+"n_strong": 314
+},
+{
+"g": "VID24",
+"id": "YBR105C",
+"module_shift": 0.413102100062801,
+"module_mean_sim": 0.5011965831497701,
+"n_strong": 308
+},
+{
+"g": "SGS1",
+"id": "YMR190C",
+"module_shift": 0.41310957404306575,
+"module_mean_sim": 0.42543360306350736,
+"n_strong": 235
+},
+{
+"g": "YPR196W",
+"id": "YPR196W",
+"module_shift": 0.4132629790307551,
+"module_mean_sim": 0.5648519067967471,
+"n_strong": 333
+},
+{
+"g": "RPH1",
+"id": "YER169W",
+"module_shift": 0.41406194027067755,
+"module_mean_sim": 0.44242407865472083,
+"n_strong": 328
+},
+{
+"g": "ARR1",
+"id": "YPR199C",
+"module_shift": 0.4161691006244345,
+"module_mean_sim": 0.45263161559450454,
+"n_strong": 301
+},
+{
+"g": "NCA2",
+"id": "YPR155C",
+"module_shift": 0.4176421778661069,
+"module_mean_sim": 0.6487630666306857,
+"n_strong": 322
+},
+{
+"g": "UBX4",
+"id": "YMR067C",
+"module_shift": 0.41835841854929534,
+"module_mean_sim": 0.43684649178864454,
+"n_strong": 305
+},
+{
+"g": "PCL10",
+"id": "YGL134W",
+"module_shift": 0.41982588057051784,
+"module_mean_sim": 0.3512852179843369,
+"n_strong": 306
+},
+{
+"g": "ELF1",
+"id": "YKL160W",
+"module_shift": 0.42056375695628956,
+"module_mean_sim": 0.38565798903856646,
+"n_strong": 307
+},
+{
+"g": "TUM1",
+"id": "YOR251C",
+"module_shift": 0.42125726317056444,
+"module_mean_sim": 0.4064332981710135,
+"n_strong": 324
+},
+{
+"g": "DID4",
+"id": "YKL002W",
+"module_shift": 0.42332830828999685,
+"module_mean_sim": 0.430402202926754,
+"n_strong": 276
+},
+{
+"g": "VPS13",
+"id": "YLL040C",
+"module_shift": 0.42336533918573355,
+"module_mean_sim": 0.5849821525855211,
+"n_strong": 231
+},
+{
+"g": "TMA22",
+"id": "YJR014W",
+"module_shift": 0.4252465134335697,
+"module_mean_sim": 0.42498093177119517,
+"n_strong": 329
+},
+{
+"g": "BUD6",
+"id": "YLR319C",
+"module_shift": 0.42676442054446384,
+"module_mean_sim": 0.5469284584050166,
+"n_strong": 286
+},
+{
+"g": "VPS3",
+"id": "YDR495C",
+"module_shift": 0.4276080533601417,
+"module_mean_sim": 0.4295656200245762,
+"n_strong": 272
+},
+{
+"g": "IST3",
+"id": "YIR005W",
+"module_shift": 0.429626965215328,
+"module_mean_sim": 0.3918455456265585,
+"n_strong": 320
+},
+{
+"g": "UAF30",
+"id": "YOR295W",
+"module_shift": 0.43095158419193097,
+"module_mean_sim": 0.4807708696221997,
+"n_strong": 311
+},
+{
+"g": "YCK2",
+"id": "YNL154C",
+"module_shift": 0.43245781733220956,
+"module_mean_sim": 0.46117180712494155,
+"n_strong": 269
+},
+{
+"g": "ZDS2",
+"id": "YML109W",
+"module_shift": 0.4337730441031179,
+"module_mean_sim": 0.43059464711790696,
+"n_strong": 254
+},
+{
+"g": "VIK1",
+"id": "YPL253C",
+"module_shift": 0.43395352029098455,
+"module_mean_sim": 0.40858797078181147,
+"n_strong": 303
+},
+{
+"g": "EKI1",
+"id": "YDR147W",
+"module_shift": 0.43611732708107026,
+"module_mean_sim": 0.39830009855966153,
+"n_strong": 341
+},
+{
+"g": "REX3",
+"id": "YLR107W",
+"module_shift": 0.43675941734951323,
+"module_mean_sim": 0.45823801771500766,
+"n_strong": 311
+},
+{
+"g": "RDS1",
+"id": "YCR106W",
+"module_shift": 0.4372646951526235,
+"module_mean_sim": 0.4671575169522129,
+"n_strong": 277
+},
+{
+"g": "NTC20",
+"id": "YBR188C",
+"module_shift": 0.4374374865019508,
+"module_mean_sim": 0.40788203152089225,
+"n_strong": 296
+},
+{
+"g": "MIY3",
+"id": "YGL082W",
+"module_shift": 0.4378833131899174,
+"module_mean_sim": 0.2970871767265199,
+"n_strong": 289
+},
+{
+"g": "GLG2",
+"id": "YJL137C",
+"module_shift": 0.4382484648131563,
+"module_mean_sim": 0.4555824890784368,
+"n_strong": 318
+},
+{
+"g": "EST1",
+"id": "YLR233C",
+"module_shift": 0.44025173469068746,
+"module_mean_sim": 0.45796289991946604,
+"n_strong": 193
+},
+{
+"g": "ZWF1",
+"id": "YNL241C",
+"module_shift": 0.44162097803688705,
+"module_mean_sim": 0.46906070142668665,
+"n_strong": 207
+},
+{
+"g": "DOA4",
+"id": "YDR069C",
+"module_shift": 0.4416842437369692,
+"module_mean_sim": 0.5633708915916755,
+"n_strong": 300
+},
+{
+"g": "GTA1",
+"id": "YEL043W",
+"module_shift": 0.4424410094987469,
+"module_mean_sim": 0.4849969471036917,
+"n_strong": 336
+},
+{
+"g": "OPI3",
+"id": "YJR073C",
+"module_shift": 0.4443107815002246,
+"module_mean_sim": 0.4085955902731039,
+"n_strong": 338
+},
+{
+"g": "RTT102",
+"id": "YGR275W",
+"module_shift": 0.44537204640570366,
+"module_mean_sim": 0.5011084617750635,
+"n_strong": 261
+},
+{
+"g": "MMS2",
+"id": "YGL087C",
+"module_shift": 0.4474653259550023,
+"module_mean_sim": 0.47791013071390054,
+"n_strong": 297
+},
+{
+"g": "HAP1",
+"id": "YLR256W",
+"module_shift": 0.44757357000529385,
+"module_mean_sim": 0.3982012700621568,
+"n_strong": 282
+},
+{
+"g": "IOC4",
+"id": "YMR044W",
+"module_shift": 0.4508376425540317,
+"module_mean_sim": 0.4498219343336975,
+"n_strong": 278
+},
+{
+"g": "BMH1",
+"id": "YER177W",
+"module_shift": 0.4520639736792133,
+"module_mean_sim": 0.6304853886477574,
+"n_strong": 247
+},
+{
+"g": "ERI1",
+"id": "YPL096C-A",
+"module_shift": 0.45241832534920756,
+"module_mean_sim": 0.40190192678646075,
+"n_strong": 305
+},
+{
+"g": "RUP1",
+"id": "YOR138C",
+"module_shift": 0.4542123127208598,
+"module_mean_sim": 0.47104051293930027,
+"n_strong": 241
+},
+{
+"g": "DON1",
+"id": "YDR273W",
+"module_shift": 0.45464679071340663,
+"module_mean_sim": 0.45543919849356884,
+"n_strong": 302
+},
+{
+"g": "CDC73",
+"id": "YLR418C",
+"module_shift": 0.4547707719095748,
+"module_mean_sim": 0.3569505469560692,
+"n_strong": 304
+},
+{
+"g": "CKA1",
+"id": "YIL035C",
+"module_shift": 0.45779291101155384,
+"module_mean_sim": 0.42949506325581344,
+"n_strong": 140
+},
+{
+"g": "SIM1",
+"id": "YIL123W",
+"module_shift": 0.45877322038827223,
+"module_mean_sim": 0.38616542739839227,
+"n_strong": 254
+},
+{
+"g": "EAF6",
+"id": "YJR082C",
+"module_shift": 0.46065708979591224,
+"module_mean_sim": 0.39918702042853765,
+"n_strong": 294
+},
+{
+"g": "SQS1",
+"id": "YNL224C",
+"module_shift": 0.46232940418250873,
+"module_mean_sim": 0.32598770022923146,
+"n_strong": 298
+},
+{
+"g": "ASK10",
+"id": "YGR097W",
+"module_shift": 0.46461963278427487,
+"module_mean_sim": 0.5270846927559721,
+"n_strong": 234
+},
+{
+"g": "URE2",
+"id": "YNL229C",
+"module_shift": 0.4671360903117186,
+"module_mean_sim": 0.39949149913698356,
+"n_strong": 231
+},
+{
+"g": "NUT1",
+"id": "YGL151W",
+"module_shift": 0.4672700560287679,
+"module_mean_sim": 0.41796493902485,
+"n_strong": 268
+},
+{
+"g": "PFK27",
+"id": "YOL136C",
+"module_shift": 0.4689095374136891,
+"module_mean_sim": 0.4108578682813519,
+"n_strong": 303
+},
+{
+"g": "BMT2",
+"id": "YBR141C",
+"module_shift": 0.4691891263412409,
+"module_mean_sim": 0.7669905472046594,
+"n_strong": 295
+},
+{
+"g": "EAF1",
+"id": "YDR359C",
+"module_shift": 0.4700582724222603,
+"module_mean_sim": 0.4676104854153303,
+"n_strong": 335
+},
+{
+"g": "NGG1",
+"id": "YDR176W",
+"module_shift": 0.4720240894826571,
+"module_mean_sim": 0.4510971509976703,
+"n_strong": 284
+},
+{
+"g": "PSR2",
+"id": "YLR019W",
+"module_shift": 0.47401716582711834,
+"module_mean_sim": 0.4049786571390277,
+"n_strong": 306
+},
+{
+"g": "NTG2",
+"id": "YOL043C",
+"module_shift": 0.47458669231298994,
+"module_mean_sim": 0.5674941473138564,
+"n_strong": 223
+},
+{
+"g": "SHU1",
+"id": "YHL006C",
+"module_shift": 0.4747256916852576,
+"module_mean_sim": 0.30100925648612314,
+"n_strong": 303
+},
+{
+"g": "CIN2",
+"id": "YPL241C",
+"module_shift": 0.47893150880188917,
+"module_mean_sim": 0.3683377902155248,
+"n_strong": 257
+},
+{
+"g": "HIF1",
+"id": "YLL022C",
+"module_shift": 0.4794121586022237,
+"module_mean_sim": 0.4804104061893174,
+"n_strong": 275
+},
+{
+"g": "ADD66",
+"id": "YKL206C",
+"module_shift": 0.47978587094687786,
+"module_mean_sim": 0.3730008710425008,
+"n_strong": 328
+},
+{
+"g": "MHT1",
+"id": "YLL062C",
+"module_shift": 0.48047843817413527,
+"module_mean_sim": 0.4293497852669153,
+"n_strong": 321
+},
+{
+"g": "MLH2",
+"id": "YLR035C",
+"module_shift": 0.48347289486313866,
+"module_mean_sim": 0.37389337642292697,
+"n_strong": 297
+},
+{
+"g": "BYE1",
+"id": "YKL005C",
+"module_shift": 0.48374940110148873,
+"module_mean_sim": 0.4050707727290477,
+"n_strong": 271
+},
+{
+"g": "PGM1",
+"id": "YKL127W",
+"module_shift": 0.4863879788439262,
+"module_mean_sim": 0.42937548815922644,
+"n_strong": 318
+},
+{
+"g": "MAG2",
+"id": "YLR427W",
+"module_shift": 0.49016045708365674,
+"module_mean_sim": 0.4870502381817243,
+"n_strong": 353
+},
+{
+"g": "MRN1",
+"id": "YPL184C",
+"module_shift": 0.4909929175701447,
+"module_mean_sim": 0.3452562368382157,
+"n_strong": 279
+},
+{
+"g": "RQT4",
+"id": "YKR023W",
+"module_shift": 0.4934248664676126,
+"module_mean_sim": 0.4357989399242312,
+"n_strong": 324
+},
+{
+"g": "RFX1",
+"id": "YLR176C",
+"module_shift": 0.49580025668338323,
+"module_mean_sim": 0.40547606782569384,
+"n_strong": 94
+},
+{
+"g": "CSN9",
+"id": "YDR179C",
+"module_shift": 0.49718818355207683,
+"module_mean_sim": 0.46726190733427664,
+"n_strong": 321
+},
+{
+"g": "HOS1",
+"id": "YPR068C",
+"module_shift": 0.49912492671528164,
+"module_mean_sim": 0.41273979537847594,
+"n_strong": 291
+},
+{
+"g": "TIF2",
+"id": "YJL138C",
+"module_shift": 0.5000244591488207,
+"module_mean_sim": 0.34634147992973846,
+"n_strong": 204
+},
+{
+"g": "IBA57",
+"id": "YJR122W",
+"module_shift": 0.5003445985634752,
+"module_mean_sim": 0.5414680602190692,
+"n_strong": 292
+},
+{
+"g": "PBP1",
+"id": "YGR178C",
+"module_shift": 0.5004312319476313,
+"module_mean_sim": 0.45731196724008716,
+"n_strong": 297
+},
+{
+"g": "LTE1",
+"id": "YAL024C",
+"module_shift": 0.502437998674055,
+"module_mean_sim": 0.5176387572694816,
+"n_strong": 287
+},
+{
+"g": "BUD21",
+"id": "YOR078W",
+"module_shift": 0.5066593277362867,
+"module_mean_sim": 0.648072855489876,
+"n_strong": 272
+},
+{
+"g": "MSN1",
+"id": "YOL116W",
+"module_shift": 0.5071995224343021,
+"module_mean_sim": 0.3834707778449375,
+"n_strong": 241
+},
+{
+"g": "NEM1",
+"id": "YHR004C",
+"module_shift": 0.5096028767084098,
+"module_mean_sim": 0.4517938809708946,
+"n_strong": 273
+},
+{
+"g": "SNF2",
+"id": "YOR290C",
+"module_shift": 0.5119600547514597,
+"module_mean_sim": 0.4672096557317134,
+"n_strong": 246
+},
+{
+"g": "HSE1",
+"id": "YHL002W",
+"module_shift": 0.514960026906398,
+"module_mean_sim": 0.4422844395007834,
+"n_strong": 290
+},
+{
+"g": "ERG2",
+"id": "YMR202W",
+"module_shift": 0.5226302009930012,
+"module_mean_sim": 0.3346951975470221,
+"n_strong": 238
+},
+{
+"g": "IML3",
+"id": "YBR107C",
+"module_shift": 0.5275976398698766,
+"module_mean_sim": 0.3396889858537604,
+"n_strong": 279
+},
+{
+"g": "GIN4",
+"id": "YDR507C",
+"module_shift": 0.5289365041694606,
+"module_mean_sim": 0.43979418490011263,
+"n_strong": 282
+},
+{
+"g": "VPS41",
+"id": "YDR080W",
+"module_shift": 0.5293696156735586,
+"module_mean_sim": 0.3595331026454361,
+"n_strong": 254
+},
+{
+"g": "SAM1",
+"id": "YLR180W",
+"module_shift": 0.5342384279566504,
+"module_mean_sim": 0.5819355808495741,
+"n_strong": 86
+},
+{
+"g": "CNN1",
+"id": "YFR046C",
+"module_shift": 0.5349514064655136,
+"module_mean_sim": 0.4678924719764988,
+"n_strong": 314
+},
+{
+"g": "CLN1",
+"id": "YMR199W",
+"module_shift": 0.5353330098474796,
+"module_mean_sim": 0.4339782417184848,
+"n_strong": 287
+},
+{
+"g": "HHO1",
+"id": "YPL127C",
+"module_shift": 0.5387700491006094,
+"module_mean_sim": 0.42120209477221626,
+"n_strong": 308
+},
+{
+"g": "LGE1",
+"id": "YPL055C",
+"module_shift": 0.5387871997951701,
+"module_mean_sim": 0.3775949795957786,
+"n_strong": 288
+},
+{
+"g": "YOS9",
+"id": "YDR057W",
+"module_shift": 0.5395582061040294,
+"module_mean_sim": 0.29200201040038015,
+"n_strong": 298
+},
+{
+"g": "BRE2",
+"id": "YLR015W",
+"module_shift": 0.5441726726663191,
+"module_mean_sim": 0.6412252240291765,
+"n_strong": 285
+},
+{
+"g": "CPR1",
+"id": "YDR155C",
+"module_shift": 0.5454049580333598,
+"module_mean_sim": 0.5036281390277924,
+"n_strong": 281
+},
+{
+"g": "PUS9",
+"id": "YDL036C",
+"module_shift": 0.5456970468914696,
+"module_mean_sim": 0.6080120109940355,
+"n_strong": 212
+},
+{
+"g": "SSD1",
+"id": "YDR293C",
+"module_shift": 0.5460528710544573,
+"module_mean_sim": 0.5740998818394628,
+"n_strong": 252
+},
+{
+"g": "ELP6",
+"id": "YMR312W",
+"module_shift": 0.547956765282298,
+"module_mean_sim": 0.56863425106332,
+"n_strong": 283
+},
+{
+"g": "SNT309",
+"id": "YPR101W",
+"module_shift": 0.5479697130836143,
+"module_mean_sim": 0.4480693489122551,
+"n_strong": 314
+},
+{
+"g": "ASM4",
+"id": "YDL088C",
+"module_shift": 0.5496365444929042,
+"module_mean_sim": 0.33248243690321844,
+"n_strong": 227
+},
+{
+"g": "ARG82",
+"id": "YDR173C",
+"module_shift": 0.5544035603448867,
+"module_mean_sim": 0.37953370107063866,
+"n_strong": 243
+},
+{
+"g": "MSN5",
+"id": "YDR335W",
+"module_shift": 0.5568067353299664,
+"module_mean_sim": 0.5666108160953325,
+"n_strong": 305
+},
+{
+"g": "YOR338W",
+"id": "YOR338W",
+"module_shift": 0.5577977625568693,
+"module_mean_sim": 0.4090957271033575,
+"n_strong": 316
+},
+{
+"g": "MAL13",
+"id": "YGR288W",
+"module_shift": 0.5585257010362925,
+"module_mean_sim": 0.4904059460249556,
+"n_strong": 320
+},
+{
+"g": "ECM23",
+"id": "YPL021W",
+"module_shift": 0.5607106076326517,
+"module_mean_sim": 0.49206575179097894,
+"n_strong": 278
+},
+{
+"g": "SHG1",
+"id": "YBR258C",
+"module_shift": 0.5608619180269184,
+"module_mean_sim": 0.4159503447426784,
+"n_strong": 298
+},
+{
+"g": "CSM2",
+"id": "YIL132C",
+"module_shift": 0.5612820462022039,
+"module_mean_sim": 0.492945730770838,
+"n_strong": 308
+},
+{
+"g": "PTC4",
+"id": "YBR125C",
+"module_shift": 0.5620888617151362,
+"module_mean_sim": 0.3473301599275442,
+"n_strong": 273
+},
+{
+"g": "SLA1",
+"id": "YBL007C",
+"module_shift": 0.5632929535462953,
+"module_mean_sim": 0.4389484781930044,
+"n_strong": 279
+},
+{
+"g": "PCT1",
+"id": "YGR202C",
+"module_shift": 0.5645807524455665,
+"module_mean_sim": 0.2845943543877238,
+"n_strong": 225
+},
+{
+"g": "PAN2",
+"id": "YGL094C",
+"module_shift": 0.5656949796886063,
+"module_mean_sim": 0.40811742990461647,
+"n_strong": 325
+},
+{
+"g": "SSB2",
+"id": "YNL209W",
+"module_shift": 0.567384892343551,
+"module_mean_sim": 0.2995233261301389,
+"n_strong": 327
+},
+{
+"g": "CLB4",
+"id": "YLR210W",
+"module_shift": 0.5674271197045877,
+"module_mean_sim": 0.3933291725851779,
+"n_strong": 200
+},
+{
+"g": "SIF2",
+"id": "YBR103W",
+"module_shift": 0.5702884426423211,
+"module_mean_sim": 0.31367372565940765,
+"n_strong": 294
+},
+{
+"g": "GRH1",
+"id": "YDR517W",
+"module_shift": 0.5748036889832324,
+"module_mean_sim": 0.3507132881205385,
+"n_strong": 276
+},
+{
+"g": "PHR1",
+"id": "YOR386W",
+"module_shift": 0.5758994998641537,
+"module_mean_sim": 0.4912236753192953,
+"n_strong": 321
+},
+{
+"g": "SKN7",
+"id": "YHR206W",
+"module_shift": 0.5761635285173641,
+"module_mean_sim": 0.6332136187957975,
+"n_strong": 232
+},
+{
+"g": "NVJ1",
+"id": "YHR195W",
+"module_shift": 0.5767148067408908,
+"module_mean_sim": 0.5131073520100098,
+"n_strong": 270
+},
+{
+"g": "ATG3",
+"id": "YNR007C",
+"module_shift": 0.5801298434124631,
+"module_mean_sim": 0.7366338654679907,
+"n_strong": 290
+},
+{
+"g": "YML119W",
+"id": "YML119W",
+"module_shift": 0.5806534689293321,
+"module_mean_sim": 0.41656048458238365,
+"n_strong": 273
+},
+{
+"g": "SWI4",
+"id": "YER111C",
+"module_shift": 0.5810848688646537,
+"module_mean_sim": 0.4356540115598445,
+"n_strong": 276
+},
+{
+"g": "ATG9",
+"id": "YDL149W",
+"module_shift": 0.5817606992806135,
+"module_mean_sim": 0.649508344109845,
+"n_strong": 306
+},
+{
+"g": "APN1",
+"id": "YKL114C",
+"module_shift": 0.5821314965481081,
+"module_mean_sim": 0.3937638878278994,
+"n_strong": 197
+},
+{
+"g": "BOL3",
+"id": "YAL046C",
+"module_shift": 0.583089912238583,
+"module_mean_sim": 0.40507359033328016,
+"n_strong": 117
+},
+{
+"g": "CUP9",
+"id": "YPL177C",
+"module_shift": 0.5870087369477022,
+"module_mean_sim": 0.45889013917676247,
+"n_strong": 263
+},
+{
+"g": "NGL1",
+"id": "YOL042W",
+"module_shift": 0.5875283497051609,
+"module_mean_sim": 0.5073394373714772,
+"n_strong": 269
+},
+{
+"g": "PTC3",
+"id": "YBL056W",
+"module_shift": 0.5881049709560373,
+"module_mean_sim": 0.39798937200442547,
+"n_strong": 287
+},
+{
+"g": "RIF1",
+"id": "YBR275C",
+"module_shift": 0.5883276558721464,
+"module_mean_sim": 0.4726455856103389,
+"n_strong": 213
+},
+{
+"g": "REG1",
+"id": "YDR028C",
+"module_shift": 0.5907997313395524,
+"module_mean_sim": 0.49888899343886217,
+"n_strong": 303
+},
+{
+"g": "CUE1",
+"id": "YMR264W",
+"module_shift": 0.5918981885246882,
+"module_mean_sim": 0.38076384268178454,
+"n_strong": 215
+},
+{
+"g": "DCS1",
+"id": "YLR270W",
+"module_shift": 0.5921149979415808,
+"module_mean_sim": 0.824997018473269,
+"n_strong": 288
+},
+{
+"g": "DUS3",
+"id": "YLR401C",
+"module_shift": 0.5942913367337266,
+"module_mean_sim": 0.7469106931503243,
+"n_strong": 342
+},
+{
+"g": "BOL1",
+"id": "YAL044W-A",
+"module_shift": 0.5948829383105387,
+"module_mean_sim": 0.43273822771754,
+"n_strong": 317
+},
+{
+"g": "PUL4",
+"id": "YNR063W",
+"module_shift": 0.6047729980523686,
+"module_mean_sim": 0.5671306318077075,
+"n_strong": 288
+},
+{
+"g": "VPS4",
+"id": "YPR173C",
+"module_shift": 0.6062858842517551,
+"module_mean_sim": 0.41425958391189177,
+"n_strong": 282
+},
+{
+"g": "IES2",
+"id": "YNL215W",
+"module_shift": 0.6098834389066534,
+"module_mean_sim": 0.4260680032103892,
+"n_strong": 277
+},
+{
+"g": "CNA1",
+"id": "YLR433C",
+"module_shift": 0.6103213621110379,
+"module_mean_sim": 0.4307489470032687,
+"n_strong": 334
+},
+{
+"g": "ECM2",
+"id": "YBR065C",
+"module_shift": 0.612750441588701,
+"module_mean_sim": 0.6344219933822668,
+"n_strong": 286
+},
+{
+"g": "DIG1",
+"id": "YPL049C",
+"module_shift": 0.6129209365943364,
+"module_mean_sim": 0.40631727915426874,
+"n_strong": 272
+},
+{
+"g": "UBC4",
+"id": "YBR082C",
+"module_shift": 0.6147205901724165,
+"module_mean_sim": 0.48240599740975837,
+"n_strong": 295
+},
+{
+"g": "NAT4",
+"id": "YMR069W",
+"module_shift": 0.6151084005283611,
+"module_mean_sim": 0.6639560433975856,
+"n_strong": 295
+},
+{
+"g": "VPS71",
+"id": "YML041C",
+"module_shift": 0.6162692499715857,
+"module_mean_sim": 0.32401683194194275,
+"n_strong": 289
+},
+{
+"g": "RPA14",
+"id": "YDR156W",
+"module_shift": 0.6178126814644973,
+"module_mean_sim": 0.573074302768846,
+"n_strong": 265
+},
+{
+"g": "SCY1",
+"id": "YGL083W",
+"module_shift": 0.6222043070242455,
+"module_mean_sim": 0.5964580820875721,
+"n_strong": 310
+},
+{
+"g": "CYC3",
+"id": "YAL039C",
+"module_shift": 0.6224953897199177,
+"module_mean_sim": 0.5000445308290731,
+"n_strong": 291
+},
+{
+"g": "SSK22",
+"id": "YCR073C",
+"module_shift": 0.623963362499105,
+"module_mean_sim": 0.41197900448589075,
+"n_strong": 292
+},
+{
+"g": "SIN3",
+"id": "YOL004W",
+"module_shift": 0.6257146131389847,
+"module_mean_sim": 0.48983019104756065,
+"n_strong": 298
+},
+{
+"g": "HST4",
+"id": "YDR191W",
+"module_shift": 0.6269037110793995,
+"module_mean_sim": 0.3428046206776037,
+"n_strong": 350
+},
+{
+"g": "SPO7",
+"id": "YAL009W",
+"module_shift": 0.6290346132853862,
+"module_mean_sim": 0.35941677068200917,
+"n_strong": 260
+},
+{
+"g": "SHR5",
+"id": "YOL110W",
+"module_shift": 0.6353604615633692,
+"module_mean_sim": 0.3404267671922583,
+"n_strong": 270
+},
+{
+"g": "MGS1",
+"id": "YNL218W",
+"module_shift": 0.6477659368902674,
+"module_mean_sim": 0.3530825808117343,
+"n_strong": 268
+},
+{
+"g": "RRT14",
+"id": "YIL127C",
+"module_shift": 0.6490733353282211,
+"module_mean_sim": 0.8152407084188715,
+"n_strong": 319
+},
+{
+"g": "RLM1",
+"id": "YPL089C",
+"module_shift": 0.650923121385767,
+"module_mean_sim": 0.5476155952611124,
+"n_strong": 275
+},
+{
+"g": "CWC21",
+"id": "YDR482C",
+"module_shift": 0.654711258734734,
+"module_mean_sim": 0.3914963140268117,
+"n_strong": 279
+},
+{
+"g": "SNF3",
+"id": "YDL194W",
+"module_shift": 0.6592730730150435,
+"module_mean_sim": 0.44054380817808647,
+"n_strong": 287
+},
+{
+"g": "ROX1",
+"id": "YPR065W",
+"module_shift": 0.6633179001151556,
+"module_mean_sim": 0.4906482043984587,
+"n_strong": 206
+},
+{
+"g": "AKL1",
+"id": "YBR059C",
+"module_shift": 0.6647243823909071,
+"module_mean_sim": 0.6300409188002327,
+"n_strong": 309
+},
+{
+"g": "SPT7",
+"id": "YBR081C",
+"module_shift": 0.6701898506295627,
+"module_mean_sim": 0.4078298278933258,
+"n_strong": 275
+},
+{
+"g": "SNT1",
+"id": "YCR033W",
+"module_shift": 0.6849082094652076,
+"module_mean_sim": 0.45529611919592156,
+"n_strong": 289
+},
+{
+"g": "UBP9",
+"id": "YER098W",
+"module_shift": 0.6863128098327215,
+"module_mean_sim": 0.6998646369897351,
+"n_strong": 284
+},
+{
+"g": "URM1",
+"id": "YIL008W",
+"module_shift": 0.6869018101975929,
+"module_mean_sim": 0.5087997620804591,
+"n_strong": 274
+},
+{
+"g": "PTK2",
+"id": "YJR059W",
+"module_shift": 0.6917560219852353,
+"module_mean_sim": 0.6828845895421289,
+"n_strong": 286
+},
+{
+"g": "RTS1",
+"id": "YOR014W",
+"module_shift": 0.6921132046525666,
+"module_mean_sim": 0.5330843206906243,
+"n_strong": 293
+},
+{
+"g": "ASI3",
+"id": "YNL008C",
+"module_shift": 0.6930248468945291,
+"module_mean_sim": 0.47059097918561216,
+"n_strong": 267
+},
+{
+"g": "ISY1",
+"id": "YJR050W",
+"module_shift": 0.6931660110745382,
+"module_mean_sim": 0.3825399654784743,
+"n_strong": 300
+},
+{
+"g": "AIR2",
+"id": "YDL175C",
+"module_shift": 0.6980876864585074,
+"module_mean_sim": 0.33993533446697205,
+"n_strong": 265
+},
+{
+"g": "ATG10",
+"id": "YLL042C",
+"module_shift": 0.6988685386460337,
+"module_mean_sim": 0.2887134749597798,
+"n_strong": 257
+},
+{
+"g": "SAS3",
+"id": "YBL052C",
+"module_shift": 0.6993541652956631,
+"module_mean_sim": 0.585641244252077,
+"n_strong": 301
+},
+{
+"g": "YLH47",
+"id": "YPR125W",
+"module_shift": 0.699679341335736,
+"module_mean_sim": 0.46797919857048703,
+"n_strong": 209
+},
+{
+"g": "RAD34",
+"id": "YDR314C",
+"module_shift": 0.70160316643443,
+"module_mean_sim": 0.34870132941123366,
+"n_strong": 276
+},
+{
+"g": "CUE5",
+"id": "YOR042W",
+"module_shift": 0.7028322095038723,
+"module_mean_sim": 0.5614476480715647,
+"n_strong": 230
+},
+{
+"g": "RTG3",
+"id": "YBL103C",
+"module_shift": 0.7055862001419788,
+"module_mean_sim": 0.3944368115322203,
+"n_strong": 220
+},
+{
+"g": "NAS6",
+"id": "YGR232W",
+"module_shift": 0.7141420576824585,
+"module_mean_sim": 0.6003241658291268,
+"n_strong": 301
+},
+{
+"g": "MSS11",
+"id": "YMR164C",
+"module_shift": 0.7173376787735534,
+"module_mean_sim": 0.4206744859080734,
+"n_strong": 251
+},
+{
+"g": "PCL9",
+"id": "YDL179W",
+"module_shift": 0.721924863805484,
+"module_mean_sim": 0.3673078299676267,
+"n_strong": 289
+},
+{
+"g": "SUB1",
+"id": "YMR039C",
+"module_shift": 0.7249659947917424,
+"module_mean_sim": 0.3801101547077308,
+"n_strong": 243
+},
+{
+"g": "ATG13",
+"id": "YPR185W",
+"module_shift": 0.7285629788960398,
+"module_mean_sim": 0.5285226129574205,
+"n_strong": 284
+},
+{
+"g": "UBP1",
+"id": "YDL122W",
+"module_shift": 0.729954774311464,
+"module_mean_sim": 0.501865574685723,
+"n_strong": 282
+},
+{
+"g": "EDE1",
+"id": "YBL047C",
+"module_shift": 0.7398235114408221,
+"module_mean_sim": 0.4908612323338097,
+"n_strong": 300
+},
+{
+"g": "YHP1",
+"id": "YDR451C",
+"module_shift": 0.7421237124777404,
+"module_mean_sim": 0.2899839646671411,
+"n_strong": 285
+},
+{
+"g": "VPS8",
+"id": "YAL002W",
+"module_shift": 0.7426908413858214,
+"module_mean_sim": 0.42862381330480487,
+"n_strong": 278
+},
+{
+"g": "DMA2",
+"id": "YNL116W",
+"module_shift": 0.7455641854143759,
+"module_mean_sim": 0.36598018158609,
+"n_strong": 311
+},
+{
+"g": "SFG1",
+"id": "YOR315W",
+"module_shift": 0.7539699795388031,
+"module_mean_sim": 0.4355576995725388,
+"n_strong": 313
+},
+{
+"g": "YLL054C",
+"id": "YLL054C",
+"module_shift": 0.7544599396737531,
+"module_mean_sim": 0.45448982194863985,
+"n_strong": 299
+},
+{
+"g": "NBP2",
+"id": "YDR162C",
+"module_shift": 0.7591931175714363,
+"module_mean_sim": 0.4698156291371432,
+"n_strong": 245
+},
+{
+"g": "YHB1",
+"id": "YGR234W",
+"module_shift": 0.7624539650923141,
+"module_mean_sim": 0.4659582207661393,
+"n_strong": 303
+},
+{
+"g": "ARG80",
+"id": "YMR042W",
+"module_shift": 0.7651182328176231,
+"module_mean_sim": 0.46408706168780633,
+"n_strong": 169
+},
+{
+"g": "WTM2",
+"id": "YOR229W",
+"module_shift": 0.7686497264481771,
+"module_mean_sim": 0.3729099219289076,
+"n_strong": 286
+},
+{
+"g": "UBA3",
+"id": "YPR066W",
+"module_shift": 0.7732153773431257,
+"module_mean_sim": 0.39851775927429656,
+"n_strong": 291
+},
+{
+"g": "ROY1",
+"id": "YMR258C",
+"module_shift": 0.7738562483203166,
+"module_mean_sim": 0.43473801144090324,
+"n_strong": 309
+},
+{
+"g": "NUP53",
+"id": "YMR153W",
+"module_shift": 0.7754520162430671,
+"module_mean_sim": 0.40711826115754834,
+"n_strong": 292
+},
+{
+"g": "PSK1",
+"id": "YAL017W",
+"module_shift": 0.7788291616295844,
+"module_mean_sim": 0.7478874880789697,
+"n_strong": 280
+},
+{
+"g": "GPT2",
+"id": "YKR067W",
+"module_shift": 0.7827091234237598,
+"module_mean_sim": 0.7207329783526798,
+"n_strong": 307
+},
+{
+"g": "SFL1",
+"id": "YOR140W",
+"module_shift": 0.7850596287302105,
+"module_mean_sim": 0.4789552865989398,
+"n_strong": 298
+},
+{
+"g": "SAP185",
+"id": "YJL098W",
+"module_shift": 0.7874892395215642,
+"module_mean_sim": 0.7347283847871933,
+"n_strong": 300
+},
+{
+"g": "LHP1",
+"id": "YDL051W",
+"module_shift": 0.7883625884101436,
+"module_mean_sim": 0.6989344067199981,
+"n_strong": 290
+},
+{
+"g": "SRV2",
+"id": "YNL138W",
+"module_shift": 0.7895642365439268,
+"module_mean_sim": 0.5416189741685389,
+"n_strong": 295
+},
+{
+"g": "RAD7",
+"id": "YJR052W",
+"module_shift": 0.7953912165604696,
+"module_mean_sim": 0.4071015156101583,
+"n_strong": 272
+},
+{
+"g": "RNH70",
+"id": "YGR276C",
+"module_shift": 0.797701790064469,
+"module_mean_sim": 0.5570233817758505,
+"n_strong": 277
+},
+{
+"g": "MET31",
+"id": "YPL038W",
+"module_shift": 0.8005413567834644,
+"module_mean_sim": 0.616818858493372,
+"n_strong": 215
+},
+{
+"g": "DAS1",
+"id": "YJL149W",
+"module_shift": 0.801813864783887,
+"module_mean_sim": 0.6070098486715783,
+"n_strong": 325
+},
+{
+"g": "IKI3",
+"id": "YLR384C",
+"module_shift": 0.8052237772781963,
+"module_mean_sim": 0.5527726541588297,
+"n_strong": 275
+},
+{
+"g": "RTS3",
+"id": "YGR161C",
+"module_shift": 0.8108658402436726,
+"module_mean_sim": 0.6763247362998227,
+"n_strong": 292
+},
+{
+"g": "CQD1",
+"id": "YPL109C",
+"module_shift": 0.8168950100592577,
+"module_mean_sim": 0.6035699547426071,
+"n_strong": 282
+},
+{
+"g": "KIN4",
+"id": "YOR233W",
+"module_shift": 0.8228967798426828,
+"module_mean_sim": 0.5710199420255981,
+"n_strong": 276
+},
+{
+"g": "YAP6",
+"id": "YDR259C",
+"module_shift": 0.8230348324016339,
+"module_mean_sim": 0.4323511700194534,
+"n_strong": 283
+},
+{
+"g": "SWC5",
+"id": "YBR231C",
+"module_shift": 0.8243994527261974,
+"module_mean_sim": 0.40223192163573346,
+"n_strong": 276
+},
+{
+"g": "NTH1",
+"id": "YDR001C",
+"module_shift": 0.8307235826836242,
+"module_mean_sim": 0.8037440772139933,
+"n_strong": 322
+},
+{
+"g": "BUD13",
+"id": "YGL174W",
+"module_shift": 0.8312500537247071,
+"module_mean_sim": 0.38328049043083207,
+"n_strong": 310
+},
+{
+"g": "BDF2",
+"id": "YDL070W",
+"module_shift": 0.8350897273868074,
+"module_mean_sim": 0.3157344623476586,
+"n_strong": 300
+},
+{
+"g": "TAN1",
+"id": "YGL232W",
+"module_shift": 0.8374798107388963,
+"module_mean_sim": 0.3794357309957692,
+"n_strong": 321
+},
+{
+"g": "ASE1",
+"id": "YOR058C",
+"module_shift": 0.8426129342373132,
+"module_mean_sim": 0.4309958742226041,
+"n_strong": 219
+},
+{
+"g": "AFT2",
+"id": "YPL202C",
+"module_shift": 0.8428888222048266,
+"module_mean_sim": 0.43009069496546654,
+"n_strong": 313
+},
+{
+"g": "MHF1",
+"id": "YOL086W-A",
+"module_shift": 0.8472110762649794,
+"module_mean_sim": 0.44249478430613776,
+"n_strong": 314
+},
+{
+"g": "CAR2",
+"id": "YLR438W",
+"module_shift": 0.8490966629389632,
+"module_mean_sim": 0.4499552122733065,
+"n_strong": 201
+},
+{
+"g": "UBX5",
+"id": "YDR330W",
+"module_shift": 0.8495810686972867,
+"module_mean_sim": 0.5654584345244588,
+"n_strong": 295
+},
+{
+"g": "ELP4",
+"id": "YPL101W",
+"module_shift": 0.8542800482658998,
+"module_mean_sim": 0.5500985099436024,
+"n_strong": 294
+},
+{
+"g": "KAP123",
+"id": "YER110C",
+"module_shift": 0.8547022600207788,
+"module_mean_sim": 0.6940312741508095,
+"n_strong": 263
+},
+{
+"g": "LEA1",
+"id": "YPL213W",
+"module_shift": 0.8550399115388988,
+"module_mean_sim": 0.4222926054912575,
+"n_strong": 265
+},
+{
+"g": "DAT1",
+"id": "YML113W",
+"module_shift": 0.8572843277871557,
+"module_mean_sim": 0.6713990130104424,
+"n_strong": 261
+},
+{
+"g": "PCH2",
+"id": "YBR186W",
+"module_shift": 0.8648683153328265,
+"module_mean_sim": 0.2545981026853211,
+"n_strong": 296
+},
+{
+"g": "HST2",
+"id": "YPL015C",
+"module_shift": 0.8707813895867214,
+"module_mean_sim": 0.36741801838337734,
+"n_strong": 317
+},
+{
+"g": "LYS14",
+"id": "YDR034C",
+"module_shift": 0.8711960177747063,
+"module_mean_sim": 0.35194516856227837,
+"n_strong": 270
+},
+{
+"g": "RAD54",
+"id": "YGL163C",
+"module_shift": 0.8725280065516158,
+"module_mean_sim": 0.4523795579046977,
+"n_strong": 286
+},
+{
+"g": "DDI1",
+"id": "YER143W",
+"module_shift": 0.8732216641957462,
+"module_mean_sim": 0.536060538981957,
+"n_strong": 304
+},
+{
+"g": "STB6",
+"id": "YKL072W",
+"module_shift": 0.8733660474316819,
+"module_mean_sim": 0.5942189661972005,
+"n_strong": 276
+},
+{
+"g": "YKU70",
+"id": "YMR284W",
+"module_shift": 0.8800891102404803,
+"module_mean_sim": 0.4144163479161413,
+"n_strong": 291
+},
+{
+"g": "TRM10",
+"id": "YOL093W",
+"module_shift": 0.8813659376124603,
+"module_mean_sim": 0.6510804864400384,
+"n_strong": 313
+},
+{
+"g": "PUS1",
+"id": "YPL212C",
+"module_shift": 0.8831046929319176,
+"module_mean_sim": 0.5819421422462918,
+"n_strong": 269
+},
+{
+"g": "UBP6",
+"id": "YFR010W",
+"module_shift": 0.8847154131929342,
+"module_mean_sim": 0.5537047421607335,
+"n_strong": 272
+},
+{
+"g": "MIH1",
+"id": "YMR036C",
+"module_shift": 0.8852037106038989,
+"module_mean_sim": 0.46118157478659855,
+"n_strong": 308
+},
+{
+"g": "NOP16",
+"id": "YER002W",
+"module_shift": 0.8861092178969672,
+"module_mean_sim": 0.7497213435390745,
+"n_strong": 294
+},
+{
+"g": "FOB1",
+"id": "YDR110W",
+"module_shift": 0.8907484373442782,
+"module_mean_sim": 0.6976712393751978,
+"n_strong": 272
+},
+{
+"g": "ATG21",
+"id": "YPL100W",
+"module_shift": 0.8909718033855205,
+"module_mean_sim": 0.6015490618752661,
+"n_strong": 271
+},
+{
+"g": "PPH3",
+"id": "YDR075W",
+"module_shift": 0.8933382037054454,
+"module_mean_sim": 0.6331525815651946,
+"n_strong": 336
+},
+{
+"g": "SCP160",
+"id": "YJL080C",
+"module_shift": 0.8973044513847706,
+"module_mean_sim": 0.5929799338214824,
+"n_strong": 279
+},
+{
+"g": "AHC1",
+"id": "YOR023C",
+"module_shift": 0.8981133899971215,
+"module_mean_sim": 0.5569953880368228,
+"n_strong": 294
+},
+{
+"g": "GRX8",
+"id": "YLR364W",
+"module_shift": 0.8984949667657436,
+"module_mean_sim": 0.36802070424802386,
+"n_strong": 290
+},
+{
+"g": "STP1",
+"id": "YDR463W",
+"module_shift": 0.9134607205608416,
+"module_mean_sim": 0.4719195672402241,
+"n_strong": 283
+},
+{
+"g": "TOS8",
+"id": "YGL096W",
+"module_shift": 0.9181149719853584,
+"module_mean_sim": 0.6512397990534958,
+"n_strong": 326
+},
+{
+"g": "DUN1",
+"id": "YDL101C",
+"module_shift": 0.9196774073385993,
+"module_mean_sim": 0.5148992822143958,
+"n_strong": 258
+},
+{
+"g": "STP3",
+"id": "YLR375W",
+"module_shift": 0.9227433465017961,
+"module_mean_sim": 0.5640549476846423,
+"n_strong": 148
+},
+{
+"g": "FAP1",
+"id": "YNL023C",
+"module_shift": 0.9303437760291983,
+"module_mean_sim": 0.6716908090130803,
+"n_strong": 331
+},
+{
+"g": "NCS2",
+"id": "YNL119W",
+"module_shift": 0.9397545304603454,
+"module_mean_sim": 0.7514816641814533,
+"n_strong": 307
+},
+{
+"g": "BUD22",
+"id": "YMR014W",
+"module_shift": 0.9483042630018041,
+"module_mean_sim": 0.7447046191405653,
+"n_strong": 306
+},
+{
+"g": "ALK2",
+"id": "YBL009W",
+"module_shift": 0.9574464110435907,
+"module_mean_sim": 0.5089111486852651,
+"n_strong": 295
+},
+{
+"g": "PPT1",
+"id": "YGR123C",
+"module_shift": 0.9588351166653483,
+"module_mean_sim": 0.7567049825005456,
+"n_strong": 241
+},
+{
+"g": "HER2",
+"id": "YMR293C",
+"module_shift": 0.9706961016915926,
+"module_mean_sim": 0.46329092034398767,
+"n_strong": 240
+},
+{
+"g": "REV1",
+"id": "YOR346W",
+"module_shift": 0.9831884941815016,
+"module_mean_sim": 0.4696545808470242,
+"n_strong": 293
+},
+{
+"g": "MET13",
+"id": "YGL125W",
+"module_shift": 0.9929404825521508,
+"module_mean_sim": 0.34599588595040864,
+"n_strong": 177
+},
+{
+"g": "RPN10",
+"id": "YHR200W",
+"module_shift": 0.9970450078649788,
+"module_mean_sim": 0.4608394575552308,
+"n_strong": 300
+},
+{
+"g": "UPA1",
+"id": "YGR283C",
+"module_shift": 1.0036350713087105,
+"module_mean_sim": 0.746789622182193,
+"n_strong": 266
+},
+{
+"g": "HCR1",
+"id": "YLR192C",
+"module_shift": 1.0058693203017335,
+"module_mean_sim": 0.3619170287247857,
+"n_strong": 270
+},
+{
+"g": "DPH6",
+"id": "YLR143W",
+"module_shift": 1.0128300274917625,
+"module_mean_sim": 0.5232297569478469,
+"n_strong": 283
+},
+{
+"g": "BSD2",
+"id": "YBR290W",
+"module_shift": 1.0149280979881148,
+"module_mean_sim": 0.56892315030057,
+"n_strong": 235
+},
+{
+"g": "MIG3",
+"id": "YER028C",
+"module_shift": 1.0160146122674865,
+"module_mean_sim": 0.47550989210601136,
+"n_strong": 279
+},
+{
+"g": "YAP3",
+"id": "YHL009C",
+"module_shift": 1.0277607310624663,
+"module_mean_sim": 0.5027286549337049,
+"n_strong": 273
+},
+{
+"g": "PFU1",
+"id": "YDR306C",
+"module_shift": 1.0280426413861121,
+"module_mean_sim": 0.6480228418077401,
+"n_strong": 264
+},
+{
+"g": "MMT1",
+"id": "YMR177W",
+"module_shift": 1.0337011779151635,
+"module_mean_sim": 0.5432024111908808,
+"n_strong": 322
+},
+{
+"g": "MSC6",
+"id": "YOR354C",
+"module_shift": 1.0364239817423015,
+"module_mean_sim": 0.6325021292589534,
+"n_strong": 305
+},
+{
+"g": "PCL1",
+"id": "YNL289W",
+"module_shift": 1.0392335764428187,
+"module_mean_sim": 0.5470340638488332,
+"n_strong": 269
+},
+{
+"g": "SWM2",
+"id": "YNR004W",
+"module_shift": 1.0448240205022894,
+"module_mean_sim": 0.5079181114385907,
+"n_strong": 288
+},
+{
+"g": "SYF2",
+"id": "YGR129W",
+"module_shift": 1.0491477691191302,
+"module_mean_sim": 0.513692914587889,
+"n_strong": 294
+},
+{
+"g": "PSR1",
+"id": "YLL010C",
+"module_shift": 1.0498635268853806,
+"module_mean_sim": 0.42573245386858455,
+"n_strong": 305
+},
+{
+"g": "GDB1",
+"id": "YPR184W",
+"module_shift": 1.0520567046089193,
+"module_mean_sim": 0.826375491905345,
+"n_strong": 295
+},
+{
+"g": "RBP95",
+"id": "YCR016W",
+"module_shift": 1.0693966531154484,
+"module_mean_sim": 0.7762161753754913,
+"n_strong": 295
+},
+{
+"g": "RSA1",
+"id": "YPL193W",
+"module_shift": 1.0777866328808594,
+"module_mean_sim": 0.5310509332039001,
+"n_strong": 301
+},
+{
+"g": "RAS1",
+"id": "YOR101W",
+"module_shift": 1.079400794912893,
+"module_mean_sim": 0.6537448384463573,
+"n_strong": 304
+},
+{
+"g": "FAB1",
+"id": "YFR019W",
+"module_shift": 1.0794323543521562,
+"module_mean_sim": 0.5512844614965878,
+"n_strong": 227
+},
+{
+"g": "FKS1",
+"id": "YLR342W",
+"module_shift": 1.0920373845729934,
+"module_mean_sim": 0.41842846046226073,
+"n_strong": 275
+},
+{
+"g": "TPS3",
+"id": "YMR261C",
+"module_shift": 1.0962273201153665,
+"module_mean_sim": 0.721259715555784,
+"n_strong": 298
+},
+{
+"g": "PPH21",
+"id": "YDL134C",
+"module_shift": 1.0964841280292208,
+"module_mean_sim": 0.47609204266722144,
+"n_strong": 263
+},
+{
+"g": "HOM2",
+"id": "YDR158W",
+"module_shift": 1.10263445478863,
+"module_mean_sim": 0.4156709446039031,
+"n_strong": 220
+},
+{
+"g": "LSM6",
+"id": "YDR378C",
+"module_shift": 1.120670837644588,
+"module_mean_sim": 0.45171229126848866,
+"n_strong": 308
+},
+{
+"g": "SRP40",
+"id": "YKR092C",
+"module_shift": 1.1224409859549636,
+"module_mean_sim": 0.7225539502100032,
+"n_strong": 323
+},
+{
+"g": "HUL4",
+"id": "YJR036C",
+"module_shift": 1.124009762403049,
+"module_mean_sim": 0.44498955121302936,
+"n_strong": 313
+},
+{
+"g": "FZF1",
+"id": "YGL254W",
+"module_shift": 1.1358879848802939,
+"module_mean_sim": 0.4512743341121657,
+"n_strong": 283
+},
+{
+"g": "GPR1",
+"id": "YDL035C",
+"module_shift": 1.1812331538949827,
+"module_mean_sim": 0.534564716430813,
+"n_strong": 261
+},
+{
+"g": "SGN1",
+"id": "YIR001C",
+"module_shift": 1.1889596155281832,
+"module_mean_sim": 0.37768370898597736,
+"n_strong": 275
+},
+{
+"g": "PPS1",
+"id": "YBR276C",
+"module_shift": 1.206769920487246,
+"module_mean_sim": 0.3278461007863318,
+"n_strong": 279
+},
+{
+"g": "SEM1",
+"id": "YDR363W-A",
+"module_shift": 1.2104180677755614,
+"module_mean_sim": 0.49378667354149836,
+"n_strong": 324
+},
+{
+"g": "LSM7",
+"id": "YNL147W",
+"module_shift": 1.2110189730646939,
+"module_mean_sim": 0.4644375478624474,
+"n_strong": 317
+},
+{
+"g": "CST9",
+"id": "YLR394W",
+"module_shift": 1.2126663602441141,
+"module_mean_sim": 0.35226606253273246,
+"n_strong": 275
+},
+{
+"g": "RRI1",
+"id": "YDL216C",
+"module_shift": 1.216387455242314,
+"module_mean_sim": 0.5010417785211948,
+"n_strong": 306
+},
+{
+"g": "PFK1",
+"id": "YGR240C",
+"module_shift": 1.2204536603963887,
+"module_mean_sim": 0.37027774636413313,
+"n_strong": 299
+},
+{
+"g": "GPA2",
+"id": "YER020W",
+"module_shift": 1.2252887657063958,
+"module_mean_sim": 0.40741855693090917,
+"n_strong": 248
+},
+{
+"g": "YOX1",
+"id": "YML027W",
+"module_shift": 1.228812354646367,
+"module_mean_sim": 0.42555853710971986,
+"n_strong": 235
+},
+{
+"g": "VPS36",
+"id": "YLR417W",
+"module_shift": 1.2294222060611988,
+"module_mean_sim": 0.5141496594091582,
+"n_strong": 210
+},
+{
+"g": "TRE1",
+"id": "YPL176C",
+"module_shift": 1.2313216447868376,
+"module_mean_sim": 0.3677387335348128,
+"n_strong": 315
+},
+{
+"g": "NMD4",
+"id": "YLR363C",
+"module_shift": 1.2487948317825286,
+"module_mean_sim": 0.48062391308309066,
+"n_strong": 267
+},
+{
+"g": "HAT2",
+"id": "YEL056W",
+"module_shift": 1.251375685653698,
+"module_mean_sim": 0.4369837305597368,
+"n_strong": 282
+},
+{
+"g": "PHO4",
+"id": "YFR034C",
+"module_shift": 1.2534682523494964,
+"module_mean_sim": 0.47086246781451513,
+"n_strong": 286
+},
+{
+"g": "UBC12",
+"id": "YLR306W",
+"module_shift": 1.2538301378370156,
+"module_mean_sim": 0.37586129469394214,
+"n_strong": 285
+},
+{
+"g": "UTP30",
+"id": "YKR060W",
+"module_shift": 1.2551040961443003,
+"module_mean_sim": 0.7769092379918042,
+"n_strong": 270
+},
+{
+"g": "IPK1",
+"id": "YDR315C",
+"module_shift": 1.2635867641145582,
+"module_mean_sim": 0.4769542678755876,
+"n_strong": 283
+},
+{
+"g": "GEA1",
+"id": "YJR031C",
+"module_shift": 1.2679185325134685,
+"module_mean_sim": 0.47126388701324123,
+"n_strong": 275
+},
+{
+"g": "DUF1",
+"id": "YOL087C",
+"module_shift": 1.2684501206503906,
+"module_mean_sim": 0.6682777930035256,
+"n_strong": 281
+},
+{
+"g": "ERF2",
+"id": "YLR246W",
+"module_shift": 1.2754614508620241,
+"module_mean_sim": 0.5354719738463066,
+"n_strong": 248
+},
+{
+"g": "LTP1",
+"id": "YPR073C",
+"module_shift": 1.2758730852626927,
+"module_mean_sim": 0.385262714487359,
+"n_strong": 326
+},
+{
+"g": "ATG8",
+"id": "YBL078C",
+"module_shift": 1.292405083496469,
+"module_mean_sim": 0.7255074099560666,
+"n_strong": 297
+},
+{
+"g": "RCM1",
+"id": "YNL022C",
+"module_shift": 1.29820942942651,
+"module_mean_sim": 0.6734124817731568,
+"n_strong": 320
+},
+{
+"g": "MIG1",
+"id": "YGL035C",
+"module_shift": 1.3417016729003262,
+"module_mean_sim": 0.35981660042204205,
+"n_strong": 278
+},
+{
+"g": "SBP1",
+"id": "YHL034C",
+"module_shift": 1.3418472520164992,
+"module_mean_sim": 0.4691837049351175,
+"n_strong": 254
+},
+{
+"g": "RPN4",
+"id": "YDL020C",
+"module_shift": 1.3566253731746396,
+"module_mean_sim": 0.5820411129304452,
+"n_strong": 274
+},
+{
+"g": "CLN3",
+"id": "YAL040C",
+"module_shift": 1.3599008252614695,
+"module_mean_sim": 0.3815351578911953,
+"n_strong": 366
+},
+{
+"g": "UBA4",
+"id": "YHR111W",
+"module_shift": 1.3604402617965503,
+"module_mean_sim": 0.36428154927834006,
+"n_strong": 310
+},
+{
+"g": "CMG1",
+"id": "YLR271W",
+"module_shift": 1.3762763955020219,
+"module_mean_sim": 0.5949720887060818,
+"n_strong": 325
+},
+{
+"g": "RRI2",
+"id": "YOL117W",
+"module_shift": 1.403994673520188,
+"module_mean_sim": 0.5990319191458338,
+"n_strong": 329
+},
+{
+"g": "DER1",
+"id": "YBR201W",
+"module_shift": 1.4118513842311002,
+"module_mean_sim": 0.4279154471398561,
+"n_strong": 311
+},
+{
+"g": "SWA2",
+"id": "YDR320C",
+"module_shift": 1.4185405780023812,
+"module_mean_sim": 0.3663606393808717,
+"n_strong": 310
+},
+{
+"g": "SAF1",
+"id": "YBR280C",
+"module_shift": 1.4194385318570844,
+"module_mean_sim": 0.7353331171597185,
+"n_strong": 307
+},
+{
+"g": "YGK3",
+"id": "YOL128C",
+"module_shift": 1.4301051104699924,
+"module_mean_sim": 0.6224940782080836,
+"n_strong": 308
+},
+{
+"g": "RXT3",
+"id": "YDL076C",
+"module_shift": 1.4538965485693252,
+"module_mean_sim": 0.282211479109842,
+"n_strong": 314
+},
+{
+"g": "CMS1",
+"id": "YLR003C",
+"module_shift": 1.478475276202051,
+"module_mean_sim": 0.729870900085245,
+"n_strong": 291
+},
+{
+"g": "NOP13",
+"id": "YNL175C",
+"module_shift": 1.5283918852008036,
+"module_mean_sim": 0.802903381431702,
+"n_strong": 296
+},
+{
+"g": "CAF4",
+"id": "YKR036C",
+"module_shift": 1.5513596770501425,
+"module_mean_sim": 0.5018532692889845,
+"n_strong": 301
+},
+{
+"g": "UIP4",
+"id": "YPL186C",
+"module_shift": 1.5641255827070346,
+"module_mean_sim": 0.8546411244769287,
+"n_strong": 293
+},
+{
+"g": "NDE1",
+"id": "YMR145C",
+"module_shift": 1.5901582888701529,
+"module_mean_sim": 0.6261450810714133,
+"n_strong": 292
+},
+{
+"g": "CST6",
+"id": "YIL036W",
+"module_shift": 1.6028267141416759,
+"module_mean_sim": 0.5591558003312077,
+"n_strong": 275
+},
+{
+"g": "MBF1",
+"id": "YOR298C-A",
+"module_shift": 1.6114235582078578,
+"module_mean_sim": 0.4144103615188537,
+"n_strong": 315
+},
+{
+"g": "RCO1",
+"id": "YMR075W",
+"module_shift": 1.6196264216561764,
+"module_mean_sim": 0.2557963015165511,
+"n_strong": 281
+},
+{
+"g": "PLC1",
+"id": "YPL268W",
+"module_shift": 1.6213186910981545,
+"module_mean_sim": 0.3207006995703176,
+"n_strong": 287
+},
+{
+"g": "RAD26",
+"id": "YJR035W",
+"module_shift": 1.6229139024500614,
+"module_mean_sim": 0.5261369328825591,
+"n_strong": 241
+},
+{
+"g": "YER137C",
+"id": "YER137C",
+"module_shift": 1.6289738056082301,
+"module_mean_sim": 0.5179563560235517,
+"n_strong": 335
+},
+{
+"g": "FUS3",
+"id": "YBL016W",
+"module_shift": 1.6407528869464816,
+"module_mean_sim": 0.5237000406999536,
+"n_strong": 236
+},
+{
+"g": "RMD5",
+"id": "YDR255C",
+"module_shift": 1.6465836797984985,
+"module_mean_sim": 0.6886444161754831,
+"n_strong": 316
+},
+{
+"g": "TOD6",
+"id": "YBL054W",
+"module_shift": 1.6927762686430798,
+"module_mean_sim": 0.7931653923550133,
+"n_strong": 342
+},
+{
+"g": "MUM2",
+"id": "YBR057C",
+"module_shift": 1.7861771982007224,
+"module_mean_sim": 0.3396901525477457,
+"n_strong": 206
+},
+{
+"g": "EBS1",
+"id": "YDR206W",
+"module_shift": 1.8133911644623046,
+"module_mean_sim": 0.4800023954399655,
+"n_strong": 286
+},
+{
+"g": "ACO1",
+"id": "YLR304C",
+"module_shift": 1.8362503428376176,
+"module_mean_sim": 0.4706029561304138,
+"n_strong": 314
+},
+{
+"g": "PDE1",
+"id": "YGL248W",
+"module_shift": 1.889315394129862,
+"module_mean_sim": 0.7019999672940236,
+"n_strong": 264
+},
+{
+"g": "PRE9",
+"id": "YGR135W",
+"module_shift": 1.9492115601658975,
+"module_mean_sim": 0.4359687739578409,
+"n_strong": 323
+},
+{
+"g": "SNX4",
+"id": "YJL036W",
+"module_shift": 2.024603254936247,
+"module_mean_sim": 0.6217113613531269,
+"n_strong": 281
+},
+{
+"g": "VPS27",
+"id": "YNR006W",
+"module_shift": 2.0349234302018933,
+"module_mean_sim": 0.6241765084768472,
+"n_strong": 247
+},
+{
+"g": "PPH22",
+"id": "YDL188C",
+"module_shift": 2.2957397431153095,
+"module_mean_sim": 0.46553101959174353,
+"n_strong": 304
+},
+{
+"g": "ROM1",
+"id": "YGR070W",
+"module_shift": 2.370698748045525,
+"module_mean_sim": 0.7615244129196764,
+"n_strong": 357
+},
+{
+"g": "RNR4",
+"id": "YGR180C",
+"module_shift": 2.377585259138886,
+"module_mean_sim": 0.4791886215492191,
+"n_strong": 282
+},
+{
+"g": "PBA1",
+"id": "YLR199C",
+"module_shift": 2.3822082569621448,
+"module_mean_sim": 0.41056652579350156,
+"n_strong": 268
+},
+{
+"g": "HSC82",
+"id": "YMR186W",
+"module_shift": 2.440123004701903,
+"module_mean_sim": 0.4215459012101233,
+"n_strong": 310
+},
+{
+"g": "RMI1",
+"id": "YPL024W",
+"module_shift": 2.4714244758416135,
+"module_mean_sim": 0.597874414473276,
+"n_strong": 202
+},
+{
+"g": "RNY1",
+"id": "YPL123C",
+"module_shift": 2.510598761494977,
+"module_mean_sim": 0.8325006866086718,
+"n_strong": 277
+},
+{
+"g": "PCL5",
+"id": "YHR071W",
+"module_shift": 2.557798078917711,
+"module_mean_sim": 0.42123599499096703,
+"n_strong": 280
+},
+{
+"g": "CLN2",
+"id": "YPL256C",
+"module_shift": 2.637605465423006,
+"module_mean_sim": 0.3638047374191327,
+"n_strong": 243
+},
+{
+"g": "FLC2",
+"id": "YAL053W",
+"module_shift": 2.655572806012026,
+"module_mean_sim": 0.5831237592738049,
+"n_strong": 277
+},
+{
+"g": "GSY2",
+"id": "YLR258W",
+"module_shift": 2.6680177110127166,
+"module_mean_sim": 0.816372805887931,
+"n_strong": 282
+},
+{
+"g": "STI1",
+"id": "YOR027W",
+"module_shift": 2.7635696598559245,
+"module_mean_sim": 0.4532740387177062,
+"n_strong": 265
+},
+{
+"g": "MSC1",
+"id": "YML128C",
+"module_shift": 2.8651499417401234,
+"module_mean_sim": 0.8592933156300008,
+"n_strong": 298
+},
+{
+"g": "YPK1",
+"id": "YKL126W",
+"module_shift": 2.871434333554713,
+"module_mean_sim": 0.6096037228176558,
+"n_strong": 259
+},
+{
+"g": "YTA7",
+"id": "YGR270W",
+"module_shift": 3.357819055477427,
+"module_mean_sim": 0.563418254484034,
+"n_strong": 271
+}
+]

@@ -1,0 +1,45 @@
+   axis 1 (23.6%): UP rRNA processing (2e-28); ribosomal large subunit biogenesis (4e-28) | DOWN carbohydrate metabolic process (3e-09); glycogen biosynthetic process (2e-06)
+        up genes: MF(ALPHA)2, YHB1, AAH1, DBP2, PLB2, DHR2, RKI1, YOL014W | down: HSP26, MSC1, ALD3, NQM1, CTT1, TFS1, TMA10, PGM2
+   axis 2 (5.7%): UP proton transmembrane transport (8e-18); quinol-cytochrome-c reductase activity (1e-11) | DOWN structural constituent of cell wall (9e-16); fungal-type cell wall (1e-13)
+        up genes: YGP1, INH1, PNS1, CWP1, PGM2, MSC1, HOR7, CTT1 | down: SER3, FIT3, GSC2, PRM5, SNZ1, HBN1, ARG1, BNA2
+   axis 3 (3.7%): UP fungal-type cell wall (3e-19); structural constituent of cell wall (3e-17) | DOWN mitochondrial matrix (4e-09); aerobic respiration (9e-06)
+        up genes: MF(ALPHA)2, SAG1, AGA1, SST2, STE3, YIL080W, FUS1, YGR109W-B | down: ARG1, FIT3, CIT2, HPF1, HIS4, MET17, SER3, FMP23
+   axis 4 (3.4%): UP DNA integration (1e-09); RNA-directed DNA polymerase activity (7e-09) | DOWN proton transmembrane transport (8e-28); proton motive force-driven ATP synthes (6e-25)
+        up genes: PDR5, FIT3, PDR15, TIS11, CIS1, MF(ALPHA)2, YGP1, ARN2 | down: AI3, INH1, YDR133C, SER3, YGL188C, QCR7, QCR2, COX7
+   axis 5 (3.0%): UP NAD+ biosynthetic process (2e-06); mitochondrial intermembrane space (3e-05) | DOWN cytoplasmic stress granule (1e-06); traversing start control point of mito (3e-06)
+        up genes: YHB1, BNA1, SOR2, MF(ALPHA)2, RPS21B, YIL014C-A, GRE2, YOL014W | down: AI3, CSS1, YJL225C, YPR089W, YFL066C, YOR302W, HSP150, EAP1
+   axis 6 (2.8%): UP DNA integration (5e-10); RNA-directed DNA polymerase activity (3e-09) | DOWN protein heterodimerization activity (6e-10); structural constituent of chromatin (1e-09)
+        up genes: MF(ALPHA)2, YAR009C, INO1, YLR400W, YDR098C-B, YPR158C-D, YDR261C-D, YMR158C-A | down: VID24, GCV1, YOR302W, CHA1, GCV2, CPA1, PDR15, PDR5
+yeast: top 1/3/10 axes carry 24%/33%/52% of variance; median r between random knockouts +0.013 -> -0.004 -> -0.000
+   axis 1 down: HSP26, MSC1, ALD3, NQM1, CTT1, TFS1, TMA10, PGM2, CPP3, STF2, RTN2, YBR085C-A 
+   axis 1 up:   MF(ALPHA)2, YHB1, AAH1, DBP2, PLB2, DHR2, RKI1, YOL014W, LEU9, INA1, MMP1, ECM1
+   axis 1 (12.3%): UP cytoplasmic translation (1e-116); cytosolic ribosome (3e-107) | DOWN ficolin-1-rich granule lumen (2e-05); mitochondrial large ribosomal subunit (1e-04)
+        up genes: EEF1A1, RPS3, RPL3, RPS9, RPL13A, RPL18A, RPS4X, RPS8 | down: ATP5IF1, DGCR6L, DYNLL1, EIF5, SNHG7, BTG1, MRPL52, MRPS18C
+   axis 2 (9.6%): UP ATP-dependent protein folding chaperon (1e-14); positive regulation of telomere mainte (1e-11) | DOWN intermediate filament (5e-07); phosphatidylserine binding (2e-05)
+        up genes: PTMA, HSPD1, NPM1, YBX1, RANBP1, NME2, C1QBP, MIF | down: LGALS1, TUBA1A, SH3BGRL3, TPT1, S100A11, S100A13, FTH1, PSAP
+   axis 3 (5.5%): UP proton motive force-driven mitochondri (2e-08); proton transmembrane transport (2e-07) | DOWN cytoplasmic translation (1e-110); cytosolic ribosome (7e-102)
+        up genes: MT-CO3, MT-ND4, MT-CO2, MT-ATP6, MT-ND2, MT-CO1, MT-ND3, MT-CYB | down: GAS5, SNHG1, RPS18, ZFAS1, NACA, RPL26, RPL37, RPL9
+   axis 4 (3.6%): UP precatalytic spliceosome (4e-15); spliceosomal complex (3e-14) | DOWN cytoplasmic translation (3e-13); cytosolic ribosome (1e-10)
+        up genes: SNHG1, SNRPB, SON, TAF1D, RBM39, PRPF3, DANCR, UBE2L3 | down: PHGDH, FTH1, MAP1B, CCPG1, EEF1A1, ATF5, RPL12, RPLP0
+   axis 5 (2.2%): UP cellular response to type I interferon (1e-28); regulation of proteasomal protein cata (3e-27) | DOWN cytoplasmic translation (7e-33); cytosolic ribosome (3e-30)
+        up genes: VIM, HSPA1A, LGALS1, FTL, UBC, SQSTM1, TUBA1A, MLLT11 | down: SNHG19, GSTP1, SNHG3, RPS15, MT-CO3, BSG, SLC25A37, MT-CYB
+   axis 6 (1.7%): UP amino acid transport (1e-09); aminoacyl-tRNA ligase activity (4e-07) | DOWN cellular response to type I interferon (6e-15); regulation of proteasomal protein cata (2e-13)
+        up genes: PHGDH, CCPG1, MT-ND2, PSAT1, TRIB3, EIF4EBP1, MTHFD2, WARS | down: FTL, BLVRB, TUBA1A, GSTP1, SQSTM1, LGALS1, UBC, ANXA2
+replogle_K562ess: top 1/3/10 axes carry 12%/27%/39% of variance; median r between random knockouts +0.004 -> -0.002 -> -0.001
+   axis 1 down: ATP5IF1, DGCR6L, DYNLL1, EIF5, SNHG7, BTG1, MRPL52, MRPS18C, MRPL40, MALAT1, TXNIP, RPS19BP1 
+   axis 1 up:   EEF1A1, RPS3, RPL3, RPS9, RPL13A, RPL18A, RPS4X, RPS8, SNHG5, RPS11, TPT1, RPS24
+   axis 1 (18.0%): UP single-stranded DNA binding (8e-09); double-stranded DNA binding (2e-07) | DOWN cytosolic ribosome (5e-22); cytoplasmic translation (5e-19)
+        up genes: TUBA1B, PTMA, HMGB1, H2AFZ, STMN1, TUBB, ENO1, HNRNPA2B1 | down: DDIT3, FTH1, SQSTM1, PSAP, FTL, HSPA1A, MALAT1, MDM2
+   axis 2 (9.3%): UP proteasome complex (1e-26); regulation of proteasomal protein cata (2e-25) | DOWN cytoplasmic translation (7e-134); cytosolic ribosome (4e-123)
+        up genes: HSPA1A, HSPA1B, UBC, SQSTM1, DDIT3, HSP90AA1, PSAP, UBB | down: RPS18, RPL26, RPS14, RPS6, RPL13, RPS3A, RPL15, RPL18A
+   axis 3 (7.0%): UP cytoplasmic translation (8e-75); cytosolic ribosome (3e-70) | DOWN platelet aggregation (8e-08); proton motive force-driven mitochondri (1e-07)
+        up genes: DDIT3, HSPA1A, GAS5, SQSTM1, ZFAS1, EEF1A1, EIF1, TPT1 | down: MT-CO1, PHPT1, MT-CO2, RPS27L, MYL6, ITGB1, NEAT1, MT-CYB
+   axis 4 (3.3%): UP cytoplasmic translation (5e-67); cytosolic ribosome (2e-66) | DOWN proton-transporting V-type ATPase comp (2e-07); proton-transporting ATPase activity, r (5e-07)
+        up genes: HSPA1A, HSPA1B, UBC, EEF1A1, MAP1A, RPL12, PSAP, MALAT1 | down: DDIT3, PPP1R15A, EGR1, CREBRF, SLC3A2, RSRC2, GADD45A, SNHG12
+   axis 5 (2.8%): UP response to endoplasmic reticulum stre (2e-12); intrinsic apoptotic signaling pathway  (2e-06) | DOWN cytoplasmic translation (4e-24); cytosolic ribosome (7e-22)
+        up genes: GAS5, TRIB3, DDIT3, HSP90B1, HERPUD1, TIMP1, EGR1, FTH1 | down: HSPA1A, MT-ND2, HSPA1B, MT-ATP6, MT-ND4, MT-ND3, MT-ND1, CFL1
+   axis 6 (2.0%): UP disordered domain specific binding (2e-06); vesicle (6e-05) | DOWN endoplasmic reticulum to Golgi vesicle (5e-15); post-translational protein targeting t (2e-12)
+        up genes: ZFAS1, GAS5, SNHG12, MDM2, SNHG32, SNHG5, FTH1, PSAP | down: HSP90B1, HERPUD1, P4HB, ARF4, HSPA5, SQSTM1, YIF1A, PDIA4
+replogle_RPE1: top 1/3/10 axes carry 18%/34%/48% of variance; median r between random knockouts -0.009 -> -0.005 -> -0.002
+   axis 1 down: DDIT3, FTH1, SQSTM1, PSAP, FTL, HSPA1A, MALAT1, MDM2, RPS19, UBC, GAS5, SAT1 
+   axis 1 up:   TUBA1B, PTMA, HMGB1, H2AFZ, STMN1, TUBB, ENO1, HNRNPA2B1, HMGN2, VIM, ACTB, RPL22L1

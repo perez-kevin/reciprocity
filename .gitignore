@@ -1,0 +1,6 @@
+data/raw/*
+!data/raw/ensembl_coords.json
+data/processed/
+__pycache__/
+*.part
+.DS_Store

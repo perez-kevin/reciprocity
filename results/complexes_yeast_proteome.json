@@ -1,0 +1,753 @@
+[
+{
+"complex": "Mitochondrial 2-oxoglutarate dehydrogenase complex [CPX-1293]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -2.037635822495121,
+"shift_other": -0.07377430401304547,
+"specific": -1.9638615184820758,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"KGD2",
+"LPD1",
+"KGD4",
+"KGD1"
+],
+"q": 0.0024362818590704647,
+"independent": true
+},
+{
+"complex": "EMP24 complex [CPX-1698]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": -1.7455066782380193,
+"shift_other": -0.11262540751341359,
+"specific": -1.6328812707246056,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"ERP2",
+"ERP1",
+"EMP24",
+"ERV25"
+],
+"q": 0.0024362818590704647,
+"independent": true
+},
+{
+"complex": "alpha-1,6-mannosyltransferase complex, M-Pol II variant [CPX-1839]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -1.4106541358344329,
+"shift_other": -0.07924344972940839,
+"specific": -1.3314106861050246,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"MNN10",
+"MNN11",
+"HOC1",
+"MNN9"
+],
+"q": 0.0024362818590704647,
+"independent": true
+},
+{
+"complex": "Mitochondrial respiratory chain complex IV, COX5A variant [CPX-1721]",
+"n_pert": 6,
+"n_meas": 7,
+"shift": -1.0827982575864519,
+"shift_other": -0.07351836667629466,
+"specific": -1.0092798909101572,
+"p": 0.0024987506246876563,
+"members_perturbed": [
+"COX9",
+"COX13",
+"COX12",
+"COX8",
+"COX7",
+"COX5A"
+],
+"q": 0.008120939530234883,
+"independent": true
+},
+{
+"complex": "Translocon complex [CPX-3055]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -1.0746598579427102,
+"shift_other": -0.06708468667629036,
+"specific": -1.0075751712664198,
+"p": 0.0009995002498750624,
+"members_perturbed": [
+"SEC66",
+"SBH1",
+"SEC72"
+],
+"q": 0.004331167749458604,
+"independent": true
+},
+{
+"complex": "Mitochondrial respiratory chain complex III [CPX-567]",
+"n_pert": 8,
+"n_meas": 6,
+"shift": -0.8996280172655127,
+"shift_other": 0.08879926066099161,
+"specific": -0.9884272779265043,
+"p": 0.0014992503748125937,
+"members_perturbed": [
+"COR1",
+"QCR7",
+"RIP1",
+"QCR9",
+"QCR10",
+"QCR8",
+"CYT1",
+"QCR2"
+],
+"q": 0.005847076461769115,
+"independent": true
+},
+{
+"complex": "Prefoldin co-chaperone complex [CPX-1671]",
+"n_pert": 5,
+"n_meas": 6,
+"shift": -0.7945836233709818,
+"shift_other": 0.1670141900138562,
+"specific": -0.961597813384838,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"GIM4",
+"PAC10",
+"PFD1",
+"YKE2",
+"GIM3"
+],
+"q": 0.0024362818590704647,
+"independent": true
+},
+{
+"complex": "LSM1-7 complex [CPX-45]",
+"n_pert": 3,
+"n_meas": 7,
+"shift": -0.2792866679346066,
+"shift_other": 0.4383283492789041,
+"specific": -0.7176150172135107,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"LSM6",
+"LSM1",
+"LSM7"
+],
+"q": 0.0024362818590704647,
+"independent": true
+},
+{
+"complex": "PAF1 complex [CPX-1726]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.8144261365179241,
+"shift_other": -0.10720996215889554,
+"specific": -0.7072161743590285,
+"p": 0.001999000499750125,
+"members_perturbed": [
+"PAF1",
+"RTF1",
+"LEO1"
+],
+"q": 0.007087365408204988,
+"independent": true
+},
+{
+"complex": "LSM1-7-PAT1 complex [CPX-112]",
+"n_pert": 4,
+"n_meas": 8,
+"shift": -0.3409408401781311,
+"shift_other": 0.24283891555120202,
+"specific": -0.5837797557293332,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"PAT1",
+"LSM6",
+"LSM1",
+"LSM7"
+],
+"q": 0.0024362818590704647,
+"independent": false
+},
+{
+"complex": "GET4-GET5 transmembrane domain recognition complex [CPX-1861]",
+"n_pert": 5,
+"n_meas": 4,
+"shift": -0.4970334612429044,
+"shift_other": -0.005663557339571547,
+"specific": -0.49136990390333285,
+"p": 0.044977511244377814,
+"members_perturbed": [
+"YBR137W",
+"HSP104",
+"MDY2",
+"SGT2",
+"GET4"
+],
+"q": 0.10318370226651381,
+"independent": false
+},
+{
+"complex": "Mitochondrial proton-transporting ATP synthase complex [CPX-3281]",
+"n_pert": 11,
+"n_meas": 13,
+"shift": -0.4414428445675842,
+"shift_other": 0.019484957109336364,
+"specific": -0.46092780167692055,
+"p": 0.01199400299850075,
+"members_perturbed": [
+"ATP1",
+"ATP5",
+"TIM11",
+"ATP17",
+"ATP2",
+"ATP7",
+"ATP14",
+"ATP18",
+"ATP19",
+"ATP4",
+"ATP20"
+],
+"q": 0.03341186549582351,
+"independent": true
+},
+{
+"complex": "Mitochondrial respiratory chain complex IV, COX5B variant [CPX-1722]",
+"n_pert": 6,
+"n_meas": 8,
+"shift": -0.5247181670281066,
+"shift_other": -0.06905463565458736,
+"specific": -0.4556635313735192,
+"p": 0.08445777111444278,
+"members_perturbed": [
+"COX9",
+"COX13",
+"COX5B",
+"COX12",
+"COX8",
+"COX7"
+],
+"q": 0.18299183741462602,
+"independent": false
+},
+{
+"complex": "Gin4 serine/threonine kinase complex [CPX-1712]",
+"n_pert": 5,
+"n_meas": 7,
+"shift": -0.42786916316750767,
+"shift_other": -0.009515730334731845,
+"specific": -0.4183534328327758,
+"p": 0.03948025987006497,
+"members_perturbed": [
+"CDC10",
+"SHS1",
+"GIN4",
+"NAP1",
+"BNI5"
+],
+"q": 0.09623313343328337,
+"independent": false
+},
+{
+"complex": "Vacuolar proton translocating ATPase complex, vacuole variant [CPX-1193]",
+"n_pert": 8,
+"n_meas": 11,
+"shift": -0.33817078172013015,
+"shift_other": -0.03078254725125803,
+"specific": -0.30738823446887215,
+"p": 0.15642178910544727,
+"members_perturbed": [
+"VMA8",
+"VMA7",
+"VOA1",
+"VMA16",
+"VMA5",
+"VMA4",
+"VMA11",
+"VMA13"
+],
+"q": 0.2960662525879917,
+"independent": false
+},
+{
+"complex": "CURI complex variant 2 [CPX-775]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.1706078747935517,
+"shift_other": 0.09650807729093741,
+"specific": -0.2671159520844891,
+"p": 0.31334332833583206,
+"members_perturbed": [
+"CKB1",
+"CKA1",
+"CKB2"
+],
+"q": 0.48881559220389803,
+"independent": false
+},
+{
+"complex": "U4/U6.U5 tri-small nuclear ribonucleoprotein complex [CPX-25]",
+"n_pert": 3,
+"n_meas": 10,
+"shift": 0.03260334922670216,
+"shift_other": 0.28242838101840323,
+"specific": -0.24982503179170107,
+"p": 0.23788105947026486,
+"members_perturbed": [
+"LSM6",
+"LSM7",
+"SNU66"
+],
+"q": 0.4033635356234926,
+"independent": false
+},
+{
+"complex": "54S mitochondrial large ribosomal subunit [CPX-1602]",
+"n_pert": 39,
+"n_meas": 6,
+"shift": -0.21911748046921384,
+"shift_other": -0.05382064227081952,
+"specific": -0.1652968381983943,
+"p": 0.030984507746126936,
+"members_perturbed": [
+"MRPL36",
+"MRPL37",
+"MRPL27",
+"MRPL32",
+"IMG1",
+"IMG2",
+"MRPL11",
+"MRX14",
+"MRPL1",
+"MHR1",
+"MRPL35",
+"MRP20",
+"MRPL28",
+"RML2",
+"MRPL9",
+"MRPL6",
+"MRPL8",
+"MRPL49",
+"MRPL31",
+"MRP49",
+"MRPL38",
+"MRPL13",
+"MRPL20",
+"MRPL15",
+"MRPL4",
+"MRPL39",
+"MRPL3",
+"MRPL24",
+"MRPL44",
+"MRPL33",
+"MRP7",
+"MRP35",
+"MRPL22",
+"MRPL17",
+"MRPL10",
+"MRPL50",
+"MRPL40",
+"RTC6",
+"MRPL51"
+],
+"q": 0.08055972013993003,
+"independent": false
+},
+{
+"complex": "DNA-directed RNA Polymerase I complex [CPX-1664]",
+"n_pert": 4,
+"n_meas": 12,
+"shift": -0.2138194684379131,
+"shift_other": -0.05728791164186706,
+"specific": -0.15653155679604605,
+"p": 0.4622688655672164,
+"members_perturbed": [
+"RPA14",
+"RPA34",
+"RPA12",
+"RPA49"
+],
+"q": 0.6675412293853074,
+"independent": false
+},
+{
+"complex": "SAGA complex [CPX-656]",
+"n_pert": 10,
+"n_meas": 6,
+"shift": -0.13105204045541324,
+"shift_other": 0.017626414137524134,
+"specific": -0.14867845459293738,
+"p": 0.14742628685657172,
+"members_perturbed": [
+"SUS1",
+"SGF29",
+"SPT3",
+"ADA2",
+"CHD1",
+"SGF73",
+"GCN5",
+"SPT8",
+"UBP8",
+"SGF11"
+],
+"q": 0.2960662525879917,
+"independent": false
+},
+{
+"complex": "Oligosaccharyltransferase complex, OST6 variant [CPX-1638]",
+"n_pert": 3,
+"n_meas": 5,
+"shift": -0.12103460535659162,
+"shift_other": 0.010517850827695956,
+"specific": -0.13155245618428757,
+"p": 0.7051474262868566,
+"members_perturbed": [
+"OST4",
+"OST5",
+"OST6"
+],
+"q": 0.8096808738487898,
+"independent": false
+},
+{
+"complex": "CURI complex variant 3 [CPX-776]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": -0.1982901488884409,
+"shift_other": -0.08366434927859721,
+"specific": -0.11462579960984369,
+"p": 0.6511744127936032,
+"members_perturbed": [
+"CKB1",
+"CKB2",
+"CKA2"
+],
+"q": 0.7936188155922039,
+"independent": false
+},
+{
+"complex": "SLIK (SAGA-like) complex [CPX-675]",
+"n_pert": 9,
+"n_meas": 6,
+"shift": -0.09493823667717649,
+"shift_other": 0.01703460978596687,
+"specific": -0.11197284646314336,
+"p": 0.2888555722138931,
+"members_perturbed": [
+"SUS1",
+"SGF29",
+"SPT3",
+"ADA2",
+"CHD1",
+"SGF73",
+"GCN5",
+"UBP8",
+"SGF11"
+],
+"q": 0.46939030484757627,
+"independent": false
+},
+{
+"complex": "RSC chromatin remodelling complex, variant RSC1 [CPX-1889]",
+"n_pert": 4,
+"n_meas": 10,
+"shift": -0.14385378171775978,
+"shift_other": -0.03730818986960762,
+"specific": -0.10654559184815215,
+"p": 0.5547226386806596,
+"members_perturbed": [
+"LDB7",
+"HTL1",
+"RSC1",
+"RTT102"
+],
+"q": 0.7460063071912318,
+"independent": false
+},
+{
+"complex": "RSC chromatin remodelling complex, variant RSC2 [CPX-1888]",
+"n_pert": 3,
+"n_meas": 11,
+"shift": -0.14656009619971952,
+"shift_other": -0.053112650313140754,
+"specific": -0.09344744588657877,
+"p": 0.6331834082958521,
+"members_perturbed": [
+"LDB7",
+"HTL1",
+"RTT102"
+],
+"q": 0.7936188155922039,
+"independent": false
+},
+{
+"complex": "Nuclear pore complex [CPX-824]",
+"n_pert": 18,
+"n_meas": 19,
+"shift": -0.1130278435566146,
+"shift_other": -0.03831585158404113,
+"specific": -0.07471199197257347,
+"p": 0.23288355822088955,
+"members_perturbed": [
+"NUP60",
+"NUP170",
+"ASM4",
+"NUP84",
+"NUP42",
+"DYN2",
+"NUP157",
+"SEH1",
+"MLP2",
+"NUP120",
+"NUP100",
+"NUP133",
+"MLP1",
+"POM34",
+"NUP2",
+"NUP188",
+"POM152",
+"NUP53"
+],
+"q": 0.4033635356234926,
+"independent": false
+},
+{
+"complex": "CCR4-NOT mRNA deadenylase complex [CPX-1800]",
+"n_pert": 7,
+"n_meas": 6,
+"shift": -0.11540521514588946,
+"shift_other": -0.04573714299491622,
+"specific": -0.06966807215097323,
+"p": 0.6391804097951025,
+"members_perturbed": [
+"CCR4",
+"MOT2",
+"CAF130",
+"NOT3",
+"CAF40",
+"POP2",
+"NOT5"
+],
+"q": 0.7936188155922039,
+"independent": false
+},
+{
+"complex": "Vacuolar proton translocating ATPase complex, Golgi variant [CPX-1192]",
+"n_pert": 9,
+"n_meas": 11,
+"shift": -0.09688257499639984,
+"shift_other": -0.032498045100915085,
+"specific": -0.06438452989548475,
+"p": 0.7266366816591704,
+"members_perturbed": [
+"VMA8",
+"VMA7",
+"VOA1",
+"VMA16",
+"VMA5",
+"STV1",
+"VMA4",
+"VMA11",
+"VMA13"
+],
+"q": 0.8096808738487898,
+"independent": false
+},
+{
+"complex": "CURI complex variant 1 [CPX-774]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": -0.019280252505260224,
+"shift_other": -0.00998997550944596,
+"specific": -0.009290276995814264,
+"p": 0.9600199900049975,
+"members_perturbed": [
+"CKB1",
+"CKA1",
+"CKB2",
+"CKA2"
+],
+"q": 0.9600199900049975,
+"independent": false
+},
+{
+"complex": "TOM40 mitochondrial outer membrane translocase holocomplex [CPX-474]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 0.0869300628034123,
+"shift_other": 0.06676032426246982,
+"specific": 0.020169738540942478,
+"p": 0.9365317341329336,
+"members_perturbed": [
+"TOM7",
+"TOM70",
+"TOM6",
+"TOM5"
+],
+"q": 0.9600199900049975,
+"independent": false
+},
+{
+"complex": "TOM40 mitochondrial outer membrane translocase core complex [CPX-473]",
+"n_pert": 3,
+"n_meas": 4,
+"shift": 0.12658339733793225,
+"shift_other": 0.07533675979082437,
+"specific": 0.051246637547107884,
+"p": 0.8800599700149925,
+"members_perturbed": [
+"TOM7",
+"TOM6",
+"TOM5"
+],
+"q": 0.927630779204992,
+"independent": false
+},
+{
+"complex": "Oligosaccharyltransferase complex, OST3 variant [CPX-1639]",
+"n_pert": 3,
+"n_meas": 6,
+"shift": 0.09918350625736823,
+"shift_other": 0.036081303841309934,
+"specific": 0.0631022024160583,
+"p": 0.7996001999000499,
+"members_perturbed": [
+"OST4",
+"OST5",
+"OST3"
+],
+"q": 0.8662335498917207,
+"independent": false
+},
+{
+"complex": "Retromer complex [CPX-1653]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 0.0732278100445177,
+"shift_other": -0.0009067046830810554,
+"specific": 0.07413451472759876,
+"p": 0.7236381809095452,
+"members_perturbed": [
+"PEP8",
+"VPS35",
+"VPS5",
+"VPS17"
+],
+"q": 0.8096808738487898,
+"independent": false
+},
+{
+"complex": "INO80 chromatin remodeling complex [CPX-863]",
+"n_pert": 9,
+"n_meas": 8,
+"shift": 0.16760505274650978,
+"shift_other": 0.06555952371340247,
+"specific": 0.1020455290331073,
+"p": 0.3488255872063968,
+"members_perturbed": [
+"NHP10",
+"IES6",
+"IES5",
+"IES1",
+"IES3",
+"ARP5",
+"IES2",
+"ARP8",
+"IES4"
+],
+"q": 0.5232383808095952,
+"independent": false
+},
+{
+"complex": "Ribosome quality control complex [CPX-3265]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 0.2205856702950945,
+"shift_other": 0.06812313618431802,
+"specific": 0.15246253411077648,
+"p": 0.47926036981509246,
+"members_perturbed": [
+"NPL4",
+"RQC1",
+"RKR1",
+"RQC2"
+],
+"q": 0.6675412293853074,
+"independent": false
+},
+{
+"complex": "Swr1 chromatin remodelling complex [CPX-2122]",
+"n_pert": 8,
+"n_meas": 5,
+"shift": 0.2816121483713295,
+"shift_other": 0.05992598657749641,
+"specific": 0.22168616179383305,
+"p": 0.15942028985507245,
+"members_perturbed": [
+"SWC3",
+"SWC5",
+"SWR1",
+"VPS72",
+"ARP6",
+"SWC7",
+"VPS71",
+"YAF9"
+],
+"q": 0.2960662525879917,
+"independent": false
+},
+{
+"complex": "Mitochondrial pyruvate dehydrogenase complex [CPX-3207]",
+"n_pert": 4,
+"n_meas": 5,
+"shift": 1.1013461888411589,
+"shift_other": 0.1890404703515572,
+"specific": 0.9123057184896017,
+"p": 0.01199400299850075,
+"members_perturbed": [
+"PDB1",
+"LPD1",
+"PDX1",
+"LAT1"
+],
+"q": 0.03341186549582351,
+"independent": true
+},
+{
+"complex": "Glycine decarboxylase multienzyme complex [CPX-1268]",
+"n_pert": 4,
+"n_meas": 4,
+"shift": 2.367624323815336,
+"shift_other": 0.12253177221704455,
+"specific": 2.2450925515982916,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"GCV3",
+"GCV1",
+"LPD1",
+"GCV2"
+],
+"q": 0.0024362818590704647,
+"independent": true
+},
+{
+"complex": "26S proteasome complex [CPX-2262]",
+"n_pert": 3,
+"n_meas": 32,
+"shift": 2.8838075947529465,
+"shift_other": 0.12889480145625035,
+"specific": 2.754912793296696,
+"p": 0.0004997501249375312,
+"members_perturbed": [
+"SEM1",
+"PRE9",
+"RPN10"
+],
+"q": 0.0024362818590704647,
+"independent": true
+}
+]

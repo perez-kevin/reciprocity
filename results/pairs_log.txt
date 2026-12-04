@@ -1,0 +1,21 @@
+yeast: 1464 perturbed genes that are also measured; 1070916 pairs
+   0 axes removed: Spearman(row sim, column sim) +0.008; pairs sharing no GO term +0.005
+     mean column similarity by row-similarity percentile <50 / 50-90 / 90-99 / 99-99.9 / >99.9: +0.017 / +0.018 / +0.024 / +0.045 / +0.068   (no shared GO: +0.015 / +0.016 / +0.021 / +0.036 / +0.042)
+  10 axes removed: Spearman(row sim, column sim) +0.004; pairs sharing no GO term +0.002
+     mean column similarity by row-similarity percentile <50 / 50-90 / 90-99 / 99-99.9 / >99.9: -0.000 / -0.000 / +0.002 / +0.007 / +0.032   (no shared GO: -0.002 / -0.002 / -0.001 / +0.002 / +0.017)
+replogle_K562ess: 1792 perturbed genes that are also measured; 1604736 pairs
+   0 axes removed: Spearman(row sim, column sim) +0.061; pairs sharing no GO term +0.047
+     mean column similarity by row-similarity percentile <50 / 50-90 / 90-99 / 99-99.9 / >99.9: -0.000 / +0.012 / +0.017 / +0.076 / +0.403   (no shared GO: -0.003 / +0.007 / +0.008 / +0.007 / -0.026)
+  10 axes removed: Spearman(row sim, column sim) +0.007; pairs sharing no GO term +0.001
+     mean column similarity by row-similarity percentile <50 / 50-90 / 90-99 / 99-99.9 / >99.9: -0.001 / -0.000 / +0.001 / +0.007 / +0.034   (no shared GO: -0.001 / -0.001 / -0.001 / -0.001 / -0.006)
+replogle_RPE1: 2065 perturbed genes that are also measured; 2131080 pairs
+   0 axes removed: Spearman(row sim, column sim) +0.016; pairs sharing no GO term +0.003
+     mean column similarity by row-similarity percentile <50 / 50-90 / 90-99 / 99-99.9 / >99.9: +0.010 / +0.012 / +0.013 / +0.047 / +0.068   (no shared GO: +0.007 / +0.005 / +0.001 / +0.020 / +0.029)
+  10 axes removed: Spearman(row sim, column sim) +0.008; pairs sharing no GO term +0.002
+     mean column similarity by row-similarity percentile <50 / 50-90 / 90-99 / 99-99.9 / >99.9: -0.001 / -0.000 / +0.001 / +0.010 / +0.013   (no shared GO: -0.001 / -0.001 / -0.001 / +0.005 / +0.010)
+proteome: 1850 proteins x 4550 deletions
+yeast protein: 1140 perturbed genes that are also measured; 649230 pairs
+   0 axes removed: Spearman(row sim, column sim) +0.014; pairs sharing no GO term +0.009
+     mean column similarity by row-similarity percentile <50 / 50-90 / 90-99 / 99-99.9 / >99.9: +0.003 / +0.006 / +0.009 / +0.025 / +0.021   (no shared GO: +0.001 / +0.003 / +0.004 / +0.021 / +0.024)
+  10 axes removed: Spearman(row sim, column sim) -0.000; pairs sharing no GO term -0.003
+     mean column similarity by row-similarity percentile <50 / 50-90 / 90-99 / 99-99.9 / >99.9: -0.001 / -0.001 / -0.000 / +0.003 / +0.000   (no shared GO: -0.001 / -0.001 / -0.002 / +0.002 / -0.004)
