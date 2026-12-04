@@ -381,41 +381,29 @@ save(fig, "fig5_benchmark")
 
 # ================================================================ Figure S1: QC, each perturbation's effect on its own target
 QC = J("qc_own_effect.json")
-fig = plt.figure(figsize=(7.2, 5.4))
-gq = fig.add_gridspec(2, 2, height_ratios=[1.15, 1], width_ratios=[1.2, 1], hspace=0.75, wspace=0.45)
-ax = fig.add_subplot(gq[0, :]); panel(ax, "a")
-order = ["yeast", "yeast protein", "K562", "RPE1", "worm"]
+fig = plt.figure(figsize=(7.2, 3.2))
+gq = fig.add_gridspec(1, 2, width_ratios=[1.45, 1], wspace=0.35)
+ax = fig.add_subplot(gq[0, 0]); panel(ax, "a")
+order = ["yeast", "K562", "RPE1", "worm"]
 for i, lab in enumerate(order):
     v = np.clip(np.array(QC[lab]["z"], float), -30, 6)
     ax.scatter(np.random.default_rng(i).uniform(-0.3, 0.3, len(v)) + i, v, s=2.5, color=C[lab], alpha=0.35, lw=0)
     ax.plot([i - 0.34, i + 0.34], [np.median(v)] * 2, color=INK, lw=1.6, solid_capstyle="butt")
-    ax.text(i, 7.6, f"{np.mean(v < -2):.0%} below −2 SD", ha="center", size=6.2, weight="bold")
+    ax.text(i, 7.6, f"{np.mean(v < -2):.0%}\nbelow −2 SD", ha="center", size=6.0, weight="bold", va="center")
 ax.axhline(-2, color=MUTED, lw=0.7, ls="--"); ax.axhline(0, color=INK, lw=0.6)
-ax.set_xticks(range(5), [f"{l}\nn = {len(QC[l]['z'])}" for l in ["yeast", "yeast protein", "K562", "RPE1", "worm"]])
-ax.grid(axis="x", visible=False); ax.set_xlim(-0.6, 4.6)
+ax.set_xticks(range(4), [f"{l}\nn = {len(QC[l]['z'])}" for l in order])
+ax.grid(axis="x", visible=False); ax.set_xlim(-0.6, 3.6)
 ax.set_ylim(-31.5, 10); ax.set_ylabel("target in its own profile\n(SD of the profile; clipped at −30)")
-ax.set_title("Each perturbation's effect on its own target (black bars: medians)", loc="left", pad=8)
+ax.set_title("Effect on its own target (black bars: medians)", loc="left", pad=8)
 
-ax = fig.add_subplot(gq[1, 0]); panel(ax, "b")
+ax = fig.add_subplot(gq[0, 1]); panel(ax, "b")
 bins = np.linspace(0, 1.2, 49)
 for lab in ("K562", "RPE1"):
     f = np.clip(np.array(QC[lab]["fold_expr"], float), 0, 1.2)
     ax.hist(f, bins, histtype="step", lw=1.4, color=C[lab], label=f"{lab}: median {np.median(f):.2f}")
-ax.axvline(1, color=INK, lw=0.6); ax.set_xlabel("target expression remaining (fraction of control)")
+ax.axvline(1, color=INK, lw=0.6); ax.set_xlabel("target expression remaining\n(fraction of control)")
 ax.set_ylabel("knockdowns"); ax.legend(loc="upper right", handlelength=1.2)
-ax.set_title("CRISPRi knockdown (Replogle et al. estimate)", loc="left", pad=8)
-
-ax = fig.add_subplot(gq[1, 1]); panel(ax, "c")
-zp = np.array(QC["yeast protein"]["z"]); nd = QC["yeast protein"]["not_detected"]
-parts = [("not detected", nd, NULL), ("detected, below −2 SD", int((zp < -2).sum()), C["yeast protein"]),
-         ("detected, not below −2 SD", int((zp >= -2).sum()), shade_(C["yeast protein"], 0.4))]
-left = 0
-for lab_, n_, c_ in parts:
-    ax.barh(0, n_, 0.5, left=left, color=c_, lw=0, label=f"{lab_}: {n_}"); left += n_
-ax.set_ylim(-0.6, 1.6); ax.set_yticks([]); ax.grid(axis="y", visible=False)
-ax.set_xlabel("deletions whose protein is in the panel")
-ax.legend(loc="upper left", handlelength=1.0, fontsize=6.0)
-ax.set_title("Yeast proteome: deleted protein", loc="left", pad=8)
+ax.set_title("CRISPRi knockdown (Replogle et al.)", loc="left", pad=8)
 save(fig, "figS1_own_target_qc")
 
 # ================================================================ Figure S2: size of each perturbation's effect
