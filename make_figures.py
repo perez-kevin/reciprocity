@@ -17,7 +17,7 @@ SGD = HERE / "data/raw/sgd/SGD_features.tab"
 INK, MUTED, GRID, NULL = "#1f2933", "#5b6670", "#d9dde1", "#9aa3ab"
 # validated categorical order (dataviz-validated); one hue per dataset, fixed
 C = {"yeast": "#2a78d6", "K562": "#eb6834", "RPE1": "#1baf7a", "yeast protein": "#eda100",
-     "transcript → protein": "#e87ba4"}
+     "transcript → protein": "#e87ba4", "worm": "#7353c4"}
 plt.rcParams.update({
     "font.size": 7.5, "axes.titlesize": 8.2, "axes.titleweight": "bold", "axes.labelsize": 7.3,
     "xtick.labelsize": 6.8, "ytick.labelsize": 6.8, "legend.fontsize": 6.6, "legend.frameon": False,
@@ -45,7 +45,7 @@ def save(fig, stem):
 yeast, k562, rpe1 = J("yeast_deleteome.json"), J("human_replogle_K562ess.json"), J("human_replogle_RPE1.json")
 prot = J("yeast_proteome.json")
 SETS = {"yeast": yeast, "K562": k562, "RPE1": rpe1,
-        "yeast protein": prot["proteome_rows"], "transcript → protein": prot["transcript_rows"]}
+        "yeast protein": prot["proteome_rows"], "transcript → protein": prot["transcript_rows"], "worm": J("worm_wps.json")}
 def col(rows, k): return np.array([o[k] for o in rows], float)
 def ci(v):  # bootstrap 95% CI of the mean
     rng = np.random.default_rng(0); v = v[np.isfinite(v)]
@@ -54,7 +54,7 @@ def ci(v):  # bootstrap 95% CI of the mean
 # ================================================================ Figure 1: concept and main result
 fig = plt.figure(figsize=(7.2, 10.2))
 gs = fig.add_gridspec(4, 2, width_ratios=[1, 1.35], height_ratios=[0.85, 1, 0.8, 1], hspace=0.55, wspace=0.35)
-gsE = gs[2, :].subgridspec(1, 3, wspace=1.25)
+gsE = gs[2, :].subgridspec(1, 4, wspace=1.7)
 
 # a: schematic
 ax = fig.add_subplot(gs[0, 0]); panel(ax, "a"); ax.set_axis_off(); ax.set_xlim(0, 10); ax.set_ylim(0, 10)
@@ -80,7 +80,7 @@ ax = fig.add_subplot(gs[0, 1]); panel(ax, "b"); ax.set_axis_off()
 steps = [("1", "Hold out a perturbation g (10-fold)."),
          ("2", "Find training perturbations h whose rows resemble g's row\n(correlation over training columns only)."),
          ("3", "Predict g's column as the similarity-weighted mean\nof the 150 most similar training columns."),
-         ("4", "Mask g and every gene within 10 kb (yeast) or 50 kb (human)."),
+         ("4", "Mask g and genes within 10 kb (yeast) or 50 kb (human),\nor g's operon and genes within 1 kb (worm)."),
          ("5", "Remove the top K shared axes (stress, growth) from\nprediction and measurement; score the gene-specific part."),
          ("0", "Control: the same prediction from 150 random perturbations.")]
 for k, (n, t) in enumerate(steps):
@@ -117,8 +117,10 @@ AXLAB = {"yeast": ["growth vs stress (ESR)", "respiration vs cell wall", "mating
          "replogle_K562ess": ["ribosomal proteins", "chaperones, nucleolus", "mitochondrial transcripts",
                               "splicing", "interferon, proteostasis"],
          "replogle_RPE1": ["proliferation vs p53 / stress", "proteotoxic stress vs ribosome", "ribosome vs mitochondria",
-                           "heat shock vs integrated stress", "ER stress (UPR)"]}
-for k, (lab, w) in enumerate((("yeast", "yeast"), ("K562", "replogle_K562ess"), ("RPE1", "replogle_RPE1"))):
+                           "heat shock vs integrated stress", "ER stress (UPR)"],
+         "worm": ["immunity vs proteasome", "translation vs fatty acids", "cuticle vs UPR, mitophagy",
+                  "immunity vs germline", "mitochondria vs ribosome"]}
+for k, (lab, w) in enumerate((("yeast", "yeast"), ("K562", "replogle_K562ess"), ("RPE1", "replogle_RPE1"), ("worm", "worm"))):
     ax = fig.add_subplot(gsE[k])
     if k == 0: panel(ax, "e")
     v = np.array([a_["var"] for a_ in SA[w]["axes"]]) * 100
@@ -135,7 +137,7 @@ Ks = (0, 3, 10); xs = np.arange(3)
 for d, (lab, rows) in enumerate(SETS.items()):
     m = [col(rows, f"pc{K}").mean() for K in Ks]
     lo_hi = np.array([ci(col(rows, f"pc{K}")) for K in Ks])
-    off = (d - 2) * 0.11
+    off = (d - 2.5) * 0.09
     ax.errorbar(xs + off, m, yerr=[np.array(m) - lo_hi[:, 0], lo_hi[:, 1] - np.array(m)], fmt="o-", ms=4,
                 color=C[lab], lw=1.2, capsize=0, elinewidth=1, label=lab, mec="white", mew=0.6)
 rnd = np.concatenate([col(rows, "rand_pc10") for rows in SETS.values()])
@@ -146,27 +148,28 @@ ax.set_xticks(xs, ["none", "3", "10"]); ax.set_xlabel("shared axes removed")
 ax.set_ylabel("mean r per perturbation")
 ax.set_xlim(-0.4, 2.7); ax.set_ylim(-0.03, 0.135)
 ax.legend(loc="upper right", handlelength=1.0, borderaxespad=0.1, fontsize=5.4)
-ax.set_title("Reciprocity, five readouts", loc="left", pad=8)
+ax.set_title("Reciprocity, six readouts", loc="left", pad=8)
 
 # g: per-perturbation distributions after 10 axes
 ax = fig.add_subplot(gs[3, 1]); panel(ax, "g")
 bins = np.linspace(-0.6, 0.8, 57)
-for lab in ("yeast", "K562", "RPE1"):
+for lab in ("yeast", "K562", "RPE1", "worm"):
     v = col(SETS[lab], "pc10"); ax.hist(v, bins, histtype="step", color=C[lab], lw=1.4, density=True, label=lab)
-rv = np.concatenate([col(SETS[l], "rand_pc10") for l in ("yeast", "K562", "RPE1")])
+rv = np.concatenate([col(SETS[l], "rand_pc10") for l in ("yeast", "K562", "RPE1", "worm")])
 ax.hist(rv, bins, color=NULL, alpha=0.35, density=True, label="random predictor", lw=0)
 ax.axvline(0, color=INK, lw=0.6)
 ax.set_xlabel("per-perturbation r after removing 10 shared axes"); ax.set_ylabel("density")
 ax.legend(loc="upper left", handlelength=1.2, fontsize=5.4)
-n_hi = {l: int((col(SETS[l], "pc10") > 0.2).sum()) for l in ("yeast", "K562", "RPE1")}
-r_hi = {l: int((col(SETS[l], "rand_pc10") > 0.2).sum()) for l in ("yeast", "K562", "RPE1")}
+n_hi = {l: int((col(SETS[l], "pc10") > 0.2).sum()) for l in ("yeast", "K562", "RPE1", "worm")}
+r_hi = {l: int((col(SETS[l], "rand_pc10") > 0.2).sum()) for l in ("yeast", "K562", "RPE1", "worm")}
 ax.text(0.98, 0.52, "r > 0.2, real vs random\n" + "\n".join(f"{l}: {n_hi[l]} vs {r_hi[l]}" for l in n_hi),
         transform=ax.transAxes, ha="right", va="top", size=5.6, color=MUTED)
 ax.set_title("A heavy right tail, absent for random predictions", loc="left", pad=8)
 save(fig, "fig1_reciprocity")
 
 # ================================================================ Figure 2: calibration and where it lives
-fig, axs = plt.subplots(1, 3, figsize=(7.2, 2.6), gridspec_kw=dict(wspace=0.62, width_ratios=[1.05, 1, 1]))
+fig, axs = plt.subplots(2, 2, figsize=(7.2, 5.4), gridspec_kw=dict(wspace=0.45, hspace=0.6))
+axs = axs.flat
 ceil = {o["g"]: o for o in J("ceiling_k562.json")}
 kg = [o for o in k562 if o["g"] in ceil]
 ax = axs[0]; panel(ax, "a")
@@ -195,16 +198,29 @@ ax.set_title("Per target (no axes removed)", loc="left", pad=8)
 
 ax = axs[2]; panel(ax, "c")
 for d, (lab, f) in enumerate((("yeast", "enrichment_yeast.json"), ("K562", "enrichment_replogle_K562ess.json"),
-                              ("RPE1", "enrichment_replogle_RPE1.json"))):
+                              ("RPE1", "enrichment_replogle_RPE1.json"), ("worm", "enrichment_worm.json"))):
     e = J(f); ex = np.array([o["coh"] - o["null"] for o in e]); rc = np.array([o["recip"] for o in e])
     q = np.quantile(ex, [1 / 3, 2 / 3]); t = np.digitize(ex, q)
     m = [rc[t == i].mean() for i in range(3)]
-    ax.plot(np.arange(3) + (d - 1) * 0.06, m, "o-", color=C[lab], ms=4, label=lab, mec="white", mew=0.6)
+    ax.plot(np.arange(3) + (d - 1.5) * 0.06, m, "o-", color=C[lab], ms=4, label=lab, mec="white", mew=0.6)
     print(f"  enrichment tertiles {lab}: " + ", ".join(f"{x:.3f}" for x in m))
 ax.axhline(0, color=INK, lw=0.6)
 ax.set_xticks(range(3), ["low", "mid", "high"]); ax.set_xlabel("GO coherence of the gene's module\n(tertile, above its null)")
 ax.set_ylabel("reciprocity r\n(10 axes removed)"); ax.legend(loc="upper left", handlelength=1.2)
 ax.set_title("Strongest in coherent programmes", loc="left", pad=8)
+
+ax = axs[3]; panel(ax, "d")                    # worm: ceiling from the knockdown's own other replicates
+wm = SETS["worm"]; okw = [o for o in wm if np.isfinite(o["rep1_ceil0"])]
+for i, K in enumerate(Ks):
+    c_, r_, n_ = (col(okw, f"rep1_{x}{K}") for x in ("ceil", "recip", "rand"))
+    ax.bar(i - w, c_.mean(), w, color=INK, label="other replicates" if i == 0 else None)
+    ax.bar(i, r_.mean(), w, color=C["worm"], label="reciprocity" if i == 0 else None)
+    ax.bar(i + w, n_.mean(), w, color=NULL, label="random" if i == 0 else None)
+    ax.text(i, c_.mean() + 0.012, f"{(r_.mean() - n_.mean()) / (c_.mean() - n_.mean()):.0%}", ha="center", size=6.4, weight="bold")
+ax.axhline(0, color=INK, lw=0.6)
+ax.set_xticks(range(3), ["none", "3", "10"]); ax.set_xlabel("shared axes removed"); ax.set_ylabel("mean r, one replicate as target")
+ax.legend(loc="upper right", handlelength=1.0); ax.set_ylim(-0.02, 0.5)
+ax.set_title("Worm: share of its own replicates", loc="left", pad=8)
 save(fig, "fig2_calibration_programmes")
 
 # ================================================================ Figure 3: direction
@@ -319,18 +335,22 @@ from matplotlib.colors import to_rgb
 def shade(c, f): c = np.array(to_rgb(c)); return tuple(1 - f * (1 - c))
 MOD = ["linear", "knn", "go", "depmap", "mlp_know", "mlp_all"]
 MLAB = ["linear\n(expr.)", "kNN\n(row)", "GO\nridge", "DepMap/GI\nridge", "MLP\nknowl.", "MLP\n+row"]
-fig, axs = plt.subplots(4, 2, figsize=(7.2, 9.6), gridspec_kw=dict(hspace=0.8, wspace=0.28))
-for r_, (lab, w) in enumerate((("K562", "replogle_K562ess"), ("RPE1", "replogle_RPE1"), ("yeast", "yeast"), ("yeast protein", "yeast_proteome"))):
+fig, axs = plt.subplots(5, 2, figsize=(7.2, 11.8), gridspec_kw=dict(hspace=0.8, wspace=0.28))
+for r_, (lab, w) in enumerate((("K562", "replogle_K562ess"), ("RPE1", "replogle_RPE1"), ("yeast", "yeast"),
+                               ("yeast protein", "yeast_proteome"), ("worm", "worm"))):
     B = J(f"benchmark_{w}.json")
     for c_, K in enumerate((0, 10)):
-        ax = axs[r_, c_]; panel(ax, "abcdefgh"[2 * r_ + c_])
+        ax = axs[r_, c_]; panel(ax, "abcdefghij"[2 * r_ + c_])
         for i, m in enumerate(MOD):
             for t in range(3):
                 v = np.array([o[f"{m}_r{K}"] for o in B if o["coh_tertile"] == t], float); v = v[np.isfinite(v)]
+                if not len(v): continue                  # worm: no genome-wide co-essentiality or GI map
                 lo, hi = ci(v)
                 ax.bar(i + (t - 1) * 0.27, v.mean(), 0.25, color=shade(C[lab], (0.35, 0.65, 1.0)[t]), lw=0,
                        label=["low GO coherence", "mid", "high"][t] if i == 0 else None)
                 ax.plot([i + (t - 1) * 0.27] * 2, [lo, hi], color=INK, lw=0.6)
+        if lab == "worm":
+            ax.text(3, 0.015, "none for\nthe worm", ha="center", va="bottom", size=5.6, color=MUTED)
         if lab == "K562":
             cl = {o["g"]: o for o in J("ceiling_k562.json")}
             rep = np.mean([cl[o["g"]][f"ceil_p{K}"] for o in B if o["g"] in cl])
@@ -339,15 +359,16 @@ for r_, (lab, w) in enumerate((("K562", "replogle_K562ess"), ("RPE1", "replogle_
         if (R / f"benchmark_{w}_shuffled.json").exists():
             S = J(f"benchmark_{w}_shuffled.json")
             for i, m in enumerate(MOD[2:], start=2):
+                if not np.isfinite([o[f"{m}_r{K}"] for o in S]).any(): continue
                 ax.scatter(i + 0.38, np.nanmean([o[f"{m}_r{K}"] for o in S]), marker="D", s=9, color=NULL, zorder=3,
                            label="features shuffled" if i == 2 else None)
         ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(6), MLAB, size=6.0)
         ax.set_ylabel("mean r, held-out perturbation"); ax.grid(axis="x", visible=False)
         ax.set_title(f"{lab}, {'all genes' if K == 0 else '10 shared axes removed'}", pad=8)
-        if r_ == 3 and c_ == 0:
+        if r_ == 4 and c_ == 0:
             h = [Rectangle((0, 0), 1, 1, color=shade(MUTED, f), lw=0) for f in (0.35, 0.65, 1.0)]
             h.append(plt.Line2D([], [], marker="D", ms=3.5, color=NULL, lw=0))
-            fig.legend(h, ["low GO coherence", "mid", "high", "knowledge features shuffled across targets (K562, yeast)"],
+            fig.legend(h, ["low GO coherence", "mid", "high", "knowledge features shuffled across targets (K562, yeast, worm)"],
                        loc="lower center", bbox_to_anchor=(0.5, 0.035), handlelength=1, ncol=4)
 yl = (min(a.get_ylim()[0] for a in axs.flat), max(a.get_ylim()[1] for a in axs.flat))
 for a in axs.flat: a.set_ylim(*yl)          # one y scale for all eight panels

@@ -41,6 +41,19 @@ if which == "yeast":
             ann[sgd2orf[f[1]]].add(f[4])
     WIN, label = 10000, (lambda g: name.get(g, g))
     recip = {name.get(o["g"], o["g"]): o["pc10"] for o in json.load(open(HERE / "results/yeast_deleteome.json"))}
+elif which == "worm":
+    g0 = {"__file__": str(HERE / "complexes.py"), "__name__": "loader"}
+    exec(open(HERE / "complexes.py").read().split("def complexes(")[0], g0)
+    X, genes, perts, nearj = g0["load"]("worm")
+    NEARW = {p: nearj(j) for j, p in enumerate(perts)}
+    for line in open(HERE / "data/raw/worm/met/c_elegans.PRJNA13758.WS289.gene_association.wb"):
+        if line.startswith("!"):
+            continue
+        f = line.split("\t")
+        if len(f) > 6 and f[6] != "IEP" and "NOT" not in f[3]:
+            ann[f[2]].add(f[4])
+    pos, WIN, label = {}, 0, (lambda g: g)
+    recip = {o["g"]: o["pc10"] for o in json.load(open(HERE / "results/worm_wps.json"))}
 else:
     d = np.load(ROOT / f"data/processed/{which}.npz", allow_pickle=True)
     X = np.nan_to_num(d["Y"].astype(float)).T
@@ -79,6 +92,10 @@ def near(g):
         c, a, b = pos[g]
         s |= {i for x, y, i in bychr.get(c, []) if y > a - WIN and x < b + WIN}
     return np.array(sorted(s), int)
+
+
+if which == "worm":
+    near = lambda g: NEARW[g]                     # target, operon partners, genes within 1 kb
 
 
 def coherence(g, idx):

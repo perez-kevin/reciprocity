@@ -1,0 +1,13 @@
+worm WPS: 629 knockdowns with a measured target
+   0 axes: reciprocity +0.087 (frac>0 0.57); random -0.009; r>0.2: 182 vs random 105
+   3 axes: reciprocity +0.073 (frac>0 0.61); random -0.005; r>0.2: 146 vs random 51
+  10 axes: reciprocity +0.044 (frac>0 0.63); random +0.011; r>0.2: 66 vs random 26
+  replicate ceiling, single-replicate target (629 knockdowns with >= 2 replicates):
+     0 axes: other replicates +0.406; reciprocity +0.082; random +0.009; share 18%
+     3 axes: other replicates +0.332; reciprocity +0.065; random +0.005; share 19%
+    10 axes: other replicates +0.236; reciprocity +0.039; random +0.014; share 11%
+  knockdowns with >= 50 genes |z| > 2: 608
+     0 axes: other replicates +0.415; reciprocity +0.085; random +0.012; share 18%
+     3 axes: other replicates +0.340; reciprocity +0.065; random +0.006; share 18%
+    10 axes: other replicates +0.240; reciprocity +0.037; random +0.013; share 11%
+top 30 (10 axes): ZK809.3(0.40), nduf-5(0.39), C33A12.1(0.38), sams-3(0.37), Y51H1A.3(0.36), F31D4.9(0.36), dao-3(0.35), nuo-2(0.35), lpd-5(0.34), enol-1(0.34), Y71H2AM.4(0.33), nuo-6(0.33), pdi-1(0.33), tald-1(0.33), aap-1(0.32), Y63D3A.7(0.31), C18E9.4(0.30), rpb-11(0.30), algn-11(0.29), T20H4.5(0.29), cyc-1(0.29), daf-41(0.29), C06A6.4(0.29), asp-1(0.29), Y56A3A.19(0.28), rpb-6(0.28), pri-2(0.28), sams-4(0.27), bre-4(0.27), T04A8.7(0.27)

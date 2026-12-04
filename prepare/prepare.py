@@ -6,6 +6,7 @@
   costanzo2016_nxn.npz   yeast NxN genetic interactions at 30 C (Costanzo et al. 2016), one value per pair
   replogle_{K562ess,RPE1,K562}.npz   Replogle et al. 2022 pseudobulk CRISPRi screens, shared readout genes
   depmap.npz             64-d SVD embedding of DepMap 24Q4 Chronos gene effects
+  worm/met/*, worm/ws283_genes_operons.gff3   inputs of worm_prepare.py (Worm Perturb-Seq), extracted
 """
 import zipfile
 from pathlib import Path
@@ -160,6 +161,23 @@ def depmap(n=64):
     print("depmap:", ge.shape[1], "genes")
 
 
+# ---------------------------------------------------------------- Worm Perturb-Seq inputs
+def worm():
+    import gzip
+    W = RAW / "worm"; (W / "met").mkdir(exist_ok=True)
+    z = zipfile.ZipFile(W / "MetabolicLibrary.zip")
+    for m in ("1_QC_dataCleaning/outputs/readCounts_full_dataset.csv", "input_data/otherTbls/WBIDtbl.txt",
+              "input_data/otherTbls/WB_GO_FULL/c_elegans.PRJNA13758.WS289.gene_association.wb"):
+        with z.open("MetabolicLibrary_no_bulk/" + m) as src, open(W / "met" / m.split("/")[-1], "wb") as dst:
+            while b := src.read(1 << 20): dst.write(b)
+    with gzip.open(W / "c_elegans.WS283.annotations.gff3.gz", "rt") as f, open(W / "ws283_genes_operons.gff3", "w") as out:
+        for line in f:
+            t = line.split("\t")
+            if len(t) > 8 and ((t[1] == "WormBase" and t[2] == "gene") or (t[1] == "operon" and t[2] == "operon")):
+                out.write(line)
+    print("worm inputs extracted")
+
+
 if __name__ == "__main__":
     PROCESSED.mkdir(parents=True, exist_ok=True)
-    kemmeren(); costanzo(); replogle(); depmap()
+    kemmeren(); costanzo(); replogle(); depmap(); worm()

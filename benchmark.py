@@ -33,7 +33,16 @@ torch.manual_seed(0)
 torch.set_num_threads(4)
 
 YEAST = which.startswith("yeast")
-if not YEAST:
+WORM = which == "worm"
+if WORM:                                                       # Worm Perturb-Seq; mask = target, operon, 1 kb
+    g0 = {"__file__": str(HERE / "complexes.py"), "__name__": "loader"}
+    exec(open(HERE / "complexes.py").read().split("def complexes(")[0], g0)
+    X, genes, pe, nearj = g0["load"]("worm")
+    Y = np.nan_to_num(np.asarray(X, float)); genes, pe = list(genes), list(pe)
+    NEAR = [nearj(j) for j in range(len(pe))]
+    row = {g: i for i, g in enumerate(genes)}
+    sym = list(pe)
+elif not YEAST:
     d = np.load(ROOT / f"data/processed/{which}.npz", allow_pickle=True)
     Y = np.nan_to_num(d["Y"].astype(float)).T                 # genes x perturbations
     genes, pe, sym = list(d["genes"]), list(d["pert_ensg"]), list(d["perts"])
@@ -69,8 +78,9 @@ folds = np.array_split(rng.permutation(cols), 10)            # identical to the 
 syn2cur = {}
 GOA = {}
 EXCL = {"IEP", "HTP", "HDA", "HMP", "HGI", "HEP"}
-GAF = ROOT / "data/raw/go/gene_association.sgd.gaf.gz" if YEAST else HERE / "data/raw/goa_human.gaf.gz"
-for line in gzip.open(GAF, "rt"):
+GAF = (ROOT / "data/raw/go/gene_association.sgd.gaf.gz" if YEAST else
+       HERE / "data/raw/worm/met/c_elegans.PRJNA13758.WS289.gene_association.wb" if WORM else HERE / "data/raw/goa_human.gaf.gz")
+for line in (gzip.open(GAF, "rt") if GAF.suffix == ".gz" else open(GAF)):
     if line.startswith("!"): continue
     c = line.rstrip("\n").split("\t")
     if len(c) < 11: continue
@@ -97,7 +107,9 @@ GOE = TruncatedSVD(64, random_state=0).fit_transform(A)
 goi = {g: i for i, g in enumerate(genes_go)}
 F_go = np.array([GOE[goi[s]] if s in goi else np.zeros(64) for s in cur_sym])
 has_go = np.array([s in goi for s in cur_sym])
-if not YEAST:
+if WORM:                                                       # no genome-wide co-essentiality or GI map: GO only
+    dmg, dme, keys2 = [], np.zeros((0, 64)), cur_sym
+elif not YEAST:
     dm = np.load(ROOT / "data/processed/depmap.npz", allow_pickle=True)
     dmg, dme = list(dm["genes"]), dm["emb"]
     keys2 = cur_sym
@@ -216,7 +228,7 @@ for fi, f in enumerate(folds):
 
 # ---------------- summaries ----------------
 coh = {}
-ef = HERE / f"results/enrichment_{'yeast' if YEAST else which}.json"
+ef = HERE / f"results/enrichment_{'yeast' if YEAST else which}.json"   # worm: enrichment_worm.json
 if ef.exists():
     for e in json.load(open(ef)): coh[e["g"]] = e["coh"] - e["null"]
 mem = np.array([o["member"] for o in out]); qm = np.quantile(mem, [1 / 3, 2 / 3])

@@ -7,14 +7,17 @@ P="python3 -I"
 $P yeast_deleteome.py
 for w in replogle_K562ess replogle_RPE1; do $P human_perturbseq.py $w; done
 $P yeast_proteome.py
+$P worm_prepare.py
+$P worm_wps.py
 $P ceiling_k562.py
 for w in yeast replogle_K562ess replogle_RPE1; do $P direction.py $w; $P enrichment.py $w; done
+$P enrichment.py worm
 for w in replogle_K562ess replogle_RPE1; do $P composition.py $w; done
 $P example.py
 $P complexes.py
 $P pairs.py
 $P shared_axes.py
 $P leak_check.py
-for w in replogle_K562ess replogle_RPE1 yeast yeast_proteome; do $P benchmark.py $w; done
-for w in replogle_K562ess yeast; do $P benchmark.py $w shuffled; done
+for w in replogle_K562ess replogle_RPE1 yeast yeast_proteome worm; do $P benchmark.py $w; done
+for w in replogle_K562ess yeast worm; do $P benchmark.py $w shuffled; done
 $P make_figures.py

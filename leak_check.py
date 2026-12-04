@@ -18,7 +18,7 @@ sys.argv = sys.argv[:1]
 g0 = {"__file__": str(HERE / "complexes.py"), "__name__": "loader"}
 exec(open(HERE / "complexes.py").read().split("def complexes(")[0], g0)
 summary = {}
-for which in ["yeast", "replogle_K562ess", "replogle_RPE1", "yeast protein"]:
+for which in ["yeast", "replogle_K562ess", "replogle_RPE1", "yeast protein", "worm"]:
     X, genes, perts, near = g0["load"](which)
     Y = np.nan_to_num(np.asarray(X, float))
     row = {g: i for i, g in enumerate(genes)}

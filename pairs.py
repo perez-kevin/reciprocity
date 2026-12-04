@@ -23,10 +23,11 @@ exec(open(HERE / "complexes.py").read().split("def complexes(")[0])   # reuse lo
 
 def go_sets(species, ids):
     """gene id -> set of specific GO terms (5-200 genes among ids), IEP excluded"""
-    f = ROOT / "data/raw/go/gene_association.sgd.gaf.gz" if species == "yeast" else HERE / "data/raw/goa_human.gaf.gz"
+    f = {"yeast": ROOT / "data/raw/go/gene_association.sgd.gaf.gz",
+         "worm": HERE / "data/raw/worm/met/c_elegans.PRJNA13758.WS289.gene_association.wb"}.get(species, HERE / "data/raw/goa_human.gaf.gz")
     ann = {}
     syn = {}
-    for line in gzip.open(f, "rt"):
+    for line in (gzip.open(f, "rt") if f.suffix == ".gz" else open(f)):
         if line.startswith("!"): continue
         c = line.rstrip("\n").split("\t")
         if len(c) < 11 or c[6] == "IEP" or "NOT" in c[3]: continue
@@ -45,7 +46,7 @@ def go_sets(species, ids):
 
 def run(which):
     X, genes, perts, near = load(which)
-    species = "yeast" if which.startswith("yeast") else "human"
+    species = "yeast" if which.startswith("yeast") else ("worm" if which == "worm" else "human")
     row = {g: i for i, g in enumerate(genes)}
     P = [j for j, p in enumerate(perts) if p in row]
     seen = set(); P = [j for j in P if not (perts[j] in seen or seen.add(perts[j]))]
@@ -91,5 +92,5 @@ def run(which):
     json.dump(out, open(HERE / f"results/pairs_{tag}.json", "w"))
 
 
-for w in ["yeast", "replogle_K562ess", "replogle_RPE1", "yeast protein"]:
+for w in ["yeast", "replogle_K562ess", "replogle_RPE1", "yeast protein", "worm"]:
     run(w)

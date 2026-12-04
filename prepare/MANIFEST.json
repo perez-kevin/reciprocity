@@ -134,5 +134,21 @@
   "bytes": 935090,
   "source": "EBI Complex Portal, S. cerevisiae S288C curated complexes",
   "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "worm/MetabolicLibrary.zip",
+  "url": "https://zenodo.org/api/records/15223779/files/MetabolicLibrary.zip/content",
+  "sha256": "11f1f3e547898ef188c3500406b6b341c66a4458ed93683944ce1c2ec5e23d4c",
+  "bytes": 1397280529,
+  "source": "Worm Perturb-Seq metabolic library (Zhang et al. 2025), Zenodo 10.5281/zenodo.15223779",
+  "downloaded": "2026-12-04"
+ },
+ {
+  "dest": "worm/c_elegans.WS283.annotations.gff3.gz",
+  "url": "https://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS283/species/c_elegans/PRJNA13758/c_elegans.PRJNA13758.WS283.annotations.gff3.gz",
+  "sha256": "ce7d9a17c63843ad12197b84c6e1096831280a6181de106682da3d6d9fa7281b",
+  "bytes": 761555114,
+  "source": "WormBase WS283 gene and operon annotations",
+  "downloaded": "2026-12-04"
  }
 ]

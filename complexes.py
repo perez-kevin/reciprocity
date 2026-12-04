@@ -31,6 +31,11 @@ def load(which):
         exec(open(F).read().split("# ---- Kemmeren")[0], g0)
         X, genes, perts, NEAR = g0["M"], g0["PROT"], g0["MU"], g0["NEAR"]
         return X, genes, perts, lambda j: NEAR[perts[j]]
+    if which == "worm":                      # Worm Perturb-Seq (worm_prepare.py): mask = target, operon, 1 kb
+        d = np.load(HERE / "data/processed/worm_wps.npz", allow_pickle=False)
+        NW = np.split(d["near_flat"], np.cumsum(d["near_len"])[:-1])
+        return (np.nan_to_num(d["Y"].astype(float)).T, list(d["gene_symbols"]), list(d["perts"]),
+                lambda j: np.asarray(NW[j], int))
     if which == "yeast":
         d = np.load(ROOT / "data/processed/kemmeren2014.npz", allow_pickle=True)
         X, genes, perts = d["M"].astype(float), list(d["transcripts"]), list(d["mutants"])
@@ -65,9 +70,10 @@ def load(which):
 def go_terms(species):
     """gene key -> set of specific GO terms (5-200 annotated genes; IEP and NOT excluded); also the set of
     official symbols (human) used to keep subunit synonyms from capturing other genes"""
-    f = ROOT / "data/raw/go/gene_association.sgd.gaf.gz" if species == "yeast" else HERE / "data/raw/goa_human.gaf.gz"
+    f = {"yeast": ROOT / "data/raw/go/gene_association.sgd.gaf.gz",
+         "worm": HERE / "data/raw/worm/met/c_elegans.PRJNA13758.WS289.gene_association.wb"}.get(species, HERE / "data/raw/goa_human.gaf.gz")
     ann, keys, official = {}, {}, set()
-    for line in gzip.open(f, "rt"):
+    for line in (gzip.open(f, "rt") if f.suffix == ".gz" else open(f)):
         if line.startswith("!"): continue
         c = line.rstrip("\n").split("\t")
         if len(c) < 11: continue

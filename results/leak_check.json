@@ -114,5 +114,34 @@
    "n_r_gt_0p2_orig": 23,
    "n_r_gt_0p2_masked": 23
   }
+ },
+ "worm": {
+  "n": 629,
+  "n_with_neighbour_columns": 103,
+  "median_cols_dropped_if_any": 1.0,
+  "K0": {
+   "orig": 0.08705822153356843,
+   "masked": 0.08724568639927258,
+   "orig_affected": 0.07506283661864203,
+   "masked_affected": 0.07620764633250517,
+   "n_r_gt_0p2_orig": 182,
+   "n_r_gt_0p2_masked": 183
+  },
+  "K3": {
+   "orig": 0.07263228252347359,
+   "masked": 0.0728123444752856,
+   "orig_affected": 0.06585150478869768,
+   "masked_affected": 0.06695110641675364,
+   "n_r_gt_0p2_orig": 146,
+   "n_r_gt_0p2_masked": 146
+  },
+  "K10": {
+   "orig": 0.04363654595497903,
+   "masked": 0.04366928966922783,
+   "orig_affected": 0.035272432027129486,
+   "masked_affected": 0.03547239121414399,
+   "n_r_gt_0p2_orig": 66,
+   "n_r_gt_0p2_masked": 67
+  }
  }
 }

@@ -41,7 +41,7 @@ def enrich(genes_sel, universe, ann):
     res = [(hypergeom.sf(k - 1, len(U), cnt[t], len(sel)), t, k, cnt[t]) for t, k in hit.items() if 10 <= cnt[t] <= 500 and k >= 4]
     return [dict(term=t, name=GONAME.get(t, t), k=k, n=n, p=float(pv)) for pv, t, k, n in sorted(res)[:4]]
 out = {}
-for which in ["yeast", "replogle_K562ess", "replogle_RPE1"]:
+for which in ["yeast", "replogle_K562ess", "replogle_RPE1", "worm"]:
     X, genes, perts, near = g0["load"](which)
     X = np.nan_to_num(np.asarray(X, float))
     R = X - X.mean(1, keepdims=True)
@@ -57,7 +57,7 @@ for which in ["yeast", "replogle_K562ess", "replogle_RPE1"]:
         Rk = R - U[:, :K] @ (U[:, :K].T @ R) if K else R
         Z = (Rk - Rk.mean(0)) / (Rk.std(0) + 1e-9)
         pair[K] = (Z[:, a] * Z[:, b]).mean(0).round(4).tolist()
-    terms, _ = g0["go_terms"]("yeast" if which == "yeast" else "human")
+    terms, _ = g0["go_terms"]({"yeast": "yeast", "worm": "worm"}.get(which, "human"))
     axes = []
     for k in range(10):
         u = U[:, k] * np.sign(np.median(Vt[k]))
