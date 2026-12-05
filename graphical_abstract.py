@@ -54,8 +54,8 @@ W.text(1.5, 7.4, "+ drug screens (LINCS L1000, sci-Plex) as a contrast", size=7.
 chevron(29.3, 34.3, 25)
 
 # ------------------------------------------------------------ 2. the test (Fig. 1a)
-head(36, 47, "Each gene appears twice")
-x0, y0, s = 38.0, 18.0, 2.45
+W.text(49.5, 47, "Each gene appears twice", size=10.5, weight="bold", va="top", ha="center")
+x0, y0, s = 37.4, 19.6, 2.45
 rng = np.random.default_rng(3); H = rng.normal(0, 1, (8, 8))
 for i in range(8):
     for j in range(8):
@@ -75,10 +75,10 @@ W.add_patch(FancyArrowPatch((x0 + 8 * s + 1.0, y0 + gi * s - 1.3), (x0 + gi * s 
 W.text(x0 + 8 * s + 2.6, y0 + 4.0, "predicts?", size=9, weight="bold")
 CTRL = ["perturbed locus masked", "shared stress / growth axes removed",
         "against a random predictor", "against an independent replicate"]
-card(36, 2.0, 28, 12.6, fc="#f4f6f7", ec="none")
-W.text(37.2, 13.4, "Each gene held out (10-fold) and predicted\nfrom the 150 perturbations with similar rows:", size=7.2, va="top")
+card(35.5, 2.0, 28, 12.6, fc="#f4f6f7", ec="none")
+W.text(36.9, 13.4, "Each gene held out (10-fold) and predicted\nfrom the 150 perturbations with similar rows:", size=7.2, va="top")
 for k, t in enumerate(CTRL):
-    W.text(37.6, 9.0 - k * 1.75, "✓ " + t, size=6.9, va="top", color=INK)
+    W.text(37.3, 9.0 - k * 1.75, "✓ " + t, size=6.9, va="top", color=INK)
 chevron(64.8, 68.8, 25)
 
 # ------------------------------------------------------------ 3. what it shows (sketches)
@@ -100,7 +100,7 @@ def inset(x, y, l=0.16, b=0.33, w=0.78, h=0.44):
 
 
 # (i) size: share of a replicate screen, K562
-x, y = PX[0], PY[0]; sub(x, y, "Modest: 20–38% of a replicate")
+x, y = PX[0], PY[0]; sub(x, y, "20–38% of a replicate")
 a = inset(x, y, l=0.25, w=0.62)
 lab = ["replicate\nscreen", "reciprocity", "random"]
 for k, (axes, vals) in enumerate(((0, [100, 38, 0]), (10, [100, 20, 0]))):
