@@ -63,6 +63,9 @@ def summarize(lab, recs, keys):
 
 for cell in ("MCF7", "PC3", "VCAP", "A549", "HA1E", "HCC515", "A375", "HT29"):
     m_cp = (ptype == "trt_cp") & (cells == cell); m_sh = (ptype == "trt_sh.cgs") & (cells == cell)
+    # knockdowns of landmark genes only: they were profiled as their own batch, and mixing them with other
+    # knockdowns makes any landmark knockdown resemble any other (see lincs_kd.py)
+    m_sh = m_sh & np.isin(names, list(row))
     C = Yall[m_cp].T; S = Yall[m_sh].T                                  # genes x columns
     cn = [n.lower() for n in names[m_cp]]; sn = list(names[m_sh])
     act = (np.abs(C) > 2).sum(0)                                          # compound activity: genes |z| > 2
@@ -77,7 +80,9 @@ for cell in ("MCF7", "PC3", "VCAP", "A549", "HA1E", "HCC515", "A375", "HT29"):
         trg = [c for c, j in enumerate(tr) if sn[j] in row]; Ztr = Zr[[row[sn[tr[c]]] for c in trg]]; Ur = axes(Rr)
         for j in f:
             keep = np.ones(len(sym), bool); keep[row[sn[j]]] = False
-            s = Ztr @ Zr[row[sn[j]]]; idx = np.argsort(-s)[:150]; w = np.clip(s[idx], 0, None) + 1e-3
+            s = Ztr @ Zr[row[sn[j]]]
+            s[np.array([sn[tr[c]] == sn[j] for c in trg])] = -np.inf          # the same gene at another time point
+            idx = np.argsort(-s)[:150]; w = np.clip(s[idx], 0, None) + 1e-3
             p = (Rr[:, trg][:, idx] * w).sum(1) / w.sum(); pr = Rr[:, rng.choice(len(tr), 150, replace=False)].mean(1)
             y = S[:, j] - mean; o = {}
             for K in KS:
