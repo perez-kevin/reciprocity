@@ -32,3 +32,4 @@ fi
 # LINCS shRNA knockdowns (supplementary note): need prepare/prepare_lincs_kd.py
 [ -f data/processed/lincs_kd.npz ] && $P lincs_kd.py
 $P make_figures.py
+$P graphical_abstract.py
