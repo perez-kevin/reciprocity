@@ -4,19 +4,38 @@ replogle_K562ess, metric r0 (mean per perturbation; mean baseline = 0)
   model      all     | programme membership: low   mid   high | GO coherence: low   mid   high
   linear    +0.128  | +0.098 +0.087 +0.199 | +0.047 +0.101 +0.239
   knn       +0.113  | +0.069 +0.081 +0.190 | +0.013 +0.079 +0.254
-  go        -0.011  | -0.017 -0.007 -0.010 | -0.033 -0.018 +0.011
-  depmap    -0.022  | -0.012 -0.031 -0.022 | -0.025 -0.018 -0.019
-  mlp_know  -0.015  | -0.031 -0.029 +0.015 | -0.045 -0.022 +0.021
-  mlp_all   +0.052  | +0.000 +0.014 +0.142 | -0.027 +0.017 +0.172
+  go        +0.288  | +0.240 +0.263 +0.360 | +0.212 +0.266 +0.388
+  depmap    +0.221  | +0.175 +0.194 +0.294 | +0.176 +0.198 +0.294
+  mlp_know  +0.314  | +0.260 +0.288 +0.395 | +0.253 +0.285 +0.406
+  mlp_all   +0.300  | +0.243 +0.277 +0.379 | +0.234 +0.270 +0.396
 
 replogle_K562ess, metric r10 (mean per perturbation; mean baseline = 0)
   model      all     | programme membership: low   mid   high | GO coherence: low   mid   high
   linear    +0.001  | +0.000 +0.001 +0.001 | +0.000 +0.001 +0.001
   knn       +0.036  | +0.020 +0.031 +0.057 | +0.005 +0.023 +0.083
-  go        +0.002  | +0.007 +0.001 -0.001 | -0.002 +0.005 +0.003
-  depmap    +0.001  | +0.001 -0.003 +0.006 | +0.001 -0.002 +0.005
-  mlp_know  +0.001  | -0.001 -0.002 +0.004 | -0.003 +0.000 +0.004
-  mlp_all   +0.018  | +0.007 +0.015 +0.032 | +0.005 +0.009 +0.042
+  go        +0.116  | +0.102 +0.112 +0.135 | +0.082 +0.110 +0.163
+  depmap    +0.063  | +0.061 +0.063 +0.067 | +0.057 +0.066 +0.071
+  mlp_know  +0.120  | +0.106 +0.112 +0.142 | +0.090 +0.113 +0.162
+  mlp_all   +0.113  | +0.099 +0.108 +0.133 | +0.082 +0.108 +0.155
+
+replogle_K562ess, metric top10 (mean per perturbation; mean baseline = 0)
+  model      all     | programme membership: low   mid   high | GO coherence: low   mid   high
+  linear    +0.050  | +0.039 +0.041 +0.069 | +0.022 +0.038 +0.086
+  knn       +0.070  | +0.047 +0.058 +0.105 | +0.009 +0.051 +0.157
+  go        +0.209  | +0.184 +0.202 +0.241 | +0.156 +0.200 +0.282
+  depmap    +0.133  | +0.128 +0.131 +0.139 | +0.125 +0.141 +0.139
+  mlp_know  +0.223  | +0.198 +0.209 +0.261 | +0.178 +0.215 +0.284
+  mlp_all   +0.212  | +0.187 +0.204 +0.245 | +0.163 +0.210 +0.273
+
+K562 replicate-scaled, 0 axes (n=1791): replicate 0.318; linear 40%, knn 36%, go 91%, depmap 70%, mlp_know 99%, mlp_all 94%
+   membership tertile 0: replicate 0.299; linear 33%, knn 23%, go 80%, depmap 59%, mlp_know 87%, mlp_all 81%
+   membership tertile 1: replicate 0.287; linear 30%, knn 28%, go 92%, depmap 68%, mlp_know 101%, mlp_all 97%
+   membership tertile 2: replicate 0.367; linear 54%, knn 52%, go 98%, depmap 80%, mlp_know 108%, mlp_all 103%
+
+K562 replicate-scaled, 10 axes (n=1791): replicate 0.174; linear 0%, knn 21%, go 67%, depmap 37%, mlp_know 69%, mlp_all 65%
+   membership tertile 0: replicate 0.189; linear 0%, knn 10%, go 54%, depmap 32%, mlp_know 56%, mlp_all 52%
+   membership tertile 1: replicate 0.172; linear 1%, knn 18%, go 65%, depmap 37%, mlp_know 66%, mlp_all 63%
+   membership tertile 2: replicate 0.162; linear 0%, knn 35%, go 84%, depmap 41%, mlp_know 88%, mlp_all 82%
 
 replogle_RPE1: 2065 targets; GO features for 100%, DepMap for 97%
 
