@@ -48,9 +48,8 @@ DATA = [("yeast", "Yeast deletions: transcripts", "1,464 strains × 6,112 genes 
 for k, (key, t, s) in enumerate(DATA):
     y = 37.8 - k * 7.0
     card(1.5, y, 27, 6.2)
-    W.add_patch(Rectangle((1.5, y + 0.6), 1.0, 5.0, color=C[key], lw=0))
-    W.text(4, y + 4.2, t, size=8.2, weight="bold", va="center", style="italic" if key == "worm" else "normal")
-    W.text(4, y + 1.9, s, size=7.2, va="center", color=MUTED)
+    W.text(3, y + 4.2, t, size=8.2, weight="bold", va="center", style="italic" if key == "worm" else "normal")
+    W.text(3, y + 1.9, s, size=7.2, va="center", color=MUTED)
 W.text(1.5, 7.4, "+ drug screens (LINCS L1000, sci-Plex) as a contrast", size=7.2, color=MUTED, va="center")
 chevron(29.3, 34.3, 25)
 
