@@ -5,7 +5,7 @@ Pearson r unless stated; "10 axes" = ten shared axes removed, as in the paper.
 
 ## Q1. Is reciprocity confined to strong perturbations? (`q1_effect_size.py`) — No.
 
-Perturbations binned into fifths by genes changed beyond noise (Fig. S3 rules), and for CRISPRi by knockdown
+Perturbations binned into fifths by genes changed beyond noise (Fig. S1c rules), and for CRISPRi by knockdown
 strength (Replogle fold_expr).
 
 | | weakest fifth, 10 axes | strongest fifth, 10 axes | random | Spearman(size, recip − random) |

@@ -296,7 +296,7 @@ for k, (ds, f, title) in enumerate(CXF):
 fig.text(0.01, 0.548, "Curated complexes (independent, FDR < 5%): does the rest of the complex move when one member is perturbed?", size=8.0, weight="bold")
 save(fig, "fig3_direction")
 
-# ================================================================ Figure S2: controls
+# ================================================================ Figure S3: controls
 fig, axs = plt.subplots(1, 3, figsize=(7.2, 2.6), gridspec_kw=dict(wspace=0.6, width_ratios=[0.9, 1.1, 1.1]))
 ax = axs[0]; panel(ax, "a")
 for i, (lab, f) in enumerate((("K562", "composition_replogle_K562ess.json"), ("RPE1", "composition_replogle_RPE1.json"))):
@@ -332,7 +332,7 @@ ax.text(2.4, -0.006, "random", size=5.8, color=MUTED, ha="center")
 ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(3), ["none", "3", "10"]); ax.set_xlabel("shared axes removed")
 ax.set_ylabel("mean r"); ax.legend(loc="upper right", handlelength=1); ax.set_ylim(-0.01, 0.07); ax.set_xlim(-0.4, 2.6)
 ax.set_title("Yeast proteomes", loc="left", pad=8)
-save(fig, "figS2_controls")
+save(fig, "figS3_controls")
 
 # ================================================================ Figure 4: benchmark stratification
 from matplotlib.colors import to_rgb
@@ -378,10 +378,11 @@ yl = (min(a.get_ylim()[0] for a in axs.flat), max(a.get_ylim()[1] for a in axs.f
 for a in axs.flat: a.set_ylim(*yl)          # one y scale for all eight panels
 save(fig, "fig4_benchmark")
 
-# ================================================================ Figure S3: QC, each perturbation's effect on its own target
+# ================================================================ Figure S1: QC, effect on own target and size of each perturbation's effect
 QC = J("qc_own_effect.json")
-fig = plt.figure(figsize=(7.2, 3.2))
-gq = fig.add_gridspec(1, 2, width_ratios=[1.45, 1], wspace=0.35)
+fig = plt.figure(figsize=(7.2, 6.2))
+go = fig.add_gridspec(2, 1, height_ratios=[1, 1.05], hspace=0.5)
+gq = go[0].subgridspec(1, 2, width_ratios=[1.45, 1], wspace=0.35)
 ax = fig.add_subplot(gq[0, 0]); panel(ax, "a")
 order = ["yeast", "K562", "RPE1", "worm"]
 for i, lab in enumerate(order):
@@ -403,11 +404,8 @@ for lab in ("K562", "RPE1"):
 ax.axvline(1, color=INK, lw=0.6); ax.set_xlabel("target expression remaining\n(fraction of control)")
 ax.set_ylabel("knockdowns"); ax.legend(loc="upper right", handlelength=1.2)
 ax.set_title("CRISPRi knockdown (Replogle et al.)", loc="left", pad=8)
-save(fig, "figS3_own_target_qc")
-
-# ================================================================ Figure S4: size of each perturbation's effect
 ES = J("effect_size.json")
-fig, ax = plt.subplots(figsize=(7.2, 3.4))
+ax = fig.add_subplot(go[1]); panel(ax, "c")
 order = ["yeast", "yeast protein", "K562", "RPE1", "worm"]
 for i, lab in enumerate(order):
     o = ES[lab]; v = np.array(o["n"], float) + 1
@@ -429,9 +427,9 @@ ax.set_xticks(range(5), [f"{l}\n{RULE[l]}" for l in order])
 ax.grid(axis="x", visible=False); ax.set_xlim(-0.6, 4.6)
 ax.set_ylabel("genes changed per perturbation (+1)")
 ax.set_title("How much each perturbation changes (grey: control profiles scored the same way)", loc="left", pad=8)
-save(fig, "figS4_effect_size")
+save(fig, "figS1_qc")
 
-# ================================================================ Figure S1: limits and extensions (explore/)
+# ================================================================ Figure S2: limits and extensions (explore/)
 fig = plt.figure(figsize=(7.2, 6.0))
 gx = fig.add_gridspec(2, 3, hspace=0.6, wspace=0.75)
 Q1 = J("explore_q1.json")
@@ -493,4 +491,4 @@ ax.plot([-6, 6], [-6, 6], ls="--", color=MUTED, lw=0.7); ax.set_xlim(-6, 6); ax.
 ax.set_xlabel("module shift, K562"); ax.set_ylabel("module shift, RPE1")
 cb = fig.colorbar(sc, ax=ax, fraction=0.05, pad=0.03); cb.set_label("p53 targets, RPE1", size=6); cb.ax.tick_params(labelsize=5.5)
 ax.set_title("K562 vs RPE1", loc="left", pad=8)
-save(fig, "figS1_followups")
+save(fig, "figS2_followups")
