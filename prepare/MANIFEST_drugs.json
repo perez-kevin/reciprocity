@@ -95,5 +95,14 @@
   "source": "Mitchell et al. 2023 Nat Biotechnol 41:845, supplementary tables (MOESM3: 9,960 proteins x 875 compounds log2FC vs DMSO, HCT116; MOESM4: compound targets); downloaded manually by the author (PMC reCAPTCHA), extracted to drug_proteome/extracted/",
   "downloaded": "2026-12-05",
   "manual": "PMC serves this file only after a browser check: download it by hand from the url into data/raw/drug_proteome/NIHMS1986441-supplement-supplementary_tables_all.zip"
+ },
+ {
+  "dest": "ensembl_homology/human_genes_coords.tsv",
+  "url": "https://jun2026.archive.ensembl.org/biomart/martservice (BioMart XML query, POST; Ensembl archive June 2026)",
+  "sha256": "7f793923b3ec2e6080f63cf69b7cde70546432eafd9d3fdbf6de8c4b3c1226b7",
+  "bytes": 4489061,
+  "source": "Ensembl BioMart, dataset hsapiens_gene_ensembl: gene id, name, Entrez id, chromosome, start, end, strand (maps LINCS landmark genes and shRNA targets to Ensembl)",
+  "manual": "BioMart query (POST to the URL above): dataset hsapiens_gene_ensembl; attributes ensembl_gene_id, external_gene_name, entrezgene_id, chromosome_name, start_position, end_position, strand; TSV with header",
+  "downloaded": "2026-12-05"
  }
 ]

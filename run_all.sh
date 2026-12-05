@@ -29,4 +29,6 @@ if [ -f data/processed/lincs.npz ] && [ -f data/processed/sciplex.npz ]; then
   [ -f data/processed/tahoe_5uM.npz ] || $P drugs/tahoe_prepare.py
   for s in lincs_pilot drug_screens_pilot mitchell_proteome_pilot feedback_panel target_connectivity; do $P drugs/$s.py; done
 fi
+# LINCS shRNA knockdowns (supplementary note): need prepare/prepare_lincs_kd.py
+[ -f data/processed/lincs_kd.npz ] && $P lincs_kd.py
 $P make_figures.py

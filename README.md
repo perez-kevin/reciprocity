@@ -42,6 +42,7 @@ REST API) is included.
 | `composition.py` | cell-cycle composition control (Fig. S3) | `composition_*.json` |
 | `shared_axes.py` | shared axes and their GO enrichment (Fig. 1e) | `shared_axes.json` |
 | `leak_check.py` | neighbour-leak control | `leak_check.json` |
+| `lincs_kd.py` | reciprocity, hairpin replicate ceiling and effect size in LINCS L1000 shRNA knockdowns (Results, supplementary note); input from `prepare/prepare_lincs_kd.py` after `fetch.py --drugs` | `lincs_kd.json` |
 | `drugs/*.py` | drugs: reciprocity, target-knockdown connectivity and target direction in LINCS, sci-Plex, Tahoe-100M and HCT116 proteomes (Fig. S4); inputs from `fetch.py --drugs` and `prepare/prepare_drugs.py` | `drugs_*.json` |
 | `qc_own_effect.py` | each perturbation's effect on its own target (Fig. S1a,b) | `qc_own_effect.json` |
 | `effect_size.py` | genes changed per perturbation against control noise (Fig. S1c) | `effect_size.json` |
