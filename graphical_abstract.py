@@ -1,4 +1,4 @@
-"""Graphical abstract: data sources -> the reciprocity test (Fig. 1a) -> what it shows (sketches of Figs 2-4).
+"""Graphical abstract: data sources -> the reciprocity test (Fig. 1b) -> what it shows (sketches of Figs 2-4).
 
 Numbers are from the manuscript (results/*.json, benchmark_log.txt); the right-hand panels are sketches.
 Run: python3 -I reciprocity/graphical_abstract.py   -> figures/graphical_abstract.(png|pdf)
@@ -53,7 +53,7 @@ for k, (key, t, s) in enumerate(DATA):
 W.text(1.5, 7.4, "+ drug screens (LINCS L1000, sci-Plex) as a contrast", size=7.2, color=MUTED, va="center")
 chevron(29.3, 34.3, 25)
 
-# ------------------------------------------------------------ 2. the test (Fig. 1a)
+# ------------------------------------------------------------ 2. the test (Fig. 1b)
 W.text(49.5, 47, "Each gene appears twice", size=10.5, weight="bold", va="top", ha="center")
 x0, y0, s = 37.4, 19.6, 2.45
 rng = np.random.default_rng(3); H = rng.normal(0, 1, (8, 8))
