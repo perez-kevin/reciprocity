@@ -24,4 +24,9 @@ $P shared_axes.py
 $P leak_check.py
 for w in replogle_K562ess replogle_RPE1 yeast yeast_proteome worm; do $P benchmark.py $w; done
 for w in replogle_K562ess yeast worm; do $P benchmark.py $w shuffled; done
+# drug analyses (Fig. S4): need fetch.py --drugs and prepare/prepare_drugs.py; results/ already holds their output
+if [ -f data/processed/lincs.npz ] && [ -f data/processed/sciplex.npz ]; then
+  [ -f data/processed/tahoe_5uM.npz ] || $P drugs/tahoe_prepare.py
+  for s in lincs_pilot drug_screens_pilot mitchell_proteome_pilot feedback_panel target_connectivity; do $P drugs/$s.py; done
+fi
 $P make_figures.py

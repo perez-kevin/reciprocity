@@ -1,6 +1,7 @@
 """Download every public input listed in MANIFEST.json into data/raw/ and check SHA-256 checksums.
 
-    python3 prepare/fetch.py
+    python3 prepare/fetch.py            # inputs of the main analyses (~5 GB)
+    python3 prepare/fetch.py --drugs    # inputs of the drug analyses, Fig. S4 (~24 GB; LINCS level 5 is 21 GB)
 
 Files already present are checked, not downloaded again. Some sources serve only their current
 release (GO, SGD, CORUM, Complex Portal, UniProt); for those a checksum mismatch is reported as a
@@ -24,8 +25,11 @@ def sha256(p):
 
 def main():
     bad = []
-    for e in json.load(open(HERE / "MANIFEST.json")):
+    manifest = "MANIFEST_drugs.json" if "--drugs" in sys.argv else "MANIFEST.json"
+    for e in json.load(open(HERE / manifest)):
         dest = RAW / e["dest"]
+        if not dest.exists() and e.get("manual"):
+            print("MANUAL  " + e["dest"] + ": " + e["manual"]); continue
         if not dest.exists():
             dest.parent.mkdir(parents=True, exist_ok=True)
             print("downloading", e["dest"], flush=True)

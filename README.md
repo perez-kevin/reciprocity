@@ -19,6 +19,11 @@ python3 prepare/prepare.py    # matrices into data/processed/
 ./run_all.sh                  # every analysis, then the figures
 ```
 
+The drug analyses (Fig. S4) need a further ~24 GB, most of it the LINCS level-5 matrix:
+`python3 prepare/fetch.py --drugs`, then `python3 prepare/prepare_drugs.py`. One input, the Mitchell et
+al. 2023 supplementary tables, is served by PMC only after a browser check and must be downloaded by
+hand (the URL is in `prepare/MANIFEST_drugs.json`). Tahoe-100M is read remotely, 5 µM rows only.
+
 `prepare/MANIFEST.json` lists the URL, size and checksum of every input. GO, SGD, CORUM, Complex
 Portal and UniProt serve only their current release; `fetch.py` warns if a newer release differs from
 the copy used for the manuscript. `data/raw/ensembl_coords.json` (gene coordinates from the Ensembl
@@ -37,6 +42,7 @@ REST API) is included.
 | `composition.py` | cell-cycle composition control (Fig. S3) | `composition_*.json` |
 | `shared_axes.py` | shared axes and their GO enrichment (Fig. 1e) | `shared_axes.json` |
 | `leak_check.py` | neighbour-leak control | `leak_check.json` |
+| `drugs/*.py` | drugs: reciprocity, target-knockdown connectivity and target direction in LINCS, sci-Plex, Tahoe-100M and HCT116 proteomes (Fig. S4); inputs from `fetch.py --drugs` and `prepare/prepare_drugs.py` | `drugs_*.json` |
 | `qc_own_effect.py` | each perturbation's effect on its own target (Fig. S1a,b) | `qc_own_effect.json` |
 | `effect_size.py` | genes changed per perturbation against control noise (Fig. S1c) | `effect_size.json` |
 | `explore/q*.py` | follow-up analyses (Fig. S2; worm stage control; details in `explore/FINDINGS.md`) | `explore_q*.json` |

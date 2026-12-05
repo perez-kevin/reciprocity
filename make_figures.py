@@ -492,3 +492,89 @@ ax.set_xlabel("module shift, K562"); ax.set_ylabel("module shift, RPE1")
 cb = fig.colorbar(sc, ax=ax, fraction=0.05, pad=0.03); cb.set_label("p53 targets, RPE1", size=6); cb.ax.tick_params(labelsize=5.5)
 ax.set_title("K562 vs RPE1", loc="left", pad=8)
 save(fig, "figS2_followups")
+
+# ================================================================ Figure S4: drugs (drugs/*.py)
+LP, SP, PP, FB = J("drugs_lincs_pilot.json"), J("drugs_screens_pilot.json"), J("drugs_proteome_pilot.json"), J("drugs_feedback_panel.json")
+DR = "#0f6e78"                                       # one hue for "reciprocity", grey for the random predictor
+SCR = {"LINCS\nknockdowns": [r for c in LP for r in LP[c]["R"]],
+       "LINCS\ndrugs": [r for c in LP for r in LP[c]["A"]],
+       "sci-Plex\ndrugs": [r for k in SP if k.startswith("sciplex") and k.endswith("10000nM") for r in SP[k]["A"]],
+       "Tahoe\ndrugs": [r for k in SP if k.startswith("tahoe") for r in SP[k]["A"]],
+       "HCT116\nproteome\ndrugs": PP["screen"]["A"]}
+from matplotlib.patches import Patch
+from matplotlib.lines import Line2D
+TC = J("drugs_target_connectivity.json")
+fig = plt.figure(figsize=(7.2, 8.4))
+go = fig.add_gridspec(3, 1, hspace=0.62, height_ratios=[1, 0.9, 1.1])
+gt = go[0].subgridspec(1, 2, width_ratios=[1.3, 1], wspace=0.42); gm = go[1].subgridspec(1, 2, width_ratios=[1, 1], wspace=0.42)
+gb = go[2].subgridspec(1, 2, width_ratios=[0.55, 1.5], wspace=0.05)
+ax = fig.add_subplot(gt[0, 0]); panel(ax, "a")
+for i, (lab, rr) in enumerate(SCR.items()):
+    for d, K in ((-0.2, 0), (0.2, 10)):
+        v, z = np.array([r[f"pc{K}"] for r in rr], float), np.array([r[f"rand{K}"] for r in rr], float)
+        v, z = v[np.isfinite(v)], z[np.isfinite(z)]
+        se = v.std() / np.sqrt(len(v))
+        ax.bar(i + d, v.mean(), 0.36, color=DR if K else shade_(DR, 0.45), lw=0)
+        ax.errorbar(i + d, v.mean(), se, color=INK, lw=0.8, capsize=1.5)
+        ax.plot([i + d - 0.16, i + d + 0.16], [z.mean()] * 2, color=INK, lw=1.0, ls=(0, (2, 1)))
+    ax.text(i, 0.104, f"n = {len(rr):,}", ha="center", size=5.6, color=MUTED)
+ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(len(SCR)), list(SCR)); ax.grid(axis="x", visible=False)
+ax.set_ylim(-0.075, 0.112); ax.set_ylabel("reciprocity (mean r)")
+ax.legend([Patch(color=shade_(DR, 0.45)), Patch(color=DR), Line2D([], [], color=INK, lw=1.0, ls=(0, (2, 1)))],
+          ["0 axes removed", "10 axes removed", "random predictor"], loc="lower right", handlelength=1.4)
+ax.set_title("A held-out drug predicted from its target's row", loc="left", pad=8)
+
+ax = fig.add_subplot(gt[0, 1]); panel(ax, "b")
+bins = np.linspace(0, 1, 21)
+for lab_, key, c_ in (("LINCS (shRNA, same cells)", "LINCS", DR), ("sci-Plex K562 vs Replogle CRISPRi", "sci-Plex K562", NULL)):
+    pc = np.array([o["pct"] for o in TC[key]])
+    ax.hist(pc, bins, weights=np.full(len(pc), 100 / len(pc)), histtype="step", lw=1.4, color=c_,
+            label=f"{lab_}: {np.mean(pc >= .95):.0%} in top 5%")
+ax.axhline(5, color=INK, lw=0.8, ls=(0, (2, 1)), label="no relation (5% per bin)")
+ax.set_xlim(0, 1); ax.set_ylim(0, 13); ax.set_xlabel("rank of the target's own knockdown among all\nknockdowns, by similarity to the drug (percentile)")
+ax.set_ylabel("drug–target pairs (%)"); ax.legend(loc="upper left", fontsize=5.6, handlelength=1.2)
+ax.set_title("Does a drug look like its target's knockdown?", loc="left", pad=8)
+
+ax = fig.add_subplot(gm[0, 0]); panel(ax, "c")
+PS = {"sci-Plex": [SP[k]["P"] for k in SP if k.startswith("sciplex") and k.endswith("10000nM")],
+      "Tahoe": [SP[k]["P"] for k in SP if k.startswith("tahoe")], "HCT116\nproteome": [PP["screen"]["P"]]}
+for i, (lab, ps) in enumerate(PS.items()):
+    for d, K in zip((-0.25, 0, 0.25), (0, 3, 10)):
+        v = np.mean([p[str(K)]["same"] - p[str(K)]["other"] for p in ps])
+        ax.bar(i + d, v, 0.23, color=shade_(DR, {0: 0.35, 3: 0.65, 10: 1}[K]), lw=0, label=f"{K} axes removed" if i == 0 else None)
+ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(3), list(PS)); ax.grid(axis="x", visible=False)
+ax.set_ylabel("profile correlation, same-target\npairs minus other pairs"); ax.set_ylim(-0.01, 0.2); ax.legend(loc="upper center", ncol=3, handlelength=0.8, columnspacing=0.8, fontsize=5.8)
+ax.set_title("Drugs sharing a target", loc="left", pad=8)
+
+ax = fig.add_subplot(gm[0, 1]); panel(ax, "d")
+CS = {"LINCS": [r for c in LP for r in LP[c]["C"]],
+      "sci-Plex": [r for k in SP if k.startswith("sciplex") and k.endswith("10000nM") for r in SP[k]["C"]],
+      "Tahoe": [r for k in SP if k.startswith("tahoe") for r in SP[k]["C"]], "HCT116\nproteome": PP["screen"]["C"]}
+NC = []
+for i, (lab, rr) in enumerate(CS.items()):
+    od = np.array([r["own_drug"] for r in rr if r["act"] >= 100])
+    up, dn = np.mean(od > 2) * 100, np.mean(od < -2) * 100
+    ax.bar(i - 0.18, up, 0.34, color=DR, lw=0, label="target up > 2 SD" if i == 0 else None)
+    ax.bar(i + 0.18, dn, 0.34, color=NULL, lw=0, label="target down < −2 SD" if i == 0 else None)
+    NC.append(lab); print("  S4c n", lab.replace(chr(10), " "), len(od))
+ax.set_xticks(range(4), NC, size=5.6); ax.grid(axis="x", visible=False); ax.set_ylim(0, 12.5)
+ax.set_ylabel("active drug–target pairs (%)"); ax.legend(loc="upper left", handlelength=1, fontsize=5.8)
+ax.set_title("The target itself", loc="left", pad=8)
+
+ax = fig.add_subplot(gb[0, 1]); panel(ax, "e")
+cls = [c for c, _ in FB["classes"]]; scr = list(FB["values"])
+M = np.array([[FB["values"][s][c]["median"] if FB["values"][s][c]["median"] is not None else np.nan for s in scr] for c in cls])
+im = ax.imshow(np.clip(M, -6, 6), cmap="RdBu_r", vmin=-6, vmax=6, aspect="auto")
+for a in range(len(cls)):
+    for b in range(len(scr)):
+        n = FB["values"][scr[b]][cls[a]]["n"]
+        if n: ax.text(b, a, f"{M[a, b]:+.1f}\n({n})", ha="center", va="center", size=4.8,
+                      color="white" if abs(M[a, b]) > 3.5 else INK, linespacing=0.9)
+        else: ax.add_patch(Rectangle((b - 0.5, a - 0.5), 1, 1, color="#eef0f2", lw=0))
+lab = {c: f"{c} → {'/'.join(g) if len(g) < 3 else 'PSMB1/2/5'}" for c, g in FB["classes"]}
+ax.set_yticks(range(len(cls)), [lab[c] for c in cls], size=5.6)
+ax.set_xticks(range(len(scr)), ["LINCS", "sci-Plex", "Tahoe", "HCT116\nproteome"], size=6)
+ax.grid(False); ax.tick_params(length=0); [s.set_visible(False) for s in ax.spines.values()]
+cb = fig.colorbar(im, ax=ax, fraction=0.05, pad=0.03); cb.set_label("target, SD of the profile (median)", size=5.8); cb.ax.tick_params(labelsize=5.5)
+ax.set_title("Drug classes and their targets", loc="left", pad=8)
+save(fig, "figS4_drugs")
