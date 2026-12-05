@@ -172,55 +172,113 @@
   "url": "https://rest.ensembl.org/lookup/id (POST, batches of 1000 Ensembl gene ids)",
   "sha256": "25bcf155bd48244792aef2da07e33469defbb17e7d4378b2dda50cef98735ae3",
   "bytes": 372072,
-  "source": "chromosome, start, end, strand for the 7,404 genes and knockdown targets in the Replogle 2022 K562-essential and RPE1 pseudobulk matrices (7,394 found)",
-  "downloaded": "2026-12-04"
+  "source": "chromosome, start, end, strand for the 7,404 genes and knockdown targets in the Replogle 2022 K562-essential and RPE1 pseudobulk matrices (7,394 found); Ensembl REST returns only the current release, so the copy used for the manuscript is kept in the repository",
+  "downloaded": "2026-12-04",
+  "in_repo": "prepare/ensembl_coords.json"
  },
  {
   "dest": "ensembl_homology/yeast_paralogs.tsv",
-  "url": "https://jun2026.archive.ensembl.org/biomart/martservice (BioMart XML query, POST; Ensembl archive June 2026)",
+  "url": "https://jun2026.archive.ensembl.org/biomart/martservice",
   "sha256": "b489b5f48ef46c6ad397d7040a68b265094ce004be0bcf04a5df29c66a536a9f",
   "bytes": 553580,
   "source": "Ensembl Compara: S. cerevisiae paralogues with %identity",
-  "downloaded": "2026-12-04"
+  "downloaded": "2026-12-04",
+  "biomart": {
+   "dataset": "scerevisiae_gene_ensembl",
+   "attributes": [
+    "ensembl_gene_id",
+    "external_gene_name",
+    "scerevisiae_paralog_ensembl_gene",
+    "scerevisiae_paralog_perc_id",
+    "scerevisiae_paralog_perc_id_r1"
+   ]
+  }
  },
  {
   "dest": "ensembl_homology/worm_paralogs.tsv",
-  "url": "https://jun2026.archive.ensembl.org/biomart/martservice (BioMart XML query, POST; Ensembl archive June 2026)",
+  "url": "https://jun2026.archive.ensembl.org/biomart/martservice",
   "sha256": "b03db507d4a8f797778fc01b37bcc1677e49e42f04279d6820b7128cc0b9c48d",
   "bytes": 21656246,
   "source": "Ensembl Compara: C. elegans paralogues with %identity",
-  "downloaded": "2026-12-04"
+  "downloaded": "2026-12-04",
+  "biomart": {
+   "dataset": "celegans_gene_ensembl",
+   "attributes": [
+    "ensembl_gene_id",
+    "external_gene_name",
+    "celegans_paralog_ensembl_gene",
+    "celegans_paralog_perc_id",
+    "celegans_paralog_perc_id_r1"
+   ]
+  }
  },
  {
   "dest": "ensembl_homology/human_paralogs.tsv",
-  "url": "https://jun2026.archive.ensembl.org/biomart/martservice (BioMart XML query, POST; Ensembl archive June 2026)",
+  "url": "https://jun2026.archive.ensembl.org/biomart/martservice",
   "sha256": "3df895bed1e518c56fee07ec9a9a697e4a4fe68d3e4868f3661ab003e3574b7c",
   "bytes": 887348,
   "source": "Ensembl Compara: human paralogues (with %identity) of the genes perturbed in the K562/RPE1 essential screens",
-  "downloaded": "2026-12-04"
+  "downloaded": "2026-12-04",
+  "biomart": {
+   "dataset": "hsapiens_gene_ensembl",
+   "attributes": [
+    "ensembl_gene_id",
+    "external_gene_name",
+    "hsapiens_paralog_ensembl_gene",
+    "hsapiens_paralog_perc_id",
+    "hsapiens_paralog_perc_id_r1"
+   ],
+   "filter_ensembl_gene_id_file": "prepare/biomart_human_paralog_genes.txt"
+  }
  },
  {
   "dest": "ensembl_homology/human_yeast_orthologs.tsv",
-  "url": "https://jun2026.archive.ensembl.org/biomart/martservice (BioMart XML query, POST; Ensembl archive June 2026)",
+  "url": "https://jun2026.archive.ensembl.org/biomart/martservice",
   "sha256": "ea1a79e5265677fa4f610effc421cfd6b0c390459697ebce75b7f0fef81bd6e3",
   "bytes": 2212720,
   "source": "Ensembl Compara: human-yeast orthologues with orthology type",
-  "downloaded": "2026-12-04"
+  "downloaded": "2026-12-04",
+  "biomart": {
+   "dataset": "hsapiens_gene_ensembl",
+   "attributes": [
+    "ensembl_gene_id",
+    "external_gene_name",
+    "scerevisiae_homolog_ensembl_gene",
+    "scerevisiae_homolog_orthology_type"
+   ]
+  }
  },
  {
   "dest": "ensembl_homology/human_worm_orthologs.tsv",
-  "url": "https://jun2026.archive.ensembl.org/biomart/martservice (BioMart XML query, POST; Ensembl archive June 2026)",
+  "url": "https://jun2026.archive.ensembl.org/biomart/martservice",
   "sha256": "ecf95c2799b1ac160455a42141cbf45cc030eb8c2078ca2a555b238068a1ae2f",
   "bytes": 3118647,
   "source": "Ensembl Compara: human-worm orthologues with orthology type",
-  "downloaded": "2026-12-04"
+  "downloaded": "2026-12-04",
+  "biomart": {
+   "dataset": "hsapiens_gene_ensembl",
+   "attributes": [
+    "ensembl_gene_id",
+    "external_gene_name",
+    "celegans_homolog_ensembl_gene",
+    "celegans_homolog_orthology_type"
+   ]
+  }
  },
  {
   "dest": "ensembl_homology/yeast_worm_orthologs.tsv",
-  "url": "https://jun2026.archive.ensembl.org/biomart/martservice (BioMart XML query, POST; Ensembl archive June 2026)",
+  "url": "https://jun2026.archive.ensembl.org/biomart/martservice",
   "sha256": "defc831c00d08dfacf56872390f457d7ea4881ebc9a9a00dd2b24c4f1715a014",
   "bytes": 278957,
   "source": "Ensembl Compara: yeast-worm orthologues with orthology type",
-  "downloaded": "2026-12-04"
+  "downloaded": "2026-12-04",
+  "biomart": {
+   "dataset": "scerevisiae_gene_ensembl",
+   "attributes": [
+    "ensembl_gene_id",
+    "celegans_homolog_ensembl_gene",
+    "celegans_homolog_orthology_type"
+   ]
+  }
  }
 ]
