@@ -1,7 +1,7 @@
 # Reciprocity in perturbation atlases
 
-Code and results for Perez K., *A gene's responses predict the effect of its own loss, from yeast to
-human* (preprint).
+Code and results for Perez K., *Cellular programmes sense their own loss across perturbation
+atlases* (preprint).
 
 In a perturbation atlas most genes appear twice: as a row (how the gene's transcript responds when
 other genes are perturbed) and as a column (what perturbing the gene does to every transcript). This
