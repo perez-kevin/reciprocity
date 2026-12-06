@@ -102,10 +102,10 @@ steps = [("1", "Hold out a perturbation g (10-fold)."),
          ("5", "Remove the top K shared axes (stress, growth) from\nprediction and measurement; score the gene-specific part."),
          ("0", "Control: the same prediction from 150 random perturbations.")]
 for k, (n, t) in enumerate(steps):
-    y = 0.97 - k * 0.22
+    y = 1.0 - k * 0.25
     ax.text(0.0, y, n, transform=ax.transAxes, size=7, weight="bold", color="white", ha="center", va="center",
             bbox=dict(boxstyle="circle,pad=0.25", fc=NULL if n == "0" else INK, ec="none"))
-    ax.text(0.06, y, t, transform=ax.transAxes, size=6.8, va="center", linespacing=1.35)
+    ax.text(0.06, y, t, transform=ax.transAxes, size=6.8, va="center", linespacing=1.1)
 ax.set_title("The test", loc="left", pad=8)
 
 # g, h: worked examples (held out, predicted from the row)
