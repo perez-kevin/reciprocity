@@ -62,7 +62,7 @@ DATA = [("Yeast", "deletion (KO) strains", "microarray", "1,464 KO strains\n× 6
         ("Human K562", "CRISPRi knockdowns", "single-cell RNA-seq\n(Perturb-seq)", "1,792 knockdowns\n× 7,079 genes", "Replogle et al. [7]"),
         ("Human RPE1", "CRISPRi knockdowns", "single-cell RNA-seq\n(Perturb-seq)", "2,065 knockdowns\n× 7,079 genes", "Replogle et al. [7]"),
         ("C. elegans", "whole-animal RNAi", "bulk 3′ RNA-seq\n(Worm Perturb-Seq)", "629 knockdowns\n× 6,567 genes", "Zhang et al. [26]")]
-ax = fig.add_subplot(gs[0, :]); b_ = ax.get_position(); ax.set_position([0.04, b_.y0, 0.95, b_.height])   # full width, as panel d
+ax = fig.add_subplot(gs[0, :]); b_ = ax.get_position(); ax.set_position([0.04, b_.y0 - 0.03, 0.95, b_.height])   # full width, as panel d
 panel(ax, "a"); ax.set_axis_off(); ax.set_xlim(0, 72); ax.set_ylim(0, 13)
 for k, (org, pert, read, size, src) in enumerate(DATA):
     x = k * 14.5
@@ -102,10 +102,10 @@ steps = [("1", "Hold out a perturbation g (10-fold)."),
          ("5", "Remove the top K shared axes (stress, growth) from\nprediction and measurement; score the gene-specific part."),
          ("0", "Control: the same prediction from 150 random perturbations.")]
 for k, (n, t) in enumerate(steps):
-    y = 0.93 - k * 0.165
+    y = 0.97 - k * 0.22
     ax.text(0.0, y, n, transform=ax.transAxes, size=7, weight="bold", color="white", ha="center", va="center",
             bbox=dict(boxstyle="circle,pad=0.25", fc=NULL if n == "0" else INK, ec="none"))
-    ax.text(0.06, y, t, transform=ax.transAxes, size=6.8, va="center")
+    ax.text(0.06, y, t, transform=ax.transAxes, size=6.8, va="center", linespacing=1.35)
 ax.set_title("The test", loc="left", pad=8)
 
 # g, h: worked examples (held out, predicted from the row)
@@ -140,7 +140,8 @@ AXLAB = {"yeast": ["growth vs stress (ESR)", "respiration vs cell wall", "mating
                   "immunity vs germline", "mitochondria vs ribosome"]}
 for k, (lab, w) in enumerate((("yeast", "yeast"), ("K562", "replogle_K562ess"), ("RPE1", "replogle_RPE1"), ("worm", "worm"))):
     ax = fig.add_subplot(gsE[k])
-    if k == 0: panel(ax, "d")
+    if k == 0:                                    # letter left of the tick labels, in line with a
+        p_ = ax.get_position(); fig.text(0.021, p_.y1 + 0.06 * p_.height, "d", size=10, weight="bold", ha="right", va="bottom")
     v = np.array([a_["var"] for a_ in SA[w]["axes"]]) * 100
     ax.barh(np.arange(10), v, 0.72, color=[C[lab]] * 5 + [shade_(C[lab], 0.4)] * 5, lw=0)
     ax.set_yticks(range(10), [f"{i + 1}  {AXLAB[w][i]}" if i < 5 else str(i + 1) for i in range(10)], size=5.6)
