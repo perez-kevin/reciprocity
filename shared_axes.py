@@ -1,4 +1,4 @@
-"""What the shared axes are (Fig. 1f): the top principal components of the perturbation-residual matrix.
+"""What the shared axes are (Fig. 1d): the top principal components of the perturbation-residual matrix.
 
 For each dataset: residuals = profile minus the mean over perturbations (per gene), each perturbation's
 own locus masked to 0. Reports the variance share of the top 1, 3 and 10 axes, the genes loading most on

@@ -53,8 +53,8 @@ def ci(v):  # bootstrap 95% CI of the mean
 
 # ================================================================ Figure 1: concept and main result
 fig = plt.figure(figsize=(7.2, 11.5))
-gs = fig.add_gridspec(5, 2, width_ratios=[1, 1.35], height_ratios=[0.64, 0.85, 1, 0.8, 1], hspace=0.55, wspace=0.35)
-gsE = gs[3, :].subgridspec(1, 4, wspace=1.7)
+gs = fig.add_gridspec(5, 2, width_ratios=[1, 1.35], height_ratios=[0.64, 0.85, 0.8, 1, 1], hspace=0.55, wspace=0.35)
+gsE = gs[2, :].subgridspec(1, 4, wspace=1.7)
 
 # a: the datasets
 DATA = [("Yeast", "deletion (KO) strains", "microarray", "1,464 KO strains\n× 6,112 transcripts", "Kemmeren et al. [6]"),
@@ -62,7 +62,7 @@ DATA = [("Yeast", "deletion (KO) strains", "microarray", "1,464 KO strains\n× 6
         ("Human K562", "CRISPRi knockdowns", "single-cell RNA-seq\n(Perturb-seq)", "1,792 knockdowns\n× 7,079 genes", "Replogle et al. [7]"),
         ("Human RPE1", "CRISPRi knockdowns", "single-cell RNA-seq\n(Perturb-seq)", "2,065 knockdowns\n× 7,079 genes", "Replogle et al. [7]"),
         ("C. elegans", "whole-animal RNAi", "bulk 3′ RNA-seq\n(Worm Perturb-Seq)", "629 knockdowns\n× 6,567 genes", "Zhang et al. [26]")]
-ax = fig.add_subplot(gs[0, :]); b_ = ax.get_position(); ax.set_position([0.04, b_.y0, 0.95, b_.height])   # full width, as panel f
+ax = fig.add_subplot(gs[0, :]); b_ = ax.get_position(); ax.set_position([0.04, b_.y0, 0.95, b_.height])   # full width, as panel d
 panel(ax, "a"); ax.set_axis_off(); ax.set_xlim(0, 72); ax.set_ylim(0, 13)
 for k, (org, pert, read, size, src) in enumerate(DATA):
     x = k * 14.5
@@ -108,10 +108,10 @@ for k, (n, t) in enumerate(steps):
     ax.text(0.06, y, t, transform=ax.transAxes, size=6.8, va="center")
 ax.set_title("The test", loc="left", pad=8)
 
-# d, e: worked examples (held out, predicted from the row)
+# g, h: worked examples (held out, predicted from the row)
 for k, (f, lab, colr, title) in enumerate((("example_replogle_RPE1_HSPA5.json", "e", C["RPE1"], "HSPA5 knockdown (RPE1): a self-loop"),
                                            ("example_yeast_MRT4.json", "f", C["yeast"], "MRT4 deletion (yeast): via similar genes"))):
-    ex = json.load(open(R / f)); ax = fig.add_subplot(gs[2, k]); panel(ax, "de"[k])
+    ex = json.load(open(R / f)); ax = fig.add_subplot(gs[4, k]); panel(ax, "gh"[k])
     m, pr, mod = np.array(ex["measured"]), np.array(ex["predicted"]), np.array(ex["in_module"], bool)
     ax.scatter(pr[~mod], m[~mod], s=2, color=NULL, alpha=0.4, lw=0, label="other genes")
     ax.scatter(pr[mod], m[mod], s=9, color=colr, lw=0, label="its module (50 most similar rows)")
@@ -128,7 +128,7 @@ for k, (f, lab, colr, title) in enumerate((("example_replogle_RPE1_HSPA5.json", 
     ax.legend(loc="lower right", markerscale=1.5, handletextpad=0.2, fontsize=5.8)
     ax.set_title(title, loc="left", pad=8)
 
-# f: the top shared axes, named from GO enrichment of their top-loading genes (results/shared_axes.json)
+# d: the top shared axes, named from GO enrichment of their top-loading genes (results/shared_axes.json)
 SA = J("shared_axes.json")
 AXLAB = {"yeast": ["growth vs stress (ESR)", "respiration vs cell wall", "mating vs amino-acid starvation",
                    "Ty elements vs respiration", "NAD synthesis"],
@@ -140,7 +140,7 @@ AXLAB = {"yeast": ["growth vs stress (ESR)", "respiration vs cell wall", "mating
                   "immunity vs germline", "mitochondria vs ribosome"]}
 for k, (lab, w) in enumerate((("yeast", "yeast"), ("K562", "replogle_K562ess"), ("RPE1", "replogle_RPE1"), ("worm", "worm"))):
     ax = fig.add_subplot(gsE[k])
-    if k == 0: panel(ax, "f")
+    if k == 0: panel(ax, "d")
     v = np.array([a_["var"] for a_ in SA[w]["axes"]]) * 100
     ax.barh(np.arange(10), v, 0.72, color=[C[lab]] * 5 + [shade_(C[lab], 0.4)] * 5, lw=0)
     ax.set_yticks(range(10), [f"{i + 1}  {AXLAB[w][i]}" if i < 5 else str(i + 1) for i in range(10)], size=5.6)
@@ -149,8 +149,8 @@ for k, (lab, w) in enumerate((("yeast", "yeast"), ("K562", "replogle_K562ess"), 
     ax.text(0.97, 0.06, f"top 10: {SA[w]['var_top10']:.0%}", transform=ax.transAxes, ha="right", size=6.0, color=MUTED)
     ax.set_title(f"{lab}: shared axes", loc="left", pad=6, size=7.6)
 
-# g: mean r by dataset and axes removed
-ax = fig.add_subplot(gs[4, 0]); panel(ax, "g")
+# e: mean r by dataset and axes removed
+ax = fig.add_subplot(gs[3, 0]); panel(ax, "e")
 Ks = (0, 3, 10); xs = np.arange(3)
 for d, (lab, rows) in enumerate(SETS.items()):
     m = [col(rows, f"pc{K}").mean() for K in Ks]
@@ -168,8 +168,8 @@ ax.set_xlim(-0.4, 2.7); ax.set_ylim(-0.03, 0.135)
 ax.legend(loc="upper right", handlelength=1.0, borderaxespad=0.1, fontsize=5.4)
 ax.set_title("Reciprocity, six readouts", loc="left", pad=8)
 
-# h: per-perturbation distributions after 10 axes
-ax = fig.add_subplot(gs[4, 1]); panel(ax, "h")
+# f: per-perturbation distributions after 10 axes
+ax = fig.add_subplot(gs[3, 1]); panel(ax, "f")
 bins = np.linspace(-0.6, 0.8, 57)
 for lab in ("yeast", "K562", "RPE1", "worm"):
     v = col(SETS[lab], "pc10"); ax.hist(v, bins, histtype="step", color=C[lab], lw=1.4, density=True, label=lab)
