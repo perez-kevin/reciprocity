@@ -35,7 +35,7 @@ def chevron(x0, x1, y):
                                 color="#c3c9ce", lw=0, mutation_scale=1.6))
 
 
-W.text(60, 51.3, "A gene's response to other perturbations predicts what its own perturbation does",
+W.text(60, 51.3, "Cellular programmes sense their own loss across perturbation atlases",
        size=12.5, weight="bold", ha="center", va="top")
 
 # ------------------------------------------------------------ 1. data sources
